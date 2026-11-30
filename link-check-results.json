@@ -1,7 +1,7 @@
 {
   "checked": 1705,
-  "ok": 1673,
-  "blocked": 32,
+  "ok": 1676,
+  "blocked": 29,
   "broken": 0,
   "results": [
     {
@@ -66,30 +66,6 @@
     },
     {
       "collection": "findings",
-      "index": 106,
-      "field": "sourceUrl",
-      "title": "Konstanz-/Lörrach-Block geprüft: keine neuen RZ-Flächenfunde",
-      "url": "https://www.oehningen.de/fileadmin/redakteur/B-Plan-Nord_zeichnerischer_Teil.pdf",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
-    },
-    {
-      "collection": "findings",
-      "index": 106,
-      "field": "sourceUrl",
-      "title": "Konstanz-/Lörrach-Block geprüft: keine neuen RZ-Flächenfunde",
-      "url": "https://www.oehningen.de/fileadmin/redakteur/B-Plan_Nord_schriftl._Teil_2._Offenlage.pdf",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
-    },
-    {
-      "collection": "findings",
       "index": 85,
       "field": "sourceUrl",
       "title": "News-Screening: Netzanschluss, Strombedarf und Akzeptanz bleiben harte RZ-Filter",
@@ -142,18 +118,6 @@
       "field": "sourceUrl",
       "title": "Ravensburg/Sigmaringen: 20 Gemeinden geprueft",
       "url": "https://www.scheer-online.de/",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
-    },
-    {
-      "collection": "findings",
-      "index": 101,
-      "field": "sourceUrl",
-      "title": "Rottweil-/Schwarzwald-Baar-Block geprueft: keine neuen RZ-Flaechenfunde",
-      "url": "https://www.voehringen.de/",
       "status": null,
       "finalUrl": "",
       "ok": false,
@@ -9357,6 +9321,30 @@
       "index": 106,
       "field": "sourceUrl",
       "title": "Konstanz-/Lörrach-Block geprüft: keine neuen RZ-Flächenfunde",
+      "url": "https://www.oehningen.de/fileadmin/redakteur/B-Plan-Nord_zeichnerischer_Teil.pdf",
+      "status": 200,
+      "finalUrl": "https://www.oehningen.de/fileadmin/redakteur/B-Plan-Nord_zeichnerischer_Teil.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 106,
+      "field": "sourceUrl",
+      "title": "Konstanz-/Lörrach-Block geprüft: keine neuen RZ-Flächenfunde",
+      "url": "https://www.oehningen.de/fileadmin/redakteur/B-Plan_Nord_schriftl._Teil_2._Offenlage.pdf",
+      "status": 200,
+      "finalUrl": "https://www.oehningen.de/fileadmin/redakteur/B-Plan_Nord_schriftl._Teil_2._Offenlage.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 106,
+      "field": "sourceUrl",
+      "title": "Konstanz-/Lörrach-Block geprüft: keine neuen RZ-Flächenfunde",
       "url": "https://www.oehningen.de/fileadmin/redakteur/GutachtenSchall.pdf",
       "status": 200,
       "finalUrl": "https://www.oehningen.de/fileadmin/redakteur/GutachtenSchall.pdf",
@@ -13056,6 +13044,18 @@
       "url": "https://www.unterkirnach.de/de/startseite",
       "status": 200,
       "finalUrl": "https://www.unterkirnach.de/de/startseite",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 101,
+      "field": "sourceUrl",
+      "title": "Rottweil-/Schwarzwald-Baar-Block geprueft: keine neuen RZ-Flaechenfunde",
+      "url": "https://www.voehringen.de/",
+      "status": 200,
+      "finalUrl": "https://www.voehringen.de/",
       "ok": true,
       "blocked": false,
       "error": ""

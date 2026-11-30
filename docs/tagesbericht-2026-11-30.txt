@@ -1,0 +1,43 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Versand durch Codex.
+
+Tagesbericht Rechenzentrum-Recherche | 30.11.2026
+Auslöser 08:45:07 Uhr Europe/Berlin. Letzter dokumentierter Vorlauf vom 28.11.2026 abgeschlossen, heutiger Lauf zuvor nicht ausgeführt und keine gemeinsame Sperre in den geprüften Laufverzeichnissen gefunden. Den fälligen heutigen Lauf einmal nach dem verspäteten Auslöser ausgeführt; die Verspätung allein ist kein Fehler. Keine zusätzliche Zeitsteuerung eingerichtet.
+
+Nachweislücke zum 29.11.2026
+Für den geplanten Lauf am 29.11.2026 um 07:30 Uhr Europe/Berlin liegt im geprüften lokalen Fortschrittsarchiv kein Laufnachweis vor. Auch in Gesendete Elemente wurde kein Bericht mit dem exakten Tagesbetreff gefunden. Ursache unbekannt; eine konkrete Scheduler- oder Rechnerursache ist nicht belegt. Auswirkung: Tagesabdeckung und Berichtsversand für den 29.11.2026 sind nicht nachgewiesen. Nächster Schritt: vorhandene Auslöser- und Verfügbarkeitsprotokolle für diesen Zeitpunkt prüfen, soweit zugänglich. Kein rückdatierter Bericht und keine erfundene Ausführung. Diese Meldung wird zusammen mit dem heutigen Tagesbericht an das eigene Postfach versandt und der Versand anschließend geprüft.
+
+Ergebnis und neue Quellen
+51 offene Gemeinden teilweise erneut geprüft. Keine neue gesicherte freie Rechenzentrumsfläche, keine neue zugesicherte Strombezugsleistung und kein neuer kuratierter Sachbefund. 0 neue Standortdatensätze, 0 neue Dokumentauswertungen, 0 neue Partner, Fotos, Illustrationen und technische Zeichnungen. Bestehende Ergebnisse nicht als neu gezählt.
+Die 3 Freiburger Originaldokumente G-26/215 einschließlich Finanz- und Lageplananlage sowie das Gundelfinger Amtsblatt vom 25.11.2026 wurden direkt neu abgerufen. Alle 4 Dateien sind anhand des vollständigen Datei-Hashes unverändert. Die öffentliche Hochdorfer Ratsakte enthält für den gezielt geprüften Tagesordnungspunkt keinen neuen Beschlussbeleg. Anhörung heute am 30.11.2026 um 19:30 Uhr und Gemeinderat am 08.12.2026 weiterhin angekündigt; keine bereits durchgeführte Anhörung oder Verkaufsentscheidung erfunden. Die dokumentierte Flächensummendifferenz bleibt offen und wird nicht erneut als neuer Befund gezählt.
+https://ris.freiburg.de/meeting?id=2026-OR_HD-253
+https://www.gundelfingen.de/fileadmin/Dateien/Gundelfinger_Nachrichten/2026/GN-Seiten_2797.pdf
+
+Nachrichtenprüfung
+Heise/iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem sowie regionale Presse-, Betreiber-/Stadtwerke- und Netzquellen breit gesucht und direkt erreichbare Seiten archiviert. Suchtreffer, Zustimmungsoberflächen und vollständige Artikel unterschieden. Kein Anspruch auf vollständige aktuelle Sichtung sämtlicher Artikel oder Bezahlinhalte.
+Die Golem-Meldung vom 29.11.2026 betrifft ein Projekt in Farciennes in Belgien, kein verfügbares Flächenangebot in Baden-Württemberg. Der direkte lokale Abruf lieferte eine Zustimmungsoberfläche; diese Archivkopie gilt nicht als vollständige Artikelsicherung. Aus der Auslandsnachricht keine gesicherten örtlichen Genehmigungs- oder Standortfolgen abgeleitet. Regionale Wiederholungen zur Freiburger Netzplanung beruhen auf derselben Betreiberinformation und sind keine unabhängigen zusätzlichen Bestätigungen. Die konkreten Originaldokumente wurden getrennt revalidiert. Eine inhaltsarme Betreiber-Presseübersicht ist keine vollständige Sichtung aktueller Meldungen.
+https://www.golem.de/news/rechenzentrum-behoerden-stoppen-ungenehmigten-google-neubau-2611-215786.html
+https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen
+https://breisgau.live/breisgaunews/freiburg-neue-umspannwerke-fuer-die-stromversorgung-geplant/
+
+Lokales Quellenarchiv und PDF-Auswertung
+747 unterschiedliche Adressen versucht, 717 lokal archiviert, 3 erstmals im Quellenarchiv verzeichnet. Neue Adressen und geänderte Datei-Hashes sind nicht automatisch neue Sachinhalte. 101 PDF-Dateifassungen mit unterschiedlichen Datei-Hashes, zusammen 1878 Dateiseiten; 0 erstmals archivierte PDF-Hashes. Unveränderte Originaldateien und Textauszüge wiederverwendet, nicht als neue Gutachten gezählt. 16 Dateifassungen mit Auslesegrenzen; keine vollständige Texterkennung behauptet. 0 neue kuratierte Rechenzentrums-PDFs/Gutachten. Der bereits am 28.11.2026 archivierte Windgebiets-Umweltbericht ist kein neuer heutiger Rechenzentrumsbefund. Themenfremde Individualbekanntmachungen aus der Dokumentauswahl ausgeschlossen. Keine Bilder ohne fachliche und visuelle Prüfung übernommen. Keine technischen Zeichnungen erzeugt.
+
+Geprüfte Gemeinden
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen.
+Gemeinden mit neu gesichertem Rechenzentrumsflächenfund: 0. Gemeinden ohne neuen gesicherten Fund / weiterhin offen: alle 51. Alle bleiben systematisch offen; 51 Teilprüfungen sind keine 51 vollständigen Aktenprüfungen. Nicht gefunden bedeutet nicht widerlegt.
+Gemeindeseite, öffentlicher Ratszugang, Bebauungspläne/Flächennutzungsplan, Amtsblatt und Wirtschaftsquellen mit Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme und Sondergebiet abgeglichen. Fehlende oder eingeschränkte Kategorien in der lokalen Prüfmatrix dokumentiert. Erreichbare Oberfläche nicht mit vollständiger Aktenprüfung gleichgesetzt. Konkrete Parzellenverfügbarkeit, Baurecht, Netz- und Carrieranschluss sowie technische Eignung bleiben gesondert zu prüfen.
+
+PDF-Verfügbarkeit und Linkprüfung
+201 erfasste Dokumentquellen geprüft: 201 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 69 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1705 unterschiedliche öffentliche Links geprüft: 1676 erreichbar, 29 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+
+Fragen, Uploads, Partner und Statistikänderungen
+0 neue oder freigegebene Fragen, 0 verdächtige Fragen. Datenbank und Ordner pdfs/manual-uploads/ geprüft: 0 neue manuelle Uploads, 0 verarbeitet. Kein Fragen-PDF erforderlich. Keine Kontaktaufnahme, Reservierung, Bewerbung oder Antragstellung.
+Kuratierter Bestand unverändert: 261 Befunde, 201 Dokumentauswertungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 34 Standortdatensätze, 24 Unternehmen, 39 Bebauungs-/Gewerbepläne, 5 Medien und 9 technische Originalzeichnungen. Die Standortzahl ist keine Zahl bestätigter freier Flächen. Gemeindliche Tagesabdeckung 51, weiterhin teilweise. Tagesdatum, Archiv, Prüfmatrix und Verfügbarkeitsprüfungen fortgeschrieben.
+
+Offene Zugänge und nächster Schritt
+Mehrere Ratszugänge bleiben eingeschränkt, darunter Freiamt und Staufen; genaue Ursachen nicht abschließend bekannt. Keine Zugriffsrechte erweitert oder Zugangsdaten verwendet. Auswirkungen und fehlende Quellenkategorien dokumentiert. Öffentliche Akten- und Planungsstände im Folgelauf weiterprüfen, tatsächliche Ergebnisse der angekündigten Freiburger Beratungen erst danach bewerten. Bestehende Flächen-, Termin- und Anschlusslücken nicht durch Annahmen geschlossen.
+Nur Website-Daten, Prüfdateien und Tagesbericht zur Veröffentlichung ausgewählt. Keine Laufzeitordner, Anmeldedaten, lokalen Sicherungen oder Roharchive veröffentlicht.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-11-30.txt
