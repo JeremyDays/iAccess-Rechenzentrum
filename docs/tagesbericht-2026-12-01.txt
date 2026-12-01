@@ -1,0 +1,44 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Versand durch Codex.
+
+Tagesbericht Rechenzentrum-Recherche | 01.12.2026
+Auslöser 07:27:52 Uhr Europe/Berlin; Recherche erst nach 07:30 Uhr ausgeführt. Vorlauf vom 30.11.2026 abgeschlossen, heutiger Lauf zuvor nicht ausgeführt und keine gemeinsame Sperre in den geprüften Laufverzeichnissen gefunden. Keine zusätzliche Zeitsteuerung eingerichtet.
+
+Ergebnis und neue Quellen
+51 offene Gemeinden teilweise geprüft. 1 neuer Angebotsbefund, 1 amtliche Dokumentauswertung und 3 versionierte Aktualisierungen eines bestehenden Vorgangs. 0 neue gesicherte freie Rechenzentrumsflächen, 0 neue Standortdatensätze, 0 zugesicherte Strombezugsleistungen, 0 neue Partner, Fotos, Illustrationen und technische Zeichnungen.
+Denzlingen: Ein bisher nicht erfasster Hinweis auf etwa 190 m² Miet-Gewerberaum im Kohlerhof wurde qualifiziert. Die Verfügbarkeit ist in den Angebotsfeldern widersprüchlich; eine angezeigte Freiburger Adresse entspricht der Makleranschrift und wurde nicht als Objektadresse übernommen. Keine neue gesicherte Rechenzentrumseignung. 2 Veröffentlichungen desselben Anbieters sind keine unabhängigen Bestätigungen. Eigene Bewertung: niedrige Prüfpriorität, solange Objektadresse, Nutzbarkeit, Strom, unabhängige Carrierwege, Traglast, Schall, Brandschutz und geeignete Kühlung offen sind. Kein Eintrag als geeigneter Rechenzentrumsstandort, keine Kontaktaufnahme.
+https://www.kleinanzeigen.de/s-anzeige/vielseitige-gewerbeflaeche-in-bester-lage-von-denzlingen/3484216825-277-9355
+https://www.immobilie1.de/79211-denzlingen-ladeneinzelhandel-vielseitige-gewerbeflache-in-bester-lage-von-denzlingen-32822725
+Oberried: Die neue amtliche Einladung nennt die bereits erfasste Serveranschaffung als TOP 4 für heute, 01.12.2026 um 19:30 Uhr. 1 Originalseite vollständig textlich und visuell geprüft. Dem bestehenden Vorgang mit erhaltener Vorfassung zugeordnet; kein doppelter neuer Serverbefund und kein vorweggenommener Beschluss. Keine freie kommerzielle Rechenzentrumsfläche daraus abgeleitet.
+https://www.oberried.de/de/bekanntmachungen/?file=328&id=336
+
+Freiburger Netzplanung und Nachprüfung
+Die gezielt abgerufene öffentliche Hochdorfer Ratsakte zum Sitzungstermin 30.11.2026 enthält beim morgendlichen Abruf keinen Ergebnistext, keine Beschlussnummer und kein Protokoll zum Umspannwerks-Tagesordnungspunkt. Das belegt keine ausgefallene Sitzung. Die 3 zugehörigen Originaldokumente sind unverändert. Ein tatsächlich veröffentlichtes Ergebnis bleibt nachzuprüfen; der Gemeinderatstermin 08.12.2026 bleibt vom Anhörungstermin getrennt. Bestehende Flächen- und Terminwidersprüche nicht als gelöst oder als neue Befunde ausgegeben.
+https://ris.freiburg.de/meeting?id=2026-OR_HD-253
+
+Nachrichtenprüfung
+Heise/iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem sowie regionale Presse-, Betreiber-/Stadtwerke- und Netzquellen breit gesucht und direkt erreichbare Seiten lokal archiviert. Suchtreffer, ältere Indexstände, Zustimmungsoberflächen und vollständige Artikel getrennt betrachtet. Keine vollständige Sichtung sämtlicher Bezahlinhalte behauptet. Aus Meldungen über Projekte und Betriebsereignisse außerhalb Baden-Württembergs keine lokalen Standortangebote übernommen. Neue Angebots- und Kommunalquellen nach ihrem tatsächlichen Gegenstand kategorisiert.
+
+Lokales Quellenarchiv, PDFs und Gutachten
+755 unterschiedliche Adressen versucht, 717 lokal archiviert, 19 erstmals im Quellenarchiv verzeichnet. Neue Adressen und Datei-Hashes sind nicht automatisch neue Sachinhalte. 101 PDF-Dateifassungen mit unterschiedlichen Datei-Hashes, zusammen 1701 Dateiseiten; 9 erstmals archivierte PDF-Hashes. Unveränderte Originaldateien und Textauszüge wiederverwendet. 15 Dateifassungen mit Auslesegrenzen; keine vollständige Texterkennung behauptet.
+1 neue kuratierte amtliche PDF-Auswertung: Oberrieder Einladung. Weitere neu gesicherte Bekanntmachungen betreffen unter anderem öffentliche Sitzungen, kommunale Zuständigkeiten und Parkgebühren; kein neuer unmittelbarer Rechenzentrumsflächen- oder Anschlussnachweis. Die Sasbacher Einladung kündigt eine Beratung zu archäologischen Sondagen im Gewerbegebiet Nord an, belegt aber weder deren Vergabe noch Grundstücksverfügbarkeit. Kein neues technisches Rechenzentrumsgutachten. Angebotsfotos gewöhnlicher Gewerberäume nicht als Rechenzentrumsbilder übernommen. Keine technischen Zeichnungen erzeugt.
+
+Geprüfte Gemeinden
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen.
+Gemeinden mit neu gesichertem Rechenzentrumsflächenfund: 0. Gemeinden ohne neuen gesicherten Fund / weiterhin offen: alle 51. Der Denzlinger Angebotshinweis zählt nicht als gesicherter Rechenzentrumsfund. Alle bleiben systematisch offen; 51 Teilprüfungen sind keine 51 vollständigen Aktenprüfungen. Nicht gefunden bedeutet nicht widerlegt.
+Gemeindeseite, öffentlicher Ratszugang, Bebauungspläne/Flächennutzungsplan, Amtsblatt und Wirtschaftsquellen anhand Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme und Sondergebiet abgeglichen. Fehlende oder eingeschränkte Kategorien in der lokalen Prüfmatrix dokumentiert. Erreichbare Oberfläche nicht mit vollständiger Aktenprüfung gleichgesetzt. Konkrete Parzellenverfügbarkeit, Baurecht und technische Eignung bleiben gesondert offen.
+
+PDF-Verfügbarkeit und Linkprüfung
+1 nachgewiesen defekten älteren Glasfaserpfad in 2 Datensätzen durch direkt geprüfte Stadt- und Betreiberquellen ersetzt. Historische Kennzahlen als solche qualifiziert; keine objektbezogene Anschlusszusage. Bisherige Fassungen erhalten.
+202 erfasste Dokumentquellen geprüft: 197 erreichbar, 5 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 69 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1709 unterschiedliche öffentliche Links geprüft: 1670 erreichbar, 39 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+
+Fragen, Uploads, Partner und Statistikänderungen
+0 neue oder freigegebene Fragen, 0 verdächtige Fragen. Datenbank und Ordner pdfs/manual-uploads/ geprüft: 0 neue manuelle Uploads, 0 verarbeitet. Kein Fragen-PDF erforderlich. Keine Kontaktaufnahme, Reservierung, Bewerbung oder Antragstellung.
+Kuratierter Bestand: 262 Befunde (+1), 202 Dokumentauswertungen (+1), 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 34 Standortdatensätze, 24 Unternehmen, 39 Bebauungs-/Gewerbepläne, 5 Medien und 9 technische Originalzeichnungen. 3 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Die Standortzahl ist keine Zahl bestätigter freier Flächen. Tagesabdeckung 51, weiterhin teilweise.
+
+Offene Zugänge und nächster Schritt
+Mehrere Ratszugänge bleiben eingeschränkt, darunter Freiamt und Staufen; genaue Ursachen nicht abschließend bekannt. Der weitere Scout-Abruf des Kohlerhof-Angebots lieferte 401 und wurde nicht durch Anmeldung oder Rechteausweitung umgangen; 2 andere Originalveröffentlichungen waren direkt lesbar. Keine vollständige Aktenprüfung behauptet. Tatsächliche Beratungs- und Beschlussergebnisse erst nach Veröffentlichungsnachweis übernehmen; technische Eignung und Verfügbarkeit des Denzlinger Hinweises bleiben ungeklärt. Die bereits am 30.11.2026 gemeldete Nachweislücke vom 29.11.2026 wird nicht erneut als neuer Fehler gemeldet.
+Nur Website-Daten, Prüfdateien und Tagesbericht zur Veröffentlichung ausgewählt. Keine Laufzeitordner, Zugangsdaten, lokalen Sicherungen oder Roharchive veröffentlicht.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-01.txt

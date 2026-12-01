@@ -5617,6 +5617,22 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/www.gundelfingen.de/c77ce542701d5feb.pdf",
       "tags": "Originalquelle, Gundelfingen, Glasfaser, Ausbauplanung, Prüfgrenzen"
+    },
+    {
+      "id": "id-2026-12-01-pdf-01",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "municipality": "Oberried",
+      "documentTitle": "Oberried – Einladung zur Gemeinderatssitzung am 01.12.2026 mit Serverbeschaffung als Tagesordnungspunkt 4",
+      "documentType": "Amtliche Sitzungseinladung / Kommunale Informationstechnik",
+      "pages": "1",
+      "keyFacts": "1 Originalseite vollständig textlich und visuell geprüft. Sitzung 01.12.2026, 19:30 Uhr; TOP 4 Beschaffung eines neuen Servers für die Gemeindeverwaltung.",
+      "technicalFacts": "Keine neue Serverauslegung, freie Verbrauchsanschlussleistung oder kommerzielle Rechenzentrumsfläche belegt.",
+      "planningFacts": "Einladung und angekündigter Beschlussgegenstand; kein Nachweis einer erfolgten Bestellung oder Vergabe. Dem bereits erfassten Servervorgang zugeordnet.",
+      "sourceUrl": "https://www.oberried.de/de/bekanntmachungen/?file=328&id=336",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.oberried.de/de49dfa4144a6118.pdf",
+      "tags": "Originalquelle, Oberried, Servervorlage, Einladung, Beschluss offen"
     }
   ],
   "media": [
@@ -6672,17 +6688,38 @@
     {
       "id": "id-2026-06-30-leinfelden-waerme-glasfaser",
       "created": "2026-06-30",
-      "updated": "2026-06-30",
+      "updated": "2026-12-01",
       "title": "Leinfelden-Echterdingen koppelt W?rmeplanung, Stadtwerke und Glasfaserpfad",
       "topic": "Standort",
       "publishedDate": "2026-06-30",
       "publisher": "Stadt Leinfelden-Echterdingen / Stadtwerke LE",
-      "sourceUrl": "https://www.leinfelden-echterdingen.de/Startseite/Stadtentwicklung/Glasfaserausbau.html ; https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E191560041/21248405/Kommunale%20W%C3%A4rmeplanung%20LE.pdf ; https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E1166304770/20577146/W%C3%A4rmenetzstrategie%20%E2%80%93%20Stadtwerke%20LE.pdf",
-      "summary": "Offizielle Stadtpfade zeigen Bebauungsplanung, Flaechennutzungsplanung, Glasfaserausbau, kommunale Waermeplanung und eine Stadtwerke-Waermenetzstrategie. Die ausgelesene Waermeplanung nennt unter anderem Abwaerme aus Industrie und Gewerbe, Abwasser, Geothermie, Stromnetzcheck sowie eine BEW-Studie fuer Waerme aus Abwasser im Gewerbegebiet Stetten Ost. Die Stadtwerke-Strategie nennt 137 km Glasfaserleitungen und 80 Mio. kWh/a Gesamtwaermelieferung. Kein direkter RZ-Fund, aber ein starker Edge-/Micro-DC-Pruefpfad fuer Abwaerme- und Carrier-Kopplung im Filderraum.",
+      "sourceUrl": "https://www.leinfelden-echterdingen.de/wirtschaft-und-infrastruktur/wirtschaftsfoerderung/netzwerke-und-kooperationen; https://www.stadtwerke-le.de/de/Unsere-Produkte/Glasfaser ; https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E191560041/21248405/Kommunale%20W%C3%A4rmeplanung%20LE.pdf ; https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E1166304770/20577146/W%C3%A4rmenetzstrategie%20%E2%80%93%20Stadtwerke%20LE.pdf",
+      "summary": "Offizielle Stadtpfade zeigen Bebauungsplanung, Flaechennutzungsplanung, Glasfaserausbau, kommunale Waermeplanung und eine Stadtwerke-Waermenetzstrategie. Die ausgelesene Waermeplanung nennt unter anderem Abwaerme aus Industrie und Gewerbe, Abwasser, Geothermie, Stromnetzcheck sowie eine BEW-Studie fuer Waerme aus Abwasser im Gewerbegebiet Stetten Ost. Die Stadtwerke-Strategie nennt 137 km Glasfaserleitungen und 80 Mio. kWh/a Gesamtwaermelieferung. Kein direkter RZ-Fund, aber ein starker Edge-/Micro-DC-Pruefpfad fuer Abwaerme- und Carrier-Kopplung im Filderraum. Nachprüfung 01.12.2026: Die aktuelle Stadtseite verweist auf die Stadtwerke und ihr Glasfasernetz. Der Betreiber beschreibt individuelle Gewerbelösungen und eine standortbezogene Anschlussprüfung. 137 km Glasfaser und 80 Mio. kWh/a bleiben historische Angaben der bisherigen Strategie; nicht als heutiger Bestand bestätigt. Keine objektkonkrete Verfügbarkeit, unabhängigen Carrierwege oder Abwärmeabnahme zugesichert.",
       "action": "Als B-Prioritaet aufnehmen: bei Stadtwerken LE Netz-/Glasfaserprodukte, Waermenetz-Anschlussfaehigkeit und moegliche Abwaermeabnahme fuer 100-kW- bis 1-MW-Module klaeren.",
       "source": "Stadt Leinfelden-Echterdingen; Stadtwerke LE",
       "confidence": "hoch",
-      "tags": "Leinfelden-Echterdingen, Stadtwerke LE, Glasfaser, Waermeplanung, Abwaerme, Edge, Micro-DC"
+      "tags": "Leinfelden-Echterdingen, Stadtwerke LE, Glasfaser, Waermeplanung, Abwaerme, Edge, Micro-DC",
+      "revisionHistory": [
+        {
+          "updated": "2026-12-01",
+          "reason": "Alter Glasfaserpfad nachgewiesen 404; amtlichen Stadtverweis und Betreiberquelle direkt gelesen und archiviert.",
+          "previousRecord": {
+            "id": "id-2026-06-30-leinfelden-waerme-glasfaser",
+            "created": "2026-06-30",
+            "updated": "2026-06-30",
+            "title": "Leinfelden-Echterdingen koppelt W?rmeplanung, Stadtwerke und Glasfaserpfad",
+            "topic": "Standort",
+            "publishedDate": "2026-06-30",
+            "publisher": "Stadt Leinfelden-Echterdingen / Stadtwerke LE",
+            "sourceUrl": "https://www.leinfelden-echterdingen.de/Startseite/Stadtentwicklung/Glasfaserausbau.html ; https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E191560041/21248405/Kommunale%20W%C3%A4rmeplanung%20LE.pdf ; https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E1166304770/20577146/W%C3%A4rmenetzstrategie%20%E2%80%93%20Stadtwerke%20LE.pdf",
+            "summary": "Offizielle Stadtpfade zeigen Bebauungsplanung, Flaechennutzungsplanung, Glasfaserausbau, kommunale Waermeplanung und eine Stadtwerke-Waermenetzstrategie. Die ausgelesene Waermeplanung nennt unter anderem Abwaerme aus Industrie und Gewerbe, Abwasser, Geothermie, Stromnetzcheck sowie eine BEW-Studie fuer Waerme aus Abwasser im Gewerbegebiet Stetten Ost. Die Stadtwerke-Strategie nennt 137 km Glasfaserleitungen und 80 Mio. kWh/a Gesamtwaermelieferung. Kein direkter RZ-Fund, aber ein starker Edge-/Micro-DC-Pruefpfad fuer Abwaerme- und Carrier-Kopplung im Filderraum.",
+            "action": "Als B-Prioritaet aufnehmen: bei Stadtwerken LE Netz-/Glasfaserprodukte, Waermenetz-Anschlussfaehigkeit und moegliche Abwaermeabnahme fuer 100-kW- bis 1-MW-Module klaeren.",
+            "source": "Stadt Leinfelden-Echterdingen; Stadtwerke LE",
+            "confidence": "hoch",
+            "tags": "Leinfelden-Echterdingen, Stadtwerke LE, Glasfaser, Waermeplanung, Abwaerme, Edge, Micro-DC"
+          }
+        }
+      ]
     },
     {
       "id": "id-2026-06-30-neckar-fils-filder-screening",
@@ -10723,14 +10760,32 @@
     {
       "id": "id-2026-11-21-oberried-servervorlage",
       "created": "2026-11-21",
-      "updated": "2026-11-21",
+      "updated": "2026-12-01",
       "title": "Oberried: erneute Serverbeschaffung als Vorlage für 01.12.2026, kein Standortangebot",
       "topic": "Standort- und Infrastrukturprüfung",
-      "summary": "Die direkt gesicherte 20-seitige Sitzungsmappe für 01.12.2026 enthält auf Dateiseiten 18–19 Vorlage 69/2026 zur Beschaffung eines neuen Rathausservers. Beantragt werden Server und Installation mit rund 55.000 EUR sowie Lizenzen mit rund 6.000 EUR, zusammen rund 61.000 EUR laut Verwaltung; steuerliche Bezugsbasis nicht ausgewiesen. Der Mittelabfluss soll 2027 erfolgen. Die Verwaltung hält vorerst am eigenen Rathausserver fest und strebt langfristig einen sukzessiven Wechsel auf Cloud-Anwendungen an. Dies ist ein Beschlussantrag vor der Sitzung; eine erfolgte Vergabe oder ein Beschluss ist damit nicht nachgewiesen.",
-      "sourceUrl": "https://www.oberried.de/de/gemeinderat/?download=608",
-      "confidence": "Originalquelle direkt gelesen; Prüfgrenzen ausdrücklich benannt",
+      "summary": "Die direkt gesicherte 20-seitige Sitzungsmappe für 01.12.2026 enthält auf Dateiseiten 18–19 Vorlage 69/2026 zur Beschaffung eines neuen Rathausservers. Beantragt werden Server und Installation mit rund 55.000 EUR sowie Lizenzen mit rund 6.000 EUR, zusammen rund 61.000 EUR laut Verwaltung; steuerliche Bezugsbasis nicht ausgewiesen. Der Mittelabfluss soll 2027 erfolgen. Die Verwaltung hält vorerst am eigenen Rathausserver fest und strebt langfristig einen sukzessiven Wechsel auf Cloud-Anwendungen an. Dies ist ein Beschlussantrag vor der Sitzung; eine erfolgte Vergabe oder ein Beschluss ist damit nicht nachgewiesen. Die zusätzlich gesicherte amtliche Einladung nennt den Vorgang als Tagesordnungspunkt 4 am 01.12.2026 um 19:30 Uhr. Zum heutigen morgendlichen Abruf ist dies weiterhin eine angekündigte Beratung, kein Beschlussnachweis.",
+      "sourceUrl": "https://www.oberried.de/de/gemeinderat/?download=608; https://www.oberried.de/de/bekanntmachungen/?file=328&id=336",
+      "confidence": "Originalquelle direkt gelesen; Prüfgrenzen ausdrücklich benannt; neue Originaleinladung vollständig textlich und visuell geprüft.",
       "action": "Eigene Bewertung: kommunaler IT-Bedarf, keine ausgeschriebene freie Rechenzentrumsfläche. Beschluss und Umsetzung offen; ältere Servervorlagen dadurch nicht nachträglich als beschlossen darstellen.",
-      "tags": "Originalquelle, Teilprüfung, keine Anschlusszusage"
+      "tags": "Originalquelle, Teilprüfung, keine Anschlusszusage",
+      "revisionHistory": [
+        {
+          "updated": "2026-12-01",
+          "reason": "Zusätzliche amtliche Einladung statt doppeltem Serverbefund; kein Beschluss abgeleitet.",
+          "previousRecord": {
+            "id": "id-2026-11-21-oberried-servervorlage",
+            "created": "2026-11-21",
+            "updated": "2026-11-21",
+            "title": "Oberried: erneute Serverbeschaffung als Vorlage für 01.12.2026, kein Standortangebot",
+            "topic": "Standort- und Infrastrukturprüfung",
+            "summary": "Die direkt gesicherte 20-seitige Sitzungsmappe für 01.12.2026 enthält auf Dateiseiten 18–19 Vorlage 69/2026 zur Beschaffung eines neuen Rathausservers. Beantragt werden Server und Installation mit rund 55.000 EUR sowie Lizenzen mit rund 6.000 EUR, zusammen rund 61.000 EUR laut Verwaltung; steuerliche Bezugsbasis nicht ausgewiesen. Der Mittelabfluss soll 2027 erfolgen. Die Verwaltung hält vorerst am eigenen Rathausserver fest und strebt langfristig einen sukzessiven Wechsel auf Cloud-Anwendungen an. Dies ist ein Beschlussantrag vor der Sitzung; eine erfolgte Vergabe oder ein Beschluss ist damit nicht nachgewiesen.",
+            "sourceUrl": "https://www.oberried.de/de/gemeinderat/?download=608",
+            "confidence": "Originalquelle direkt gelesen; Prüfgrenzen ausdrücklich benannt",
+            "action": "Eigene Bewertung: kommunaler IT-Bedarf, keine ausgeschriebene freie Rechenzentrumsfläche. Beschluss und Umsetzung offen; ältere Servervorlagen dadurch nicht nachträglich als beschlossen darstellen.",
+            "tags": "Originalquelle, Teilprüfung, keine Anschlusszusage"
+          }
+        }
+      ]
     },
     {
       "id": "id-2026-11-22-hartheim-kirchweg",
@@ -10827,6 +10882,18 @@
       "confidence": "Amtliche Originalausgabe heruntergeladen und textlich ausgelesen; Seite 1 mit Datum und Glasfaserabschnitt visuell geprüft. Kommunale Planung, keine Betreiberzusage am Objekt.",
       "action": "Eigene Bewertung: Bauabschluss und Diensteaktivierung getrennt verfolgen. Für konkrete Objekte Anbieter, aktive Anschaltung, symmetrische Bandbreite, Leistungsvereinbarung, Leitungswege und getrennte Hauseinführungen gesondert bestätigen. Ausbauaussage nicht als heutige Rechenzentrumskonnektivität behandeln. Keine Kontaktaufnahme.",
       "tags": "Gundelfingen, Glasfaser, Ausbauplanung, 2027, Inbetriebnahme offen"
+    },
+    {
+      "id": "id-2026-12-01-denzlingen-kohlerhof",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "title": "Denzlingen Kohlerhof: Gewerberaum-Hinweis mit ungeklärter Verfügbarkeit und Rechenzentrumseignung",
+      "topic": "Standortsuche / Angebotsqualifizierung",
+      "summary": "Anbieterangaben: etwa 190 m² Gewerberaum im Erdgeschoss einer Fußgängerzone im Kohlerhof, zur Miete. Kleinanzeigen zeigt August 2026 als Verfügbarkeit, der Beschreibungstext Dezember 2026/Januar 2027. Die dort angezeigte Freiburger Adresse entspricht der Makleranschrift; Hausnummer und Flurstück des Objekts sind nicht bestätigt. Immobilie1 führt dasselbe Angebot unter Denzlingen. Beide Veröffentlichungen stammen von Sprenker & Röder und sind keine unabhängigen Bestätigungen.",
+      "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/vielseitige-gewerbeflaeche-in-bester-lage-von-denzlingen/3484216825-277-9355; https://www.immobilie1.de/79211-denzlingen-ladeneinzelhandel-vielseitige-gewerbeflache-in-bester-lage-von-denzlingen-32822725",
+      "confidence": "2 öffentliche Angebotsveröffentlichungen desselben Anbieters direkt gelesen und lokal archiviert. Keine Vermieterbestätigung oder technische Prüfung.",
+      "action": "Eigene Bewertung: niedrige Prüfpriorität für ein kleines Rechenzentrum; keine Eignungszusage. Objektadresse, aktuelle Verfügbarkeit, zulässige Nutzung, gesicherte Strombezugsleistung, unabhängige Carrierwege, Traglast, Brandschutz, Schall und durchgängige Kühlung offen. Komfortklimatisierung ist kein Nachweis einer geeigneten Rechenzentrumskühlung. Keine Container-Außenfläche bestätigt. Erst bei technischem Nachweis in die Standortliste übernehmen. Keine Kontaktaufnahme, Reservierung oder Bewerbung.",
+      "tags": "Denzlingen, Kohlerhof, Anbieterhinweis, Verfügbarkeit widersprüchlich, keine Standortfreigabe"
     }
   ],
   "gridChecks": [
@@ -11132,17 +11199,38 @@
     {
       "id": "id-2026-06-30-leinfelden-stadtwerke-glasfaser",
       "created": "2026-06-30",
-      "updated": "2026-06-30",
+      "updated": "2026-12-01",
       "site": "Leinfelden-Echterdingen / Stadtwerke LE",
       "carrier": "Stadtwerke LE / Glasfaserausbau",
       "serviceType": "Business Fiber",
       "bandwidth": "nicht genannt",
       "routeDiversity": "unbekannt",
       "status": "Indiz positiv",
-      "contact": "https://www.leinfelden-echterdingen.de/Startseite/Stadtentwicklung/Glasfaserausbau.html",
-      "notes": "Stadtwerke-Strategie nennt 137 km Glasfaserleitungen; objektkonkrete Verfuegbarkeit und SLA vor RZ-Bewertung klaeren.",
-      "source": "https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E1166304770/20577146/W%C3%A4rmenetzstrategie%20%E2%80%93%20Stadtwerke%20LE.pdf",
-      "tags": "Leinfelden-Echterdingen, Stadtwerke LE, Glasfaser, Edge"
+      "contact": "https://www.stadtwerke-le.de/de/Unsere-Produkte/Glasfaser",
+      "notes": "Stadtwerke-Strategie nennt 137 km Glasfaserleitungen; objektkonkrete Verfuegbarkeit und SLA vor RZ-Bewertung klaeren. Nachprüfung 01.12.2026: 137 km ist eine historische Strategieangabe, kein aktuell bestätigter Netzbestand. Betreiberseite beschreibt Gewerbelösungen und eine individuelle Standortprüfung; verfügbare Bandbreite, unabhängige Wege und vertragliche Verfügbarkeit am konkreten Objekt offen.",
+      "source": "https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E1166304770/20577146/W%C3%A4rmenetzstrategie%20%E2%80%93%20Stadtwerke%20LE.pdf; https://www.stadtwerke-le.de/de/Unsere-Produkte/Glasfaser",
+      "tags": "Leinfelden-Echterdingen, Stadtwerke LE, Glasfaser, Edge",
+      "revisionHistory": [
+        {
+          "updated": "2026-12-01",
+          "reason": "Alter Glasfaserpfad nachgewiesen 404; amtlichen Stadtverweis und Betreiberquelle direkt gelesen und archiviert.",
+          "previousRecord": {
+            "id": "id-2026-06-30-leinfelden-stadtwerke-glasfaser",
+            "created": "2026-06-30",
+            "updated": "2026-06-30",
+            "site": "Leinfelden-Echterdingen / Stadtwerke LE",
+            "carrier": "Stadtwerke LE / Glasfaserausbau",
+            "serviceType": "Business Fiber",
+            "bandwidth": "nicht genannt",
+            "routeDiversity": "unbekannt",
+            "status": "Indiz positiv",
+            "contact": "https://www.leinfelden-echterdingen.de/Startseite/Stadtentwicklung/Glasfaserausbau.html",
+            "notes": "Stadtwerke-Strategie nennt 137 km Glasfaserleitungen; objektkonkrete Verfuegbarkeit und SLA vor RZ-Bewertung klaeren.",
+            "source": "https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet/get/params_E1166304770/20577146/W%C3%A4rmenetzstrategie%20%E2%80%93%20Stadtwerke%20LE.pdf",
+            "tags": "Leinfelden-Echterdingen, Stadtwerke LE, Glasfaser, Edge"
+          }
+        }
+      ]
     },
     {
       "id": "id-2026-06-30-notzingen-telekom-evf",
@@ -11355,7 +11443,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-11-30",
+    "lastRun": "2026-12-01",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -11383,8 +11471,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-11-30",
-    "lastResearchSummary": "51 kommunale Teilprüfungen fortgeführt; keine neue gesicherte freie Rechenzentrumsfläche aus den heute ausgewerteten Quellen.",
+    "lastResearchRun": "2026-12-01",
+    "lastResearchSummary": "51 kommunale Teilprüfungen; 1 Denzlinger Angebotsbefund und 1 amtliche Dokumentauswertung ergänzt; 3 bestehende Datensätze mit erhaltener Vorfassung aktualisiert, darunter 2 Quellenkorrekturen. Kein neuer gesicherter Standort.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."

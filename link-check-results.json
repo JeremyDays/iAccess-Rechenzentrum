@@ -1,7 +1,7 @@
 {
-  "checked": 1705,
-  "ok": 1676,
-  "blocked": 29,
+  "checked": 1709,
+  "ok": 1670,
+  "blocked": 39,
   "broken": 0,
   "results": [
     {
@@ -27,6 +27,18 @@
       "ok": false,
       "blocked": true,
       "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 77,
+      "field": "sourceUrl",
+      "title": "Cron #2: 20 Gemeinden nach Ingelfingen/Kuenzelsau geprueft: keine belastbaren RZ-Flaechenfunde",
+      "url": "https://www.zweiflingen.de/",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.zweiflingen.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.zweiflingen.de', port=443) at 0x209153e6ab0>, 'Connection to www.zweiflingen.de timed out. (connect timeout=25)'))"
     },
     {
       "collection": "findings",
@@ -137,6 +149,102 @@
       "error": "HTTPSConnectionPool(host='www.hagnau.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
     },
     {
+      "collection": "pdfExtracts",
+      "index": 129,
+      "field": "sourceUrl",
+      "title": "Allmendstraße: Abwägung der Offenlage, Stand 18.04.2024",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27887&type=do",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27887&type=do",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 123,
+      "field": "additionalSourceUrl",
+      "title": "Allmendstraße: Bebauungsvorschriften, Satzungsfassung 18.04.2024",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27890&type=do",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27890&type=do",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 122,
+      "field": "additionalSourceUrl",
+      "title": "Allmendstraße: Begründung, Satzungsfassung 18.04.2024",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27901&type=do",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27901&type=do",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 121,
+      "field": "additionalSourceUrl",
+      "title": "Allmendstraße: Planzeichnung, Satzungsfassung 18.04.2024",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27889&type=do",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27889&type=do",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 130,
+      "field": "sourceUrl",
+      "title": "Allmendstraße: Satzungstext 18.04.2024 mit offenen Ausfertigungs- und Bekanntmachungsfeldern",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27888&type=do",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27888&type=do",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 132,
+      "field": "sourceUrl",
+      "title": "Allmendstraße: Spezielle artenschutzrechtliche Prüfung, Stand 18.04.2024",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27893&type=do",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27893&type=do",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 131,
+      "field": "sourceUrl",
+      "title": "Allmendstraße: Umweltbeitrag, Stand 18.04.2024",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27892&type=do",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27892&type=do",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 128,
+      "field": "sourceUrl",
+      "title": "Allmendstraße: Öffentliche Niederschrift 18.04.2024, Satzungsbeschluss Seite 6",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=28342&type=do",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=28342&type=do",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
       "collection": "sites",
       "index": 7,
       "field": "link",
@@ -144,6 +252,18 @@
       "url": "https://www.datacenters.com/ilk-internet-gmbh-albert-nestler",
       "status": 429,
       "finalUrl": "https://www.datacenters.com/ilk-internet-gmbh-albert-nestler",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "sites",
+      "index": 30,
+      "field": "additionalSourceUrl",
+      "title": "Allmendstraße 3196/28 – vorläufiger Prüfkandidat",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/to0050.asp?__ktonr=9092",
+      "status": 500,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/to0050.asp?__ktonr=9092",
       "ok": false,
       "blocked": true,
       "error": ""
@@ -6234,18 +6354,6 @@
     },
     {
       "collection": "findings",
-      "index": 77,
-      "field": "sourceUrl",
-      "title": "Cron #2: 20 Gemeinden nach Ingelfingen/Kuenzelsau geprueft: keine belastbaren RZ-Flaechenfunde",
-      "url": "https://www.zweiflingen.de/",
-      "status": 200,
-      "finalUrl": "https://www.zweiflingen.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
       "index": 76,
       "field": "sourceUrl",
       "title": "Cron #2: 20 weitere Gemeinden nach Abstatt geprueft: keine belastbaren RZ-Flaechenfunde",
@@ -7068,6 +7176,30 @@
       "url": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/gewerbebauplaetze",
       "status": 200,
       "finalUrl": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/gewerbebauplaetze",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 261,
+      "field": "sourceUrl",
+      "title": "Denzlingen Kohlerhof: Gewerberaum-Hinweis mit ungeklärter Verfügbarkeit und Rechenzentrumseignung",
+      "url": "https://www.immobilie1.de/79211-denzlingen-ladeneinzelhandel-vielseitige-gewerbeflache-in-bester-lage-von-denzlingen-32822725",
+      "status": 200,
+      "finalUrl": "https://www.immobilie1.de/79211-denzlingen-ladeneinzelhandel-vielseitige-gewerbeflache-in-bester-lage-von-denzlingen-32822725",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 261,
+      "field": "sourceUrl",
+      "title": "Denzlingen Kohlerhof: Gewerberaum-Hinweis mit ungeklärter Verfügbarkeit und Rechenzentrumseignung",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/vielseitige-gewerbeflaeche-in-bester-lage-von-denzlingen/3484216825-277-9355",
+      "status": 200,
+      "finalUrl": "https://www.kleinanzeigen.de/s-anzeige/vielseitige-gewerbeflaeche-in-bester-lage-von-denzlingen/3484216825-277-9355",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -9609,9 +9741,21 @@
       "index": 52,
       "field": "sourceUrl",
       "title": "Leinfelden-Echterdingen koppelt W?rmeplanung, Stadtwerke und Glasfaserpfad",
-      "url": "https://www.leinfelden-echterdingen.de/Startseite/Stadtentwicklung/Glasfaserausbau.html",
+      "url": "https://www.leinfelden-echterdingen.de/wirtschaft-und-infrastruktur/wirtschaftsfoerderung/netzwerke-und-kooperationen",
       "status": 200,
-      "finalUrl": "https://www.leinfelden-echterdingen.de/Startseite/Stadtentwicklung/Glasfaserausbau.html",
+      "finalUrl": "https://www.leinfelden-echterdingen.de/wirtschaft-und-infrastruktur/wirtschaftsfoerderung/netzwerke-und-kooperationen",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 52,
+      "field": "sourceUrl",
+      "title": "Leinfelden-Echterdingen koppelt W?rmeplanung, Stadtwerke und Glasfaserpfad",
+      "url": "https://www.stadtwerke-le.de/de/Unsere-Produkte/Glasfaser",
+      "status": 200,
+      "finalUrl": "https://www.stadtwerke-le.de/de/Unsere-Produkte/Glasfaser",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -10763,7 +10907,7 @@
       "title": "Neckar-Fils/Filder-Korridor: 20 offene Gemeinden ohne Direktfund gepr?ft",
       "url": "https://www.leinfelden-echterdingen.de/",
       "status": 200,
-      "finalUrl": "https://www.leinfelden-echterdingen.de/Startseite.html",
+      "finalUrl": "https://www.leinfelden-echterdingen.de/startseite",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -17598,18 +17742,6 @@
     },
     {
       "collection": "pdfExtracts",
-      "index": 129,
-      "field": "sourceUrl",
-      "title": "Allmendstraße: Abwägung der Offenlage, Stand 18.04.2024",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27887&type=do",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27887&type=do",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
       "index": 124,
       "field": "sourceUrl",
       "title": "Allmendstraße: Anbieterexposé GR14883",
@@ -17634,30 +17766,6 @@
     },
     {
       "collection": "pdfExtracts",
-      "index": 123,
-      "field": "additionalSourceUrl",
-      "title": "Allmendstraße: Bebauungsvorschriften, Satzungsfassung 18.04.2024",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27890&type=do",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27890&type=do",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 122,
-      "field": "additionalSourceUrl",
-      "title": "Allmendstraße: Begründung, Satzungsfassung 18.04.2024",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27901&type=do",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27901&type=do",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
       "index": 122,
       "field": "sourceUrl",
       "title": "Allmendstraße: Begründung, Satzungsfassung 18.04.2024",
@@ -17671,71 +17779,11 @@
     {
       "collection": "pdfExtracts",
       "index": 121,
-      "field": "additionalSourceUrl",
-      "title": "Allmendstraße: Planzeichnung, Satzungsfassung 18.04.2024",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27889&type=do",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27889&type=do",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 121,
       "field": "sourceUrl",
       "title": "Allmendstraße: Planzeichnung, Satzungsfassung 18.04.2024",
       "url": "https://www.baupilot.com/Files.ashx?File=d6c08eec-9827-4419-807a-040451b390c0.pdf",
       "status": 200,
       "finalUrl": "https://www.baupilot.com/Files.ashx?File=d6c08eec-9827-4419-807a-040451b390c0.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 130,
-      "field": "sourceUrl",
-      "title": "Allmendstraße: Satzungstext 18.04.2024 mit offenen Ausfertigungs- und Bekanntmachungsfeldern",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27888&type=do",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27888&type=do",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 132,
-      "field": "sourceUrl",
-      "title": "Allmendstraße: Spezielle artenschutzrechtliche Prüfung, Stand 18.04.2024",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27893&type=do",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27893&type=do",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 131,
-      "field": "sourceUrl",
-      "title": "Allmendstraße: Umweltbeitrag, Stand 18.04.2024",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27892&type=do",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27892&type=do",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 128,
-      "field": "sourceUrl",
-      "title": "Allmendstraße: Öffentliche Niederschrift 18.04.2024, Satzungsbeschluss Seite 6",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=28342&type=do",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=28342&type=do",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -18918,6 +18966,18 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 201,
+      "field": "sourceUrl",
+      "title": "Oberried – Einladung zur Gemeinderatssitzung am 01.12.2026 mit Serverbeschaffung als Tagesordnungspunkt 4",
+      "url": "https://www.oberried.de/de/bekanntmachungen/?file=328&id=336",
+      "status": 200,
+      "finalUrl": "https://www.oberried.de/de/bekanntmachungen/?file=328&id=336",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 110,
       "field": "sourceUrl",
       "title": "Oberried: Energieträger-Zensus 3,38 MB download",
@@ -19452,18 +19512,6 @@
       "url": "https://gewerbeimmo-freiburg.findyourland.de/object/79235/PROPERTY/aaefc293-961a-401d-a6b9-ccbb9a76a31f",
       "status": 200,
       "finalUrl": "https://gewerbeimmo-freiburg.findyourland.de/object/79235/PROPERTY/aaefc293-961a-401d-a6b9-ccbb9a76a31f",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "sites",
-      "index": 30,
-      "field": "additionalSourceUrl",
-      "title": "Allmendstraße 3196/28 – vorläufiger Prüfkandidat",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/to0050.asp?__ktonr=9092",
-      "status": 200,
-      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/to0050.asp?__ktonr=9092",
       "ok": true,
       "blocked": false,
       "error": ""

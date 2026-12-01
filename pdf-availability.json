@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-30",
-  "total": 201,
+  "checkedAt": "2026-12-01",
+  "total": 202,
   "localAvailable": 69,
-  "publicAvailable": 201,
-  "publicBlocked": 0,
+  "publicAvailable": 197,
+  "publicBlocked": 5,
   "publicUnavailable": 0,
   "items": [
     {
@@ -2192,11 +2192,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
+      "ok": false,
+      "blocked": true,
+      "status": 500,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=28342&type=do",
-      "contentType": "application/pdf; Charset=utf-8",
+      "contentType": "text/html",
       "error": ""
     },
     {
@@ -2209,11 +2209,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
+      "ok": false,
+      "blocked": true,
+      "status": 500,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27887&type=do",
-      "contentType": "application/pdf; Charset=utf-8",
+      "contentType": "text/html",
       "error": ""
     },
     {
@@ -2226,11 +2226,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
+      "ok": false,
+      "blocked": true,
+      "status": 500,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27888&type=do",
-      "contentType": "application/pdf; Charset=utf-8",
+      "contentType": "text/html",
       "error": ""
     },
     {
@@ -2243,11 +2243,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
+      "ok": false,
+      "blocked": true,
+      "status": 500,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27892&type=do",
-      "contentType": "application/pdf; Charset=utf-8",
+      "contentType": "text/html",
       "error": ""
     },
     {
@@ -2260,11 +2260,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
+      "ok": false,
+      "blocked": true,
+      "status": 500,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27893&type=do",
-      "contentType": "application/pdf; Charset=utf-8",
+      "contentType": "text/html",
       "error": ""
     },
     {
@@ -3420,6 +3420,23 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://www.gundelfingen.de/fileadmin/Dateien/Gundelfinger_Nachrichten/2026/GN-Seiten_2797.pdf",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Oberried",
+      "documentTitle": "Oberried – Einladung zur Gemeinderatssitzung am 01.12.2026 mit Serverbeschaffung als Tagesordnungspunkt 4",
+      "documentType": "Amtliche Sitzungseinladung / Kommunale Informationstechnik",
+      "pages": "1",
+      "publicUrl": "https://www.oberried.de/de/bekanntmachungen/?file=328&id=336",
+      "currentSourceUrl": "https://www.oberried.de/de/bekanntmachungen/?file=328&id=336",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.oberried.de/de/bekanntmachungen/?file=328&id=336",
       "contentType": "application/pdf",
       "error": ""
     }
