@@ -1,0 +1,47 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Versand durch Codex.
+
+Tagesbericht Rechenzentrum-Recherche | 02.12.2026
+Auslöser 07:26:15 Uhr Europe/Berlin; Recherche nach 07:30 Uhr ausgeführt. Vorlauf 01.12.2026 abgeschlossen. Kein heutiger Lauf und keine gemeinsame Sperre in den geprüften Laufverzeichnissen vorgefunden. Veröffentlichten Datenbestand vor Änderungen mit lokalem Bestand abgeglichen; kein doppelter Tagesbericht.
+
+Ergebnis und neue Quellen
+51 offene Gemeinden teilweise geprüft. 0 neue gesicherte freie Rechenzentrumsflächen, 0 neue kuratierte Befunde, Dokumentauswertungen, Standortdatensätze oder Partner. 0 neue Fotos, Illustrationen und technische Zeichnungen. Bestehende Sachbefunde erhalten; 1 Quellenkorrektur mit vollständiger Vorfassung. Neue Quellenadressen sind überwiegend ergänzende Nachrichten- oder Abrufpfade, keine automatisch neuen Sachbefunde.
+Der am 01.12.2026 qualifizierte Denzlinger Kohlerhof-Hinweis bleibt wegen widersprüchlicher Verfügbarkeit und fehlender technischer Nachweise offen. Keine Neubewertung als geeignete Rechenzentrumsfläche; keine Kontaktaufnahme oder Reservierung.
+
+Gezielte Nachprüfung offener Vorgänge
+Freiburg-Hochdorf: Die öffentliche Ratsabfrage vom 02.12.2026 zur Anhörung vom 30.11.2026 zeigt weiterhin leeren Abstimmungstext, leere Beschlussnummer und keine veröffentlichten Abstimmungen zum Vorgang G-26/215. Kein Protokollnachweis in der gezielt geprüften Akte. Das belegt keine ausgefallene Sitzung. Der Hauptausschuss wird als verhandelt geführt; daraus keine Zustimmung abgeleitet. Gemeinderat am 08.12.2026 bleibt als beschließender Termin getrennt. 3 zugehörige Originaldateien unverändert; keine heutige freie Anschlussleistung daraus abgeleitet.
+https://ris.freiburg.de/meeting?id=2026-OR_HD-253
+Oberried: Die nach dem angekündigten Sitzungstermin 01.12.2026 erneut geprüfte Übersichtsseite enthält weiterhin die Einladung mit Beratungsunterlagen, aber keinen dort veröffentlichten neuen Protokollnachweis zur Serverbeschaffung. Die erneut gesicherte 20-seitige Vorlage ist unverändert. Beschluss und tatsächliche Beauftragung bleiben offen; nicht als gescheitert oder beschlossen bewertet.
+https://www.oberried.de/de/gemeinderat/
+Netze BW Weier–Eichstetten: Betreiber nennt weiterhin die EU-weite Ausschreibung für Bauabschnitt 2 und ein Einreichungsfenster Oktober 2026 bis Februar 2027 für mehrere Abschnitte der Maßnahme B. Bereits erfassten Genehmigungsstand und fehlende konkrete Bezugsleistung nicht doppelt als neue Erkenntnis gezählt. 3 verlinkte Originalpläne erneut gesichert und ausgelesen; unverändert gegenüber vorhandenen Archivfassungen.
+https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/weier-eichstetten
+
+Nachrichtenprüfung
+Heise/iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem sowie regionale Presse, Betreiber-, Stadtwerke- und Netzquellen breit gesucht. Direkt erreichbare Inhalte lokal archiviert; Suchtreffer, ältere Meldungen, Zustimmungsoberflächen und tatsächliche Artikel getrennt bewertet. Der neue Golem-Abruf zeigte eine Zustimmungsoberfläche; keine vollständige Artikelsichtung behauptet. Keine Bezahlschranke oder Anmeldung umgangen.
+Die KIT-Originalmeldung zum modularen KI-Rechenzentrum am Campus Nord wurde mit dem vorhandenen Standortdatensatz abgeglichen: bereits erfasst, kein frei angebotenes Grundstück. Die neue Ringsheimer Mitteilung zum Leitungsbau ist ein Netzausbaukontext, keine Zusage freier Verbrauchsleistung. Meldungen außerhalb Baden-Württembergs nicht als lokale Standortangebote übernommen.
+https://www.kit.edu/kit/pi_2026_076_neues-ki-rechenzentrum-am-kit.php
+https://ringsheim.de/startseite/verwaltung%2B_%2Bpolitik/aktuelles%2Bvom%2B01_12_2026.html
+
+Lokales Quellenarchiv, PDFs und Gutachten
+761 unterschiedliche Adressen versucht; 728 lokal archiviert; 8 erstmals im Quellenarchiv verzeichnet. 104 unterschiedliche PDF-Dateifassungen mit zusammen 1693 Dateiseiten; 1 erstmals im Archiv verzeichneter PDF-Dateiinhalt. 17 Dateifassungen mit Auslesegrenzen; keine vollständige Texterkennung behauptet. Unveränderte Originaldateien anhand ihrer Datei-Hashes erkannt und vorhandene Auszüge wiederverwendet.
+Neu gesichert und ausgelesen: Emmendingen aktuell vom 02.12.2026, 16 Seiten. In der Textauswertung kein Treffer der untersuchten Rechenzentrums-, Anschluss- und Gewerbeflächenbegriffe; daraus keine vollständige sachliche Negativprüfung der Stadt abgeleitet. Keine neue kuratierte PDF-Auswertung und kein neues unmittelbares Rechenzentrumsgutachten. Kein Fragen-PDF erforderlich. Keine technischen Zeichnungen erzeugt oder ungeprüfte Bilder übernommen.
+https://www.emmendingen.de/fileadmin/Dateien/Dateien/Amtsblatt/Amtsblatt_2026/EMA_02.12.2026.pdf
+
+Geprüfte Gemeinden
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen.
+Gemeinden mit neu gesichertem Rechenzentrumsflächenfund: 0. Gemeinden ohne neuen gesicherten Fund / weiterhin offen: alle 51. Quellenkategorien Gemeindeseite, Ratsinformationssystem, Bebauungspläne/Flächennutzungsplan, Amtsblatt und Wirtschaftsquellen anhand Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme und Sondergebiet geprüft. Fehlende Zugänge und Kategorien in der lokalen Prüfmatrix festgehalten. 51 Teilprüfungen sind keine 51 vollständigen Aktenprüfungen. Nicht gefunden bedeutet nicht widerlegt. Alle bleiben systematisch offen.
+
+PDF-Verfügbarkeit und Linkprüfung
+1 nachgewiesen defekten alten Maselheimer Gemeindepfad durch die direkt geprüfte amtliche Startseite ersetzt. 1 bestehender Datensatz mit vollständiger Vorfassung aktualisiert; keine neue fachliche Bewertung von Maselheim und keine zusätzliche vollständige Gemeindeteilprüfung gezählt.
+202 erfasste Dokumentquellen geprüft: 198 erreichbar, 4 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 69 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1709 unterschiedliche öffentliche Links geprüft: 1662 erreichbar, 47 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+
+Fragen, Uploads, Partner und Statistikänderungen
+0 neue oder freigegebene Fragen, 0 verdächtige Fragen, 0 neue manuelle Uploads im Datenbestand und im Upload-Ordner, 0 verarbeitet. Keine Freigabeentscheidung erforderlich. Kein Fragen-PDF erstellt.
+Kuratierter Bestand unverändert: 262 Befunde, 202 Dokumentauswertungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 34 Standortdatensätze, 24 Unternehmen, 39 Bebauungs-/Gewerbepläne, 5 Medien, 9 technische Originalzeichnungen. Neue Quellen, PDFs, Fotos, Zeichnungen, Standorte, Unternehmen und Anforderungen in den kuratierten Bereichen jeweils +0. Tagesabdeckung: 51 Teilprüfungen. Die Standortzahl ist keine Zahl bestätigt freier Flächen.
+
+Offene Zugänge und nächster Schritt
+Mehrere Ratszugänge bleiben eingeschränkt, darunter Freiamt und Staufen. Nicht prüfbare oder auf Oberflächen reduzierte Zugänge nicht als vollständige Prüfung bewertet. Tatsächliche Beratungs- und Beschlussergebnisse erst nach Veröffentlichungsnachweis übernehmen; technische Eignung und Grundstücksverfügbarkeit weiter gesondert klären. Keine Rechteausweitung und keine externen Anfragen ausgeführt. Die bereits am 30.11.2026 gemeldete historische Nachweislücke vom 29.11.2026 nicht erneut als neuer Fehler gemeldet.
+Nur Website-Daten, Prüfdateien und Tagesbericht zur Veröffentlichung ausgewählt. Keine Laufzeitordner, Zugangsdaten, lokalen Sicherungen oder Roharchive veröffentlicht.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-02.txt

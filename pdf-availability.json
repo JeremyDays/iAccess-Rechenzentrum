@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "total": 202,
   "localAvailable": 69,
-  "publicAvailable": 197,
-  "publicBlocked": 5,
+  "publicAvailable": 198,
+  "publicBlocked": 4,
   "publicUnavailable": 0,
   "items": [
     {
@@ -2192,11 +2192,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": false,
-      "blocked": true,
-      "status": 500,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=28342&type=do",
-      "contentType": "text/html",
+      "contentType": "application/pdf; Charset=utf-8",
       "error": ""
     },
     {
