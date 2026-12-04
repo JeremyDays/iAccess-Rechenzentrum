@@ -1,0 +1,54 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Versand durch Codex.
+
+Tagesbericht Rechenzentrum-Recherche | 04.12.2026
+Auslöser 07:25:28 Uhr Europe/Berlin; Recherche nach 07:30 Uhr ausgeführt. Vorlauf 03.12.2026 abgeschlossen, heutiger Lauf zuvor nicht ausgeführt und keine gemeinsame Sperre in den geprüften Laufverzeichnissen vorgefunden. Veröffentlichten Datenbestand vor Änderungen mit lokalem Bestand abgeglichen. Keine zusätzliche Zeitsteuerung und kein doppelter Tagesbericht.
+
+Ergebnis und neue Quellen
+51 offene Gemeinden teilweise geprüft. 1 Grundstückshinweis in March-Hugstetten qualifiziert und 1 Originalexposé ausgewertet. Keine neue gesicherte freie Rechenzentrumsfläche, keine neue zugesicherte Strombezugsleistung. 0 neue Standortdatensätze, Partner, Fotos, Illustrationen oder technische Zeichnungen. Alle bisherigen Sachdatensätze erhalten. Veraltete Datumszeile der Website auf den heutigen Recherchetag korrigiert.
+
+March-Hugstetten – MSI 144681893
+Anbieter nennt etwa 4.470 m² Gewerbegrundstück in March-Hugstetten. Überschrift Kaufobjekt bzw. Grundstück zum Kauf steht neben Beschreibung Erbbaurecht oder Pacht; Laufzeitfeld 99 Jahre. Konditionen und Preis individuell auf Anfrage. Keine genaue Objektadresse oder Flurstücksnummer, kein bestätigter Übergabetermin und keine konkrete zulässige Rechenzentrumsnutzung veröffentlicht. Die Freiburger Adresse im Exposé ist die Makleranschrift, nicht die Grundstücksadresse.
+Eigene Bewertung: bedingter Flächenhinweis für die weitere Standortsuche, kein geeigneter oder gesichert verfügbarer Rechenzentrumsstandort. Zuerst genaue Lage, Eigentümerberechtigung, Vertragsform, Verfügbarkeit und Bauleitplanung klären; danach gesicherte Strombezugsleistung, unabhängige Carrierwege, Altlasten/Baugrund, Hochwasser, Schall, Brandschutz, Kühlung, Wasser und Abwärmeabnahme. Bahnhofsnähe und Anbieterfoto belegen weder technische Erschließung noch Parzellenlage. Keine Anfrage, Bestellung, Bewerbung oder Reservierung.
+Anbieterseite und 3-seitiges Originalexposé vollständig textlich und visuell geprüft und lokal archiviert. Sie stammen von derselben Quelle, keine unabhängigen Bestätigungen. Veröffentlichungstag des Angebots nicht bestätigt; nicht als neu auf den Markt gekommen ausgegeben. Bahnhofsmotiv auf dem Deckblatt ist kein Nachweis der Grundstückslage oder einer Rechenzentrumsanlage und wurde nicht in den Medienbestand übernommen. Keine neue Grundstücksadresse aus der Freiburger Kontaktanschrift abgeleitet.
+https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/
+https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/?pdf=
+
+Weitere Flächenprüfung
+Gewerbepark Breisgau: offizielle Flächenangebotsseite erneut gesichert und mit dem bestehenden Befund abgeglichen. Allgemeine Grundstücks- und Büroangebote ergeben keine objektkonkrete Rechenzentrumseignung oder neue Anschlusszusage. Nicht doppelt erfasst.
+https://www.gewerbepark-breisgau.de/flaechenangebote-mietangebote/
+Emmendingen Am Elzdamm: neuer Suchhinweis auf eine gewerbliche Außenfläche nicht allein aus Suchtreffern übernommen. Der direkte Portalabruf lieferte 401. Keine bestätigte heutige Verfügbarkeit, Nutzung oder technische Eignung daraus abgeleitet; kein neuer Standortdatensatz.
+Die bereits erfassten Denzlinger Hallenhinweise bleiben wegen offener Adresse, Vertrags-/Mietgegenstand und technischen Nachweisen bedingt. Keine Kontaktaufnahme oder Reservierung.
+
+Gezielte Nachprüfung offener Vorgänge
+Freiburg-Hochdorf: Die öffentliche Ratsabfrage vom 04.12.2026 zur Anhörung vom 30.11.2026 enthält zum Umspannwerksvorgang G-26/215 weiterhin leeren Abstimmungstext, leere Beschlussnummer und keine veröffentlichten Abstimmungen. Kein Protokollnachweis in der gezielt geprüften Akte. Dies belegt keine ausgefallene Sitzung. Gemeinderatstermin 08.12.2026 und Anhörung getrennt gehalten; keine verfügbare Kundenanschlussleistung abgeleitet. Zugehörige 3 Originaldateien unverändert.
+https://ris.freiburg.de/meeting?id=2026-OR_HD-253
+Oberried: nach dem angekündigten Sitzungstermin 01.12.2026 erneut geprüfte Übersichtsseite enthält weiterhin die Einladung mit Beratungsunterlagen, aber keinen dort neu veröffentlichten Protokollnachweis zur Serverbeschaffung. 20-seitige Vorlage unverändert. Beschluss und Beauftragung offen. Ein Protokoll vom 11.12.2023 nicht dem aktuellen Termin zugeordnet.
+https://www.oberried.de/de/gemeinderat/
+
+Nachrichtenprüfung
+Heise/iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem sowie regionale Presse, Betreiber-, Stadtwerke- und Netzquellen breit gesucht. Direkt erreichbare Artikel und Themenseiten lokal gesichert; Suchtreffer, ältere Meldungen, Zugriffsoberflächen und tatsächliche Inhalte getrennt betrachtet. Keine vollständige Sichtung sämtlicher Bezahlinhalte behauptet; keine Anmeldung oder Rechteausweitung vorgenommen. Überregionale Rechenzentrums- und Anschlussmeldungen sind keine örtlichen Flächen- oder Leistungsangebote. Flächensuche um Originalanbieter im Freiburger Umland und den Gewerbepark Breisgau erweitert.
+
+Lokales Quellenarchiv, PDFs und Gutachten
+764 unterschiedliche Adressen versucht; 733 lokal archiviert; 8 erstmals im Quellenarchiv verzeichnet. 100 unterschiedliche PDF-Dateifassungen mit zusammen 1662 Dateiseiten; 4 erstmals im Archiv verzeichnete PDF-Dateiinhalte. Neue Adressen und Datei-Hashes sind nicht automatisch neue Sachbefunde. 14 Dateifassungen mit Auslesegrenzen; keine vollständige Texterkennung behauptet. Unveränderte Originaldateien anhand ihrer Datei-Hashes erkannt und vorhandene Auszüge wiederverwendet.
+Neu kuratiert: 3-seitiges MSI-Originalexposé March, vollständig ausgelesen und alle Seiten nach Poppler-Rendering visuell geprüft. Weitere erstmals archivierte Inhalte: Vogtsburger Einladung zur Oberrotweiler Sitzung 11.12.2026 (1 Seite), Merdinger Mitteilungsblatt 03.12.2026 (16 Seiten) sowie Freiamter Mitteilungsblatt 26.11.2026 (12 Seiten). 2 Merdinger Adressen liefern denselben PDF-Inhalt und wurden nicht als 2 unterschiedliche Dokumente gezählt. Freiamter Novemberausgabe nicht als heutige Ausgabe ausgegeben. Kein neuer unmittelbarer Rechenzentrumsflächen- oder Anschlussnachweis aus diesen Textauszügen; keine vollständige sachliche Negativprüfung der Gemeinden.
+Kein neues rechenzentrumsbezogenes technisches Gutachten. Keine technischen Zeichnungen erzeugt; gewöhnliche Angebots- oder Symbolbilder nicht als Rechenzentrumsbilder veröffentlicht. Keine neue öffentliche PDF-Kopie erforderlich; Originalexposé verlinkt und dauerhaft lokal archiviert.
+
+Geprüfte Gemeinden
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen.
+Gemeinden mit neu gesichertem Rechenzentrumsflächenfund: 0. Gemeinden ohne neuen gesicherten Fund / weiterhin offen: alle 51. Marcher Anbieterhinweis ist kein gesicherter Rechenzentrumsflächenfund. Alle bleiben systematisch offen. Quellenkategorien Gemeindeseite, öffentlicher Ratszugang, Bebauungspläne/Flächennutzungsplan, Amtsblatt und Wirtschaftsquellen anhand Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme und Sondergebiet abgeglichen. Fehlende Zugänge und Kategorien in der lokalen Prüfmatrix festgehalten. 51 Teilprüfungen sind keine 51 vollständigen Aktenprüfungen. Nicht gefunden bedeutet nicht widerlegt.
+
+PDF-Verfügbarkeit und Linkprüfung
+1 nachgewiesen defekten älteren Gemeindepfad Unterschneidheim durch die direkt geprüfte amtliche Startseite ersetzt. 1 bestehender Datensatz mit vollständiger Vorfassung aktualisiert. Keine neue fachliche Gemeindebewertung und keine zusätzliche vollständige Teilprüfung gezählt.
+203 erfasste Dokumentquellen geprüft: 199 erreichbar, 4 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1713 unterschiedliche öffentliche Links geprüft: 1684 erreichbar, 29 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+
+Fragen, Uploads, Partner und Statistikänderungen
+0 neue oder freigegebene Fragen, 0 verdächtige Fragen. Datenbank und Ordner pdfs/manual-uploads/ geprüft: 0 neue manuelle Uploads, 0 verarbeitet. Kein Fragen-PDF erforderlich. Keine Kontaktaufnahme, Reservierung, Bewerbung oder Antragstellung.
+Kuratierter Bestand: 265 Befunde (+1), 203 Dokumentauswertungen (+1), 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 34 Standortdatensätze (+0), 24 Unternehmen (+0), 39 Bebauungs-/Gewerbepläne, 5 Medien (+0), 9 technische Originalzeichnungen (+0) und 15 Anforderungen (+0). Alle bisherigen fachlichen Bewertungen erhalten; 1 Quellenkorrektur mit vollständiger Vorfassung. Tagesabdeckung: 51 Teilprüfungen. Die Standortzahl ist keine Zahl bestätigt freier Flächen.
+
+Offene Zugänge und nächster Schritt
+Mehrere Ratszugänge bleiben eingeschränkt oder nur als Oberfläche erreichbar. Konkrete Aktenlücken in der lokalen Prüfmatrix dokumentiert. Für March zunächst genaue Lage, Eigentümerverfügbarkeit, Vertragsform und Baurecht klären; erst danach belastbare technische Eignung ableiten. Keine automatische Eignungszusage aus Flächengröße, Bahnhofsnähe, allgemeinen Glasfaseranzeigen oder Netzprojekten. Beschlüsse erst nach Veröffentlichungsnachweis übernehmen. Historische gemeldete Laufnachweislücke vom 29.11.2026 nicht erneut als neuen Fehler ausgegeben.
+Nur Website-Daten, Prüfdateien und Tagesbericht zur Veröffentlichung ausgewählt. Keine Laufzeitordner, Zugangsdaten, lokalen Sicherungen oder Roharchive veröffentlicht.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-04.txt

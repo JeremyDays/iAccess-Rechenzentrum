@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-03",
-  "total": 202,
+  "checkedAt": "2026-12-04",
+  "total": 203,
   "localAvailable": 70,
-  "publicAvailable": 197,
-  "publicBlocked": 5,
+  "publicAvailable": 199,
+  "publicBlocked": 4,
   "publicUnavailable": 0,
   "items": [
     {
@@ -1784,12 +1784,12 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": false,
-      "blocked": true,
-      "status": null,
-      "finalUrl": "",
-      "contentType": "",
-      "error": "HTTPSConnectionPool(host='stadt.vogtsburg.de', port=443): Max retries exceeded with url: /bekanntmachungen/20260424_Kleinhartaecker_III_OeBekanntmachung_fruehz_Beteiligung_einzeln_sig.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://stadt.vogtsburg.de/bekanntmachungen/20260424_Kleinhartaecker_III_OeBekanntmachung_fruehz_Beteiligung_einzeln_sig.pdf",
+      "contentType": "application/pdf",
+      "error": ""
     },
     {
       "municipality": "Überregional",
@@ -2194,9 +2194,9 @@
       "localBytes": 0,
       "ok": true,
       "blocked": false,
-      "status": 298,
+      "status": 200,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=28342&type=do",
-      "contentType": "text/html",
+      "contentType": "application/pdf; Charset=utf-8",
       "error": ""
     },
     {
@@ -2209,9 +2209,9 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
+      "ok": false,
+      "blocked": true,
+      "status": 500,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27887&type=do",
       "contentType": "text/html",
       "error": ""
@@ -2821,11 +2821,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": false,
-      "blocked": true,
-      "status": 500,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
       "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
-      "contentType": "text/html; charset=utf-8",
+      "contentType": "application/pdf",
       "error": ""
     },
     {
@@ -3437,6 +3437,23 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://www.oberried.de/de/bekanntmachungen/?file=328&id=336",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "March",
+      "documentTitle": "MSI 144681893: Gewerbegrundstück in Bahnhofsnähe, March-Hugstetten",
+      "documentType": "Maklerexposé / Flächenhinweis",
+      "pages": "3",
+      "publicUrl": "https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/?pdf=",
+      "currentSourceUrl": "https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/?pdf=",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/?pdf=",
       "contentType": "application/pdf",
       "error": ""
     }

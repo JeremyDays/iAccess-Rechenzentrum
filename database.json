@@ -5656,6 +5656,22 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/www.oberried.de/de49dfa4144a6118.pdf",
       "tags": "Originalquelle, Oberried, Servervorlage, Einladung, Beschluss offen"
+    },
+    {
+      "id": "id-2026-12-04-pdf-01",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "municipality": "March",
+      "documentTitle": "MSI 144681893: Gewerbegrundstück in Bahnhofsnähe, March-Hugstetten",
+      "documentType": "Maklerexposé / Flächenhinweis",
+      "pages": "3",
+      "keyFacts": "3 Originalseiten vollständig textlich und visuell geprüft. Etwa 4.470 m² Grundstück, Anbieter nennt Hugstetten. Überschrift Kaufobjekt, Beschreibung dagegen Erbbaurecht oder Pacht, Laufzeitfeld 99 Jahre; Konditionen auf Anfrage.",
+      "technicalFacts": "Keine zugesicherte Strombezugsleistung, objektkonkrete Carriererschließung oder technische Rechenzentrumsauslegung genannt.",
+      "planningFacts": "Keine genaue Objektadresse, Flurstücksnummer, Bauleitplanfestsetzung oder bestätigte aktuelle Grundstücksverfügbarkeit. Kontaktanschrift in Freiburg ist Makleranschrift. Bahnhofsmotiv ist kein Nachweis der Grundstückslage oder einer technischen Anlage.",
+      "sourceUrl": "https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/?pdf=",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/msi-gewerbeimmobilien.de/e24322f6b013b4ef.pdf",
+      "tags": "Originalquelle, March-Hugstetten, Anbieterangabe, Vertragsform offen, kein gesicherter Standort"
     }
   ],
   "media": [
@@ -7390,7 +7406,7 @@
       "publishedDate": "2026-07-14",
       "topic": "Kommunalrecherche Baden-Wuerttemberg",
       "publisher": "Kommunale Primaerquellen BW",
-      "sourceUrl": "https://www.gemeinde-goeggingen.de/startseite; https://www.iggingen.de/startseite; https://www.leinzell.de/de/startseite; https://www.schechingen.de/startseite; https://www.bartholomae.de/; https://www.boebingen.de/; https://www.heubach.de/,Lde/start; https://heuchlingen.de/; https://www.moegglingen.de/startseite; https://www.schwaebisch-gmuend.de/startseite.html; https://www.waldstetten.de/startseite; https://www.durlangen.de/startseite; https://www.mutlangen.de/,Lde/1452185.html; https://www.ruppertshofen.de/; https://www.spraitbach.de/; https://www.tannhausen.de/startseite; https://www.unterschneidheim.de/de/startseite; https://www.abtsgmuend.de/startseite; https://www.stadt-lorch.de/start; https://www.oberkochen.de/willkommen",
+      "sourceUrl": "https://www.gemeinde-goeggingen.de/startseite; https://www.iggingen.de/startseite; https://www.leinzell.de/de/startseite; https://www.schechingen.de/startseite; https://www.bartholomae.de/; https://www.boebingen.de/; https://www.heubach.de/,Lde/start; https://heuchlingen.de/; https://www.moegglingen.de/startseite; https://www.schwaebisch-gmuend.de/startseite.html; https://www.waldstetten.de/startseite; https://www.durlangen.de/startseite; https://www.mutlangen.de/,Lde/1452185.html; https://www.ruppertshofen.de/; https://www.spraitbach.de/; https://www.tannhausen.de/startseite; https://www.unterschneidheim.de/; https://www.abtsgmuend.de/startseite; https://www.stadt-lorch.de/start; https://www.oberkochen.de/willkommen",
       "title": "Cron #2 Zusatzlauf: 20 Gemeinden nach Eschach/Goeggingen geprueft: keine belastbaren RZ-Flaechenfunde",
       "summary": "Fortsetzung der Coverage nach Eschach: Geprueft wurden Goeggingen, Iggingen, Leinzell, Schechingen, Bartholomae, Boebingen an der Rems, Heubach, Heuchlingen, Moegglingen, Schwaebisch Gmuend, Waldstetten, Durlangen, Mutlangen, Ruppertshofen, Spraitbach, Tannhausen, Unterschneidheim, Abtsgmuend, Lorch, Oberkochen ueber offizielle kommunale Startseiten und automatisch entdeckte Bau-/Gewerbe-/Breitband-/Rats-/Energiepfade. Kein belastbarer Treffer zu Rechenzentrum, Datacenter/Data Center oder Serverfarm.",
       "relevance": "Mittlere Vorfilter nur bei konkretem Flaechen-/Netzanlass: Heubach, Lorch, Oberkochen, Schwaebisch Gmuend. Freiburg/Denzlingen/Emmendingen wurden parallel revalidiert; kein neuer konkreter Flaechen-/Carrier-Hinweis.",
@@ -7406,7 +7422,38 @@
         "Glasfaser",
         "kein RZ-Fund"
       ],
-      "archiveNote": "Offizielle kommunale Quellen wurden fuer lokale Archivierung ueber sourceUrl hinterlegt; Prioritaetsquellen revalidiert: Denzlingen 110-kV-Netzverstaerkung, Denzlingen Wirtschaftsstandort, Emmendingen Bauen/Wirtschaft Suche, Freiburg Gewerbeflaechen/Wirtschaft."
+      "archiveNote": "Offizielle kommunale Quellen wurden fuer lokale Archivierung ueber sourceUrl hinterlegt; Prioritaetsquellen revalidiert: Denzlingen 110-kV-Netzverstaerkung, Denzlingen Wirtschaftsstandort, Emmendingen Bauen/Wirtschaft Suche, Freiburg Gewerbeflaechen/Wirtschaft.",
+      "revisionHistory": [
+        {
+          "updated": "2026-12-04",
+          "reason": "Alter Gemeindepfad nachgewiesen 404; amtliche Gemeindestartseite direkt geprüft und gesichert. Keine neue fachliche Gemeindebewertung.",
+          "previousRecord": {
+            "id": "id-2026-07-14-cron2-ostalb-20-screening-b",
+            "date": "2026-07-14",
+            "publishedDate": "2026-07-14",
+            "topic": "Kommunalrecherche Baden-Wuerttemberg",
+            "publisher": "Kommunale Primaerquellen BW",
+            "sourceUrl": "https://www.gemeinde-goeggingen.de/startseite; https://www.iggingen.de/startseite; https://www.leinzell.de/de/startseite; https://www.schechingen.de/startseite; https://www.bartholomae.de/; https://www.boebingen.de/; https://www.heubach.de/,Lde/start; https://heuchlingen.de/; https://www.moegglingen.de/startseite; https://www.schwaebisch-gmuend.de/startseite.html; https://www.waldstetten.de/startseite; https://www.durlangen.de/startseite; https://www.mutlangen.de/,Lde/1452185.html; https://www.ruppertshofen.de/; https://www.spraitbach.de/; https://www.tannhausen.de/startseite; https://www.unterschneidheim.de/de/startseite; https://www.abtsgmuend.de/startseite; https://www.stadt-lorch.de/start; https://www.oberkochen.de/willkommen",
+            "title": "Cron #2 Zusatzlauf: 20 Gemeinden nach Eschach/Goeggingen geprueft: keine belastbaren RZ-Flaechenfunde",
+            "summary": "Fortsetzung der Coverage nach Eschach: Geprueft wurden Goeggingen, Iggingen, Leinzell, Schechingen, Bartholomae, Boebingen an der Rems, Heubach, Heuchlingen, Moegglingen, Schwaebisch Gmuend, Waldstetten, Durlangen, Mutlangen, Ruppertshofen, Spraitbach, Tannhausen, Unterschneidheim, Abtsgmuend, Lorch, Oberkochen ueber offizielle kommunale Startseiten und automatisch entdeckte Bau-/Gewerbe-/Breitband-/Rats-/Energiepfade. Kein belastbarer Treffer zu Rechenzentrum, Datacenter/Data Center oder Serverfarm.",
+            "relevance": "Mittlere Vorfilter nur bei konkretem Flaechen-/Netzanlass: Heubach, Lorch, Oberkochen, Schwaebisch Gmuend. Freiburg/Denzlingen/Emmendingen wurden parallel revalidiert; kein neuer konkreter Flaechen-/Carrier-Hinweis.",
+            "action": "Coverage nach Oberkochen/Baden-Baden fortsetzen; fehlerhaft vorbefuellte Ostalbkreis-Districts wurden von Heidenheim auf Ostalbkreis korrigiert. Freiburg/Denzlingen/Emmendingen bei konkreten Flaechen-/Netz-/Carrier-Hinweisen sofort vorziehen.",
+            "status": "neu aufgenommen",
+            "tags": [
+              "Kommunalrecherche",
+              "Baden-Wuerttemberg",
+              "Heidenheim",
+              "Ostalbkreis",
+              "Bebauungsplaene",
+              "Gewerbe",
+              "Glasfaser",
+              "kein RZ-Fund"
+            ],
+            "archiveNote": "Offizielle kommunale Quellen wurden fuer lokale Archivierung ueber sourceUrl hinterlegt; Prioritaetsquellen revalidiert: Denzlingen 110-kV-Netzverstaerkung, Denzlingen Wirtschaftsstandort, Emmendingen Bauen/Wirtschaft Suche, Freiburg Gewerbeflaechen/Wirtschaft."
+          }
+        }
+      ],
+      "updated": "2026-12-04"
     },
     {
       "id": "id-2026-07-14-cron3-badenbaden-karlsruhe-20-screening",
@@ -11037,6 +11084,19 @@
       "confidence": "Original-Anbieterseite direkt gelesen und archiviert. Innere Widersprüche ausdrücklich erhalten. Keine Vermieterbestätigung oder technische Prüfung.",
       "action": "Eigene Bewertung: zunächst geringe Prüfpriorität bis Flächenumfang, Mietgegenstand und Objektadresse eindeutig sind. Keine der widersprüchlichen Flächen als gesichert ausgewählt oder addiert. Rechenzentrumsnutzung, gesicherte Stromleistung, unabhängige Carrierwege, Traglast, Brandschutz, Schall, Kühlung und Außenflächenrechte offen. Elektroheizung ist kein Nachweis ausreichender elektrischer Bezugsleistung. Keine Kontaktaufnahme oder Exposé-Anforderung.",
       "tags": "Denzlingen, MOSS p6184631, Hallenangebot, Flächenwiderspruch, kein gesicherter Standort"
+    },
+    {
+      "id": "id-2026-12-04-march-msi-144681893",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "title": "March-Hugstetten: Grundstückshinweis mit offener Vertragsform und Rechenzentrumseignung",
+      "topic": "Standortsuche / Angebotsqualifizierung",
+      "publisher": "MSI Gewerbeimmobilien GmbH",
+      "sourceUrl": "https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/; https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/?pdf=",
+      "summary": "Anbieter nennt etwa 4.470 m² Gewerbegrundstück in March-Hugstetten. Überschrift Kaufobjekt bzw. Grundstück zum Kauf steht neben Beschreibung Erbbaurecht oder Pacht; Laufzeitfeld 99 Jahre. Konditionen und Preis individuell auf Anfrage. Keine genaue Objektadresse oder Flurstücksnummer, kein bestätigter Übergabetermin und keine konkrete zulässige Rechenzentrumsnutzung veröffentlicht. Die Freiburger Adresse im Exposé ist die Makleranschrift, nicht die Grundstücksadresse.",
+      "confidence": "Öffentliche Original-Anbieterseite und 3-seitiges Originalexposé vollständig textlich und visuell geprüft und lokal archiviert. Beide stammen von derselben Quelle, keine unabhängigen Bestätigungen. Aktuelle Eigentümerverfügbarkeit nicht bestätigt.",
+      "action": "Eigene Bewertung: bedingter Flächenhinweis für die weitere Standortsuche, kein geeigneter oder gesichert verfügbarer Rechenzentrumsstandort. Zuerst genaue Lage, Eigentümerberechtigung, Vertragsform, Verfügbarkeit und Bauleitplanung klären; danach gesicherte Strombezugsleistung, unabhängige Carrierwege, Altlasten/Baugrund, Hochwasser, Schall, Brandschutz, Kühlung, Wasser und Abwärmeabnahme. Bahnhofsnähe und Anbieterfoto belegen weder technische Erschließung noch Parzellenlage. Keine Anfrage, Bestellung, Bewerbung oder Reservierung.",
+      "tags": "March, Hugstetten, MSI 144681893, Vertragsform offen, keine Anschlusszusage"
     }
   ],
   "gridChecks": [
@@ -11586,7 +11646,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-03",
+    "lastRun": "2026-12-04",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -11614,8 +11674,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-03",
-    "lastResearchSummary": "51 kommunale Teilprüfungen; 2 Denzlinger Hallenhinweise qualifiziert und 2 Quellenkorrekturen mit erhaltenen Vorfassungen. Keine neue gesicherte Rechenzentrumsfläche.",
+    "lastResearchRun": "2026-12-04",
+    "lastResearchSummary": "51 kommunale Teilprüfungen; 1 Marcher Grundstückshinweis und 1 Originalexposé ausgewertet; 1 defekten Gemeindelink mit erhaltener Vorfassung korrigiert. Keine neue gesicherte Rechenzentrumsfläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."
