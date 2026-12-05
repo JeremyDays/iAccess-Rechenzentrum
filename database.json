@@ -5672,6 +5672,38 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/msi-gewerbeimmobilien.de/e24322f6b013b4ef.pdf",
       "tags": "Originalquelle, March-Hugstetten, Anbieterangabe, Vertragsform offen, kein gesicherter Standort"
+    },
+    {
+      "id": "id-2026-12-05-pdf-01",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Hochdorf aktuell 04.12.2026: Ergebnis G-26/215 und Glasfaser-Teilprojekt",
+      "documentType": "Amtliche Ergebnismitteilung / Mitteilungsblatt",
+      "pages": "12",
+      "keyFacts": "Gesamtdokument textlich ausgelesen; projektrelevante Seiten 3/4 visuell geprüft. Ortschaftsrat nahm G-26/215 am 30.11.2026 einstimmig zustimmend zur Kenntnis; Ergebnisbericht nennt Betrieb der Hochdorfer Umspannwerke im Jahr 2032 nach Genehmigungsverfahren.",
+      "technicalFacts": "Abweichung zur ursprünglichen Vorlage mit Hochdorf 2031 ungeklärt; keine freie Bezugsleistung oder betriebsbereite Umspannwerke belegt. Vodafone/Meridiam-Teilprojekt: erste Haushaltsanschaltungen könnten im 2. Quartal 2027 erfolgen; Tiefbau und Betriebsbereitschaft getrennt.",
+      "planningFacts": "Anhörung bzw. Kenntnisnahme ist keine Gemeinderatsentscheidung über Grundstücksverkauf und kein Vollzug. Termin 08.12.2026 gesondert nachprüfen. Teilprojekt Glasfaser nicht pauschal auf alle Gewerbeanschlüsse übertragen.",
+      "sourceUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.freiburg.de/163aebc6d05b4997.pdf",
+      "tags": "Originalquelle, Ergebnisbericht, Hochdorf, Terminabweichung, keine Anschlusszusage"
+    },
+    {
+      "id": "id-2026-12-05-pdf-02",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "municipality": "Breisach am Rhein",
+      "documentTitle": "Breisach 3. Erweiterung Gewerbegebiet Mittelmatten: Bekanntmachung frühzeitige Beteiligung",
+      "documentType": "Amtliche Bauleitplanungsbekanntmachung",
+      "pages": "2",
+      "keyFacts": "2 Originalseiten vollständig textlich und visuell geprüft. Aufstellung und Billigung Vorentwurf 17.11.2026; Bekanntmachung 30.11.2026, Signatur 02.12.2026. Etwa 2,0 ha für Sicherung/Erweiterung des bestehenden Firmenareals Menner Tiefbau GmbH.",
+      "technicalFacts": "Keine angebotene freie Rechenzentrumsparzelle und keine gesicherte Strombezugsleistung.",
+      "planningFacts": "Frühzeitige Veröffentlichung angekündigt 08.12.2026 bis 12.01.2027; Vorentwurf, Begründung und Umweltbericht nach Fristbeginn prüfen. Bekanntmachung ist kein rechtskräftiger Endplan. Original-Lageausschnitt nur Kontext, kein technisches Rechenzentrumsschema.",
+      "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.breisach.de/7995ea7ef8b0c262.pdf",
+      "tags": "Originalquelle, Mittelmatten, Vorentwurf, Firmenareal, kein freies Angebot"
     }
   ],
   "media": [
@@ -11026,14 +11058,32 @@
     {
       "id": "id-2026-11-26-freiburg-umspannwerke",
       "created": "2026-11-26",
-      "updated": "2026-11-26",
-      "title": "Freiburg: geplante Umspannwerke Hochdorf 2031 und Freiburg-Süd 2032; Grundstücksentscheidung noch offen",
+      "updated": "2026-12-05",
+      "title": "Freiburg: Hochdorfer Anhörung belegt; Umspannwerkstermin 2031/2032 ungeklärt",
       "topic": "Regionale Netzplanung / Flächenerwerb und Terminrisiken",
-      "summary": "Belegt: Die öffentliche Vorlage G-26/215 vom 27.10.2026 schlägt Grundstücksverkäufe an Badenova Netze für Umspannwerke vor. Hochdorfer Anhörung am 30.11.2026 und Gemeinderatsentscheidung am 08.12.2026 angekündigt; kein bereits vollzogener Verkauf nachgewiesen. Hochdorf: städtische Flurstücke 1927/55 und 2551/3 sowie privates 2551/4, Zufahrt Weißerlenstraße; geplante Inbetriebnahme 2031. Freiburg-Süd: städtische Teilflächen 28622/28626 und 28624 sowie privates 28623, bisher Landwirtschaft; geplante Inbetriebnahme 2032. Vorbereitete Verfahren und spätere Termine sind keine Genehmigung oder freie Bezugsleistung. Anlage 1 ist widersprüchlich: 8 Flächenzeilen ergeben rechnerisch 25.028 m², die ausgewiesene Gesamtsumme lautet 30.355 m². Beide Werte unverändert dokumentiert, Differenz 5.327 m² ungeklärt.",
-      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-0.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-0.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-1.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-1.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/meeting?id=2026-OR_HD-253; https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region",
-      "confidence": "Öffentliche Originalvorlage und beide Anlagen vollständig textlich ausgelesen; Finanzanlage Seite 2 und Lagepläne Seiten 3/4 visuell geprüft. Planung, keine zugesicherte Umsetzung.",
-      "action": "Eigene Bewertung: Hochdorf/Haid langfristig weiterbeobachten; diese Umspannwerksflächen nicht als freie Rechenzentrumsangebote führen. Nach den angekündigten Sitzungen den tatsächlichen Beschluss und danach Grundstückserwerb, Verfahren, Baufortschritt und konkrete Verbrauchsanschlussleistung prüfen. Bedarfsaussage bis 2030 und spätere Projekttermine bleiben erklärungsbedürftig. Die vorformulierte Anhörungszeile mit künftigem Datum ist kein Nachweis einer bereits erfolgten Anhörung. Keine Anfrage, Reservierung oder Bewerbung ausgeführt.",
-      "tags": "Freiburg, Hochdorf, Freiburg-Süd, Badenova Netze, Umspannwerk, Vorlage, Termin offen, Quellenwiderspruch"
+      "summary": "Belegt: Die öffentliche Vorlage G-26/215 vom 27.10.2026 schlägt Grundstücksverkäufe an Badenova Netze für Umspannwerke vor. Das amtliche Mitteilungsblatt 04.12.2026 berichtet, dass der Ortschaftsrat die Drucksache G-26/215 am 30.11.2026 einstimmig zustimmend zur Kenntnis nahm. Dies ist kein Grundstückskaufvertrag und keine Gemeinderatsentscheidung; Termin 08.12.2026 bleibt getrennt. Hochdorf: städtische Flurstücke 1927/55 und 2551/3 sowie privates 2551/4, Zufahrt Weißerlenstraße; Vorlage nennt geplante Inbetriebnahme 2031; der neue Hochdorfer Ergebnisbericht nennt dagegen Betrieb im Jahr 2032 nach Genehmigungsverfahren. Terminabweichung ungeklärt, keine bestätigte Verschiebung unterstellt. Freiburg-Süd: städtische Teilflächen 28622/28626 und 28624 sowie privates 28623, bisher Landwirtschaft; geplante Inbetriebnahme 2032. Vorbereitete Verfahren und spätere Termine sind keine Genehmigung oder freie Bezugsleistung. Anlage 1 ist widersprüchlich: 8 Flächenzeilen ergeben rechnerisch 25.028 m², die ausgewiesene Gesamtsumme lautet 30.355 m². Beide Werte unverändert dokumentiert, Differenz 5.327 m² ungeklärt.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-0.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-0.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-1.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-1.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/meeting?id=2026-OR_HD-253; https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "confidence": "Öffentliche Originalvorlage und beide Anlagen vollständig textlich ausgelesen; Finanzanlage Seite 2 und Lagepläne Seiten 3/4 visuell geprüft. Planung, keine zugesicherte Umsetzung. Neues amtliches Mitteilungsblatt: 12 Seiten ausgelesen; projektrelevante Seiten 3/4 visuell geprüft. RIS-Ergebnisfelder weiterhin leer; separates amtliches Ergebnis berücksichtigt.",
+      "action": "Eigene Bewertung: Hochdorf/Haid langfristig weiterbeobachten; diese Umspannwerksflächen nicht als freie Rechenzentrumsangebote führen. Nach den angekündigten Sitzungen den tatsächlichen Beschluss und danach Grundstückserwerb, Verfahren, Baufortschritt und konkrete Verbrauchsanschlussleistung prüfen. Bedarfsaussage bis 2030 und spätere Projekttermine bleiben erklärungsbedürftig. Anhörung jetzt durch separates amtliches Ergebnis belegt; Gemeinderatsentscheidung, Vollzug und Terminabweichung 2031/2032 weiter nachprüfen. Keine Anfrage, Reservierung oder Bewerbung ausgeführt.",
+      "tags": "Freiburg, Hochdorf, Freiburg-Süd, Badenova Netze, Umspannwerk, Vorlage, Termin offen, Quellenwiderspruch",
+      "revisionHistory": [
+        {
+          "updated": "2026-12-05",
+          "reason": "Neues amtliches Mitteilungsblatt 04.12.2026, projektrelevante Seiten 3/4 textlich und visuell geprüft.",
+          "previousRecord": {
+            "id": "id-2026-11-26-freiburg-umspannwerke",
+            "created": "2026-11-26",
+            "updated": "2026-11-26",
+            "title": "Freiburg: geplante Umspannwerke Hochdorf 2031 und Freiburg-Süd 2032; Grundstücksentscheidung noch offen",
+            "topic": "Regionale Netzplanung / Flächenerwerb und Terminrisiken",
+            "summary": "Belegt: Die öffentliche Vorlage G-26/215 vom 27.10.2026 schlägt Grundstücksverkäufe an Badenova Netze für Umspannwerke vor. Hochdorfer Anhörung am 30.11.2026 und Gemeinderatsentscheidung am 08.12.2026 angekündigt; kein bereits vollzogener Verkauf nachgewiesen. Hochdorf: städtische Flurstücke 1927/55 und 2551/3 sowie privates 2551/4, Zufahrt Weißerlenstraße; geplante Inbetriebnahme 2031. Freiburg-Süd: städtische Teilflächen 28622/28626 und 28624 sowie privates 28623, bisher Landwirtschaft; geplante Inbetriebnahme 2032. Vorbereitete Verfahren und spätere Termine sind keine Genehmigung oder freie Bezugsleistung. Anlage 1 ist widersprüchlich: 8 Flächenzeilen ergeben rechnerisch 25.028 m², die ausgewiesene Gesamtsumme lautet 30.355 m². Beide Werte unverändert dokumentiert, Differenz 5.327 m² ungeklärt.",
+            "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-0.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-0.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-1.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-1.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/meeting?id=2026-OR_HD-253; https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region",
+            "confidence": "Öffentliche Originalvorlage und beide Anlagen vollständig textlich ausgelesen; Finanzanlage Seite 2 und Lagepläne Seiten 3/4 visuell geprüft. Planung, keine zugesicherte Umsetzung.",
+            "action": "Eigene Bewertung: Hochdorf/Haid langfristig weiterbeobachten; diese Umspannwerksflächen nicht als freie Rechenzentrumsangebote führen. Nach den angekündigten Sitzungen den tatsächlichen Beschluss und danach Grundstückserwerb, Verfahren, Baufortschritt und konkrete Verbrauchsanschlussleistung prüfen. Bedarfsaussage bis 2030 und spätere Projekttermine bleiben erklärungsbedürftig. Die vorformulierte Anhörungszeile mit künftigem Datum ist kein Nachweis einer bereits erfolgten Anhörung. Keine Anfrage, Reservierung oder Bewerbung ausgeführt.",
+            "tags": "Freiburg, Hochdorf, Freiburg-Süd, Badenova Netze, Umspannwerk, Vorlage, Termin offen, Quellenwiderspruch"
+          }
+        }
+      ]
     },
     {
       "id": "id-2026-11-26-gundelfingen-glasfaser",
@@ -11097,6 +11147,19 @@
       "confidence": "Öffentliche Original-Anbieterseite und 3-seitiges Originalexposé vollständig textlich und visuell geprüft und lokal archiviert. Beide stammen von derselben Quelle, keine unabhängigen Bestätigungen. Aktuelle Eigentümerverfügbarkeit nicht bestätigt.",
       "action": "Eigene Bewertung: bedingter Flächenhinweis für die weitere Standortsuche, kein geeigneter oder gesichert verfügbarer Rechenzentrumsstandort. Zuerst genaue Lage, Eigentümerberechtigung, Vertragsform, Verfügbarkeit und Bauleitplanung klären; danach gesicherte Strombezugsleistung, unabhängige Carrierwege, Altlasten/Baugrund, Hochwasser, Schall, Brandschutz, Kühlung, Wasser und Abwärmeabnahme. Bahnhofsnähe und Anbieterfoto belegen weder technische Erschließung noch Parzellenlage. Keine Anfrage, Bestellung, Bewerbung oder Reservierung.",
       "tags": "March, Hugstetten, MSI 144681893, Vertragsform offen, keine Anschlusszusage"
+    },
+    {
+      "id": "id-2026-12-05-breisach-mittelmatten-3",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "title": "Breisach-Oberrimsingen: Mittelmatten-Erweiterung sichert Firmenareal, kein freies Flächenangebot",
+      "topic": "Bauleitplanung / Einordnung Gewerbegebiet",
+      "publisher": "Stadt Breisach am Rhein",
+      "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
+      "summary": "Amtliche Bekanntmachung datiert 30.11.2026, signiert 02.12.2026: Aufstellungsbeschluss und Billigung des Vorentwurfs am 17.11.2026 für die 3. Erweiterung Gewerbegebiet Mittelmatten. Etwa 2,0 ha am südlichen Ortsrand Oberrimsingen dienen der Sicherung und Erweiterung des bestehenden Betriebsareals Menner Tiefbau GmbH. Teils Lagerfläche, teils Landwirtschaft; überwiegend Außenbereich. Angekündigte frühzeitige Veröffentlichung 08.12.2026 bis einschließlich 12.01.2027.",
+      "confidence": "2 Originalseiten vollständig textlich und visuell geprüft. Bekanntmachung ist kein genehmigter Endplan oder Verkaufsangebot; keine vollständige Prüfung künftig veröffentlichter Vorentwurfsunterlagen.",
+      "action": "Eigene Bewertung: keine freie Rechenzentrumsfläche daraus ableiten. Vorentwurf, Begründung und Umweltbericht nach Beginn der angekündigten Veröffentlichung gezielt nachprüfen. Beim heutigen Abruf kein eindeutig zugeordnetes weiteres Mittelmatten-Unterlagenpaket auf den geprüften offiziellen Seiten gefunden; fremde Offenlagepläne nicht zugeordnet. Eigentümerverfügbarkeit, zulässige Nutzung und Stromleistung bleiben offen. Keine Kontaktaufnahme oder Stellungnahme.",
+      "tags": "Breisach, Oberrimsingen, Mittelmatten, Firmenareal, Vorentwurf, keine freie Fläche"
     }
   ],
   "gridChecks": [
@@ -11356,16 +11419,36 @@
     {
       "id": "id-2026-11-26-freiburg-netzplanung",
       "created": "2026-11-26",
-      "updated": "2026-11-26",
+      "updated": "2026-12-05",
       "site": "Umspannwerksplanung Hochdorf / Freiburg-Süd; keine angebotene Rechenzentrumsfläche",
       "municipality": "Freiburg im Breisgau",
       "targetPowerMw": "Keine konkrete freie Bezugsleistung bestätigt",
       "gridOperator": "Badenova Netze GmbH, Vorhabenträger laut Originalvorlage; konkrete Anschlusszuständigkeit am Kundenobjekt offen",
       "voltageLevel": "Umspannwerksprojekt; konkrete Kundenanschlussspannung offen",
-      "capacityStatus": "Vorlage G-26/215 vom 27.10.2026; Grundstücksverkauf noch Beschlussvorschlag. Inbetriebnahme geplant: Hochdorf 2031, Freiburg-Süd 2032. Keine Anschlusszusage.",
-      "nextAction": "Tatsächliche Beschlüsse nach 30.11. und 08.12.2026 sowie weitere Erwerbs-, Genehmigungs- und Baufortschritte prüfen; konkrete Anschlussauskunft objektbezogen erforderlich. Keine Reservierung oder Antragstellung.",
-      "source": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris",
-      "tags": "Originalvorlage, keine Netzreservierung, langfristiger Ausbau, Flächennutzung Umspannwerk"
+      "capacityStatus": "Ortschaftsrat nahm G-26/215 am 30.11.2026 laut amtlichem Mitteilungsblatt einstimmig zustimmend zur Kenntnis. Gemeinderatsentscheidung 08.12.2026 und Verkaufsvollzug offen. Hochdorf: Vorlage 2031, Ergebnisbericht 2032; Terminabweichung ungeklärt. Freiburg-Süd laut Vorlage 2032. Keine freie Bezugsleistung oder Anschlusszusage.",
+      "nextAction": "Gemeinderatsentscheidung 08.12.2026, Verkaufsvollzug, Betreiberbestätigung zum abweichenden Hochdorf-Termin sowie Genehmigung und Baufortschritt getrennt nachprüfen. Keine Reservierung oder Antragstellung.",
+      "source": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "tags": "Originalvorlage, keine Netzreservierung, langfristiger Ausbau, Flächennutzung Umspannwerk",
+      "revisionHistory": [
+        {
+          "updated": "2026-12-05",
+          "reason": "Neues amtliches Mitteilungsblatt 04.12.2026, projektrelevante Seiten 3/4 textlich und visuell geprüft.",
+          "previousRecord": {
+            "id": "id-2026-11-26-freiburg-netzplanung",
+            "created": "2026-11-26",
+            "updated": "2026-11-26",
+            "site": "Umspannwerksplanung Hochdorf / Freiburg-Süd; keine angebotene Rechenzentrumsfläche",
+            "municipality": "Freiburg im Breisgau",
+            "targetPowerMw": "Keine konkrete freie Bezugsleistung bestätigt",
+            "gridOperator": "Badenova Netze GmbH, Vorhabenträger laut Originalvorlage; konkrete Anschlusszuständigkeit am Kundenobjekt offen",
+            "voltageLevel": "Umspannwerksprojekt; konkrete Kundenanschlussspannung offen",
+            "capacityStatus": "Vorlage G-26/215 vom 27.10.2026; Grundstücksverkauf noch Beschlussvorschlag. Inbetriebnahme geplant: Hochdorf 2031, Freiburg-Süd 2032. Keine Anschlusszusage.",
+            "nextAction": "Tatsächliche Beschlüsse nach 30.11. und 08.12.2026 sowie weitere Erwerbs-, Genehmigungs- und Baufortschritte prüfen; konkrete Anschlussauskunft objektbezogen erforderlich. Keine Reservierung oder Antragstellung.",
+            "source": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris",
+            "tags": "Originalvorlage, keine Netzreservierung, langfristiger Ausbau, Flächennutzung Umspannwerk"
+          }
+        }
+      ]
     }
   ],
   "connectivityChecks": [
@@ -11483,7 +11566,7 @@
     {
       "id": "id-2026-07-27-connectivity-freiburg-gewerbegebiete",
       "created": "2026-07-27",
-      "updated": "2026-09-09",
+      "updated": "2026-12-05",
       "site": "Freiburg Gewerbe- und Industriegebiete",
       "carrier": "BadenIT, Deutsche Telekom, Deutsche Glasfaser, 1&1 Versatel und Vodafone/Primevest; Große Roos spezifisch via Vodafone/Primevest, objektkonkrete Carrier-Diversität prüfen",
       "serviceType": "Glasfaser fuer Betriebe und Gewerbegebiete",
@@ -11491,9 +11574,30 @@
       "routeDiversity": "unbekannt; getrennte Hauseinfuehrungen und Dark-Fiber-Optionen separat abfragen",
       "status": "starker Konnektivitäts-Vorfilter; Große Roos weitgehend in Betrieb, aber keine RZ-Standortzusage",
       "contact": "https://www.freiburg.de/pb/%2CLde_DE/1075533.html",
-      "notes": "Freiburg dokumentiert mehrere Gewerbe-/Industriegebiete mit Glasfaserausbau oder Einzelanschlussmöglichkeit für Betriebe. Am 08.09.2026 aktualisierte die Stadt den Munzingen-Status: Gewerbegebiet Große Roos ist angeschlossen, fast alle Vodafone-Kunden sind in Betrieb, Nachzügler wurden im Juli/August gebaut. Die amtliche Munzingen-Broschüre von 2021 markiert das Gewerbegebiet kartografisch. Für Micro-DCs bleiben freie Fläche, Stromleistung, Business-SLA, physisch getrennte Trassen/Hauseinführungen, Schall, Kühlung und Löschwasser ungeklärt.",
-      "source": "https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.freiburg.de/pb/site/Freiburg/get/params_E8421425/1447298/Munzingen_Broschuere.pdf",
-      "tags": "Freiburg, Munzingen, Große Roos, Glasfaser, Gewerbegebiet, Telekom, Versatel, Vodafone, Primevest, BadenIT, Deutsche Glasfaser, Carrier"
+      "notes": "Freiburg dokumentiert mehrere Gewerbe-/Industriegebiete mit Glasfaserausbau oder Einzelanschlussmöglichkeit für Betriebe. Am 08.09.2026 aktualisierte die Stadt den Munzingen-Status: Gewerbegebiet Große Roos ist angeschlossen, fast alle Vodafone-Kunden sind in Betrieb, Nachzügler wurden im Juli/August gebaut. Die amtliche Munzingen-Broschüre von 2021 markiert das Gewerbegebiet kartografisch. Für Micro-DCs bleiben freie Fläche, Stromleistung, Business-SLA, physisch getrennte Trassen/Hauseinführungen, Schall, Kühlung und Löschwasser ungeklärt. Amtliche Hochdorf-Mitteilung vom 04.12.2026, Seite 3: Beim Teilprojekt Vodafone/Meridiam soll der Tiefbau im ersten nordwestlichen Baufeld abgeschlossen werden; weitere Arbeiten witterungsabhängig voraussichtlich Ende Januar 2027, erste Haushaltsanschaltungen könnten im 2. Quartal 2027 erfolgen. Zuvor Hauptverbindung vom Verteiler March nach Hochdorf fertigzustellen. Tiefbau ist kein betriebsbereiter Anschluss; Zeitangaben sind Erwartungen, keine Zusagen. Nicht auf alle Hochdorfer Gewerbeanschlüsse oder andere Betreiber übertragen; keine unabhängigen Trassen belegt.",
+      "source": "https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.freiburg.de/pb/site/Freiburg/get/params_E8421425/1447298/Munzingen_Broschuere.pdf; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "tags": "Freiburg, Munzingen, Große Roos, Glasfaser, Gewerbegebiet, Telekom, Versatel, Vodafone, Primevest, BadenIT, Deutsche Glasfaser, Carrier",
+      "revisionHistory": [
+        {
+          "updated": "2026-12-05",
+          "reason": "Neues amtliches Mitteilungsblatt 04.12.2026, projektrelevante Seiten 3/4 textlich und visuell geprüft.",
+          "previousRecord": {
+            "id": "id-2026-07-27-connectivity-freiburg-gewerbegebiete",
+            "created": "2026-07-27",
+            "updated": "2026-09-09",
+            "site": "Freiburg Gewerbe- und Industriegebiete",
+            "carrier": "BadenIT, Deutsche Telekom, Deutsche Glasfaser, 1&1 Versatel und Vodafone/Primevest; Große Roos spezifisch via Vodafone/Primevest, objektkonkrete Carrier-Diversität prüfen",
+            "serviceType": "Glasfaser fuer Betriebe und Gewerbegebiete",
+            "bandwidth": "nicht pauschal genannt",
+            "routeDiversity": "unbekannt; getrennte Hauseinfuehrungen und Dark-Fiber-Optionen separat abfragen",
+            "status": "starker Konnektivitäts-Vorfilter; Große Roos weitgehend in Betrieb, aber keine RZ-Standortzusage",
+            "contact": "https://www.freiburg.de/pb/%2CLde_DE/1075533.html",
+            "notes": "Freiburg dokumentiert mehrere Gewerbe-/Industriegebiete mit Glasfaserausbau oder Einzelanschlussmöglichkeit für Betriebe. Am 08.09.2026 aktualisierte die Stadt den Munzingen-Status: Gewerbegebiet Große Roos ist angeschlossen, fast alle Vodafone-Kunden sind in Betrieb, Nachzügler wurden im Juli/August gebaut. Die amtliche Munzingen-Broschüre von 2021 markiert das Gewerbegebiet kartografisch. Für Micro-DCs bleiben freie Fläche, Stromleistung, Business-SLA, physisch getrennte Trassen/Hauseinführungen, Schall, Kühlung und Löschwasser ungeklärt.",
+            "source": "https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.freiburg.de/pb/site/Freiburg/get/params_E8421425/1447298/Munzingen_Broschuere.pdf",
+            "tags": "Freiburg, Munzingen, Große Roos, Glasfaser, Gewerbegebiet, Telekom, Versatel, Vodafone, Primevest, BadenIT, Deutsche Glasfaser, Carrier"
+          }
+        }
+      ]
     },
     {
       "id": "id-2026-11-21-connectivity-gewerbepark-breisgau",
@@ -11646,7 +11750,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-04",
+    "lastRun": "2026-12-05",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -11674,8 +11778,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-04",
-    "lastResearchSummary": "51 kommunale Teilprüfungen; 1 Marcher Grundstückshinweis und 1 Originalexposé ausgewertet; 1 defekten Gemeindelink mit erhaltener Vorfassung korrigiert. Keine neue gesicherte Rechenzentrumsfläche.",
+    "lastResearchRun": "2026-12-05",
+    "lastResearchSummary": "51 kommunale Teilprüfungen; Hochdorfer Anhörung durch amtliche Ergebnismitteilung belegt, Terminabweichung 2031/2032 dokumentiert; 1 Mittelmatten-Firmenareal eingeordnet, 2 Originaldokumente ausgewertet und 3 bestehende Datensätze versioniert aktualisiert. Keine neue gesicherte freie Rechenzentrumsfläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."

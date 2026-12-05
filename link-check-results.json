@@ -1,7 +1,7 @@
 {
-  "checked": 1713,
-  "ok": 1684,
-  "blocked": 29,
+  "checked": 1715,
+  "ok": 1685,
+  "blocked": 30,
   "broken": 0,
   "results": [
     {
@@ -24,6 +24,30 @@
       "url": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
       "status": 403,
       "finalUrl": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 62,
+      "field": "sourceUrl",
+      "title": "20 offene BW-Gemeinden im Filstal/Albvorland geprueft: kein direkter RZ-Fund",
+      "url": "https://www.donzdorf.de/",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
+    },
+    {
+      "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 429,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": false,
       "blocked": true,
       "error": ""
@@ -135,18 +159,6 @@
       "ok": false,
       "blocked": true,
       "error": ""
-    },
-    {
-      "collection": "sites",
-      "index": 30,
-      "field": "additionalSourceUrl",
-      "title": "Allmendstraße 3196/28 – vorläufiger Prüfkandidat",
-      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/to0050.asp?__ktonr=9092",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "collection": "sites",
@@ -1344,18 +1356,6 @@
       "url": "https://www.denkendorf.de/startseite",
       "status": 200,
       "finalUrl": "https://www.denkendorf.de/startseite",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 62,
-      "field": "sourceUrl",
-      "title": "20 offene BW-Gemeinden im Filstal/Albvorland geprueft: kein direkter RZ-Fund",
-      "url": "https://www.donzdorf.de/",
-      "status": 200,
-      "finalUrl": "https://www.donzdorf.de/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -7206,18 +7206,6 @@
     },
     {
       "collection": "findings",
-      "index": 167,
-      "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 200,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
       "index": 69,
       "field": "sourceUrl",
       "title": "EU-Entwurf zu RZ-Oekostrom: strengere zeit- und zonengleiche Anrechnung offenbar abgeschwaecht",
@@ -7806,6 +7794,30 @@
     },
     {
       "collection": "findings",
+      "index": 259,
+      "field": "sourceUrl",
+      "title": "Freiburg: Hochdorfer Anhörung belegt; Umspannwerkstermin 2031/2032 ungeklärt",
+      "url": "https://ris.freiburg.de/meeting?id=2026-OR_HD-253",
+      "status": 200,
+      "finalUrl": "https://ris.freiburg.de/meeting?id=2026-OR_HD-253",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 259,
+      "field": "sourceUrl",
+      "title": "Freiburg: Hochdorfer Anhörung belegt; Umspannwerkstermin 2031/2032 ungeklärt",
+      "url": "https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region",
+      "status": 200,
+      "finalUrl": "https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
       "index": 139,
       "field": "sourceUrl",
       "title": "Freiburg: belastbare Glasfaserbasis, aber noch kein Nachweis echter RZ-Redundanz",
@@ -7824,30 +7836,6 @@
       "url": "https://www.oxg.de/fileadmin/user_upload/Ausbaugebiet/Freiburg/202407_Pressemitteilung_Baustart_Freiburg.pdf",
       "status": 200,
       "finalUrl": "https://www.oxg.de/fileadmin/user_upload/Ausbaugebiet/Freiburg/202407_Pressemitteilung_Baustart_Freiburg.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 259,
-      "field": "sourceUrl",
-      "title": "Freiburg: geplante Umspannwerke Hochdorf 2031 und Freiburg-Süd 2032; Grundstücksentscheidung noch offen",
-      "url": "https://ris.freiburg.de/meeting?id=2026-OR_HD-253",
-      "status": 200,
-      "finalUrl": "https://ris.freiburg.de/meeting?id=2026-OR_HD-253",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 259,
-      "field": "sourceUrl",
-      "title": "Freiburg: geplante Umspannwerke Hochdorf 2031 und Freiburg-Süd 2032; Grundstücksentscheidung noch offen",
-      "url": "https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region",
-      "status": 200,
-      "finalUrl": "https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -17794,7 +17782,7 @@
       "field": "sourceUrl",
       "title": "Allmendstraße: Spezielle artenschutzrechtliche Prüfung, Stand 18.04.2024",
       "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27893&type=do",
-      "status": 298,
+      "status": 200,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27893&type=do",
       "ok": true,
       "blocked": false,
@@ -18108,6 +18096,18 @@
       "url": "https://produktinfo.blauer-engel.de/uploads/criteriafile/de/251/DE-UZ%20228-202607-de-Kriterien-V1.pdf",
       "status": 200,
       "finalUrl": "https://produktinfo.blauer-engel.de/uploads/criteriafile/de/251/DE-UZ%20228-202607-de-Kriterien-V1.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 204,
+      "field": "sourceUrl",
+      "title": "Breisach 3. Erweiterung Gewerbegebiet Mittelmatten: Bekanntmachung frühzeitige Beteiligung",
+      "url": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
+      "status": 200,
+      "finalUrl": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -18648,6 +18648,18 @@
       "url": "https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/breisach-26-fnp-bekanntmachung-2026-11-03-archiv.pdf",
       "status": 200,
       "finalUrl": "https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/breisach-26-fnp-bekanntmachung-2026-11-03-archiv.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 203,
+      "field": "sourceUrl",
+      "title": "Hochdorf aktuell 04.12.2026: Ergebnis G-26/215 und Glasfaser-Teilprojekt",
+      "url": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "status": 304,
+      "finalUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -19560,6 +19572,18 @@
       "url": "https://gewerbeimmo-freiburg.findyourland.de/object/79235/PROPERTY/aaefc293-961a-401d-a6b9-ccbb9a76a31f",
       "status": 200,
       "finalUrl": "https://gewerbeimmo-freiburg.findyourland.de/object/79235/PROPERTY/aaefc293-961a-401d-a6b9-ccbb9a76a31f",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "sites",
+      "index": 30,
+      "field": "additionalSourceUrl",
+      "title": "Allmendstraße 3196/28 – vorläufiger Prüfkandidat",
+      "url": "https://herbolzheim-sitzungsdienst.komm.one/bi/to0050.asp?__ktonr=9092",
+      "status": 200,
+      "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/to0050.asp?__ktonr=9092",
       "ok": true,
       "blocked": false,
       "error": ""

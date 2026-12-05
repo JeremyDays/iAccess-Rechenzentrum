@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-04",
-  "total": 203,
+  "checkedAt": "2026-12-05",
+  "total": 205,
   "localAvailable": 70,
-  "publicAvailable": 199,
-  "publicBlocked": 4,
+  "publicAvailable": 205,
+  "publicBlocked": 0,
   "publicUnavailable": 0,
   "items": [
     {
@@ -2209,11 +2209,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": false,
-      "blocked": true,
-      "status": 500,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27887&type=do",
-      "contentType": "text/html",
+      "contentType": "application/pdf; Charset=utf-8",
       "error": ""
     },
     {
@@ -2226,11 +2226,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": false,
-      "blocked": true,
-      "status": 500,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27888&type=do",
-      "contentType": "text/html",
+      "contentType": "application/pdf; Charset=utf-8",
       "error": ""
     },
     {
@@ -2243,11 +2243,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": false,
-      "blocked": true,
-      "status": 500,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27892&type=do",
-      "contentType": "text/html",
+      "contentType": "application/pdf; Charset=utf-8",
       "error": ""
     },
     {
@@ -2260,11 +2260,11 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": false,
-      "blocked": true,
-      "status": 500,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
       "finalUrl": "https://herbolzheim-sitzungsdienst.komm.one/bi/getfile.asp?id=27893&type=do",
-      "contentType": "text/html",
+      "contentType": "application/pdf; Charset=utf-8",
       "error": ""
     },
     {
@@ -3454,6 +3454,40 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://msi-gewerbeimmobilien.de/objekte/grundstueck-in-march-kaufen-144681893/?pdf=",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Hochdorf aktuell 04.12.2026: Ergebnis G-26/215 und Glasfaser-Teilprojekt",
+      "documentType": "Amtliche Ergebnismitteilung / Mitteilungsblatt",
+      "pages": "12",
+      "publicUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "currentSourceUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 304,
+      "finalUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "contentType": "",
+      "error": ""
+    },
+    {
+      "municipality": "Breisach am Rhein",
+      "documentTitle": "Breisach 3. Erweiterung Gewerbegebiet Mittelmatten: Bekanntmachung frühzeitige Beteiligung",
+      "documentType": "Amtliche Bauleitplanungsbekanntmachung",
+      "pages": "2",
+      "publicUrl": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
+      "currentSourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
       "contentType": "application/pdf",
       "error": ""
     }
