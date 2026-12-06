@@ -1,0 +1,45 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Versand durch Codex.
+
+Tagesbericht Rechenzentrum-Recherche | 06.12.2026
+Auslöser 07:27:48 Uhr Europe/Berlin; Recherche nach 07:30 Uhr ausgeführt. Vorlauf 05.12.2026 abgeschlossen, heutiger Lauf zuvor nicht ausgeführt und keine gemeinsame Sperre in den geprüften Laufverzeichnissen vorgefunden. Veröffentlichten Datenbestand vor Änderungen mit lokalem Bestand abgeglichen. Keine zusätzliche Zeitsteuerung und kein doppelter Tagesbericht.
+
+Ergebnis und neue Quellen
+51 offene Gemeinden teilweise geprüft. Sachstand unverändert: 0 neue kuratierte Befunde, Dokumentauswertungen, Standortdatensätze, Partner oder Anforderungen. Keine neue gesicherte freie Rechenzentrumsfläche und keine neue zugesicherte Strombezugsleistung. 0 neue Fotos, Illustrationen oder technische Zeichnungen. Alle bisherigen Sachdatensätze unverändert erhalten. Abrufe und Datei-Hashes nicht als neue Sachbefunde gezählt.
+
+Gezielte Nachprüfung offener Vorgänge
+Freiburg-Hochdorf: Die gestern ausgewertete amtliche Ergebnismitteilung vom 04.12.2026 ist unverändert. Sie belegt die einstimmig zustimmende Kenntnisnahme von G-26/215 durch den Ortschaftsrat am 30.11.2026. Die öffentliche Ratsabfrage enthält weiter leere Ergebnisfelder; dies widerlegt das separate amtliche Ergebnis nicht. Keine neue Gemeinderatsentscheidung, kein Grundstückskaufvertrag oder Verkaufsvollzug nachgewiesen. Termin 08.12.2026 gesondert nachprüfen. Hochdorfer Terminabweichung 2031 in der Vorlage und 2032 im Ergebnisbericht weiter offen; keine bestätigte Verschiebung unterstellt. Keine freie Verbrauchsanschlussleistung zugesichert.
+https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf
+Glasfaser-Teilprojekt Vodafone/Meridiam: unveränderter amtlicher Hinweis auf mögliche erste Haushaltsanschaltungen im 2. Quartal 2027. Tiefbau ist kein betriebsbereiter Anschluss; kein pauschaler Schluss auf alle Hochdorfer Gewerbeanschlüsse und keine unabhängigen Carriertrassen.
+Breisach-Oberrimsingen: Mittelmatten-Bekanntmachung unverändert. Etwa 2,0 ha sichern und erweitern ein bestehendes Firmenareal, kein freies Grundstücksangebot. Frühzeitige Veröffentlichung angekündigt 08.12.2026 bis 12.01.2027. Auf der heute geprüften offiziellen Offenlageseite kein eindeutig zugeordnetes weiteres Mittelmatten-Unterlagenpaket gefunden. Nach Beginn der angekündigten Veröffentlichung Vorentwurf, Begründung und Umweltbericht nachprüfen; fremde Offenlagepläne nicht zugeordnet.
+https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf
+Oberried: Auf der geprüften Ratsübersicht kein neu veröffentlichtes Protokoll zum angekündigten Sitzungstermin 01.12.2026 erkannt; Servervorlage unverändert. Beschluss und Beauftragung offen. Alte Protokolle nicht dem aktuellen Termin zugeordnet.
+https://www.oberried.de/de/gemeinderat/
+Bestehende Anbieterhinweise aus Denzlingen und March bleiben hinsichtlich Adresse, Verfügbarkeit, Nutzung und technischer Eignung offen; nicht als gesicherte Rechenzentrumsstandorte bewertet. Keine Kontaktaufnahme oder Reservierung.
+
+Nachrichtenprüfung
+Heise/iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem sowie regionale Presse, Betreiber-, Stadtwerke- und Netzquellen breit gesucht. Direkt erreichbare Artikel und Themenseiten lokal gesichert. Suchtreffer, ältere Meldungen, Zustimmungsoberflächen und tatsächliche Inhalte getrennt betrachtet; keine vollständige Sichtung sämtlicher Bezahlinhalte behauptet und keine Anmeldung oder Rechteausweitung vorgenommen. Überregionale Meldungen nicht als lokale Flächenangebote übernommen.
+Der erneut auffindbare TelemaxX-Hinweis auf 400-Gbit/s-Backbone und 100-Gbit/s-Kundenanschlüsse wurde zur Originalmeldung zurückverfolgt. Die Anbieterinformation stammt aus 09/2026 und ist bereits im Bestand erfasst; kein neues Dezemberereignis, keine neue Partnerschaft und keine objektkonkrete Verfügbarkeitszusage daraus abgeleitet.
+https://blog.telemaxx.de/telemaxx-ermoglicht-100gbit-s-anbindung-fur-ki-affine-start-ups-mittelstand-und-industrie/
+
+Lokales Quellenarchiv, PDFs und Gutachten
+762 unterschiedliche Adressen versucht; 733 lokal archiviert; 0 erstmals im Quellenarchiv verzeichnet. 100 unterschiedliche PDF-Dateifassungen mit zusammen 1774 Dateiseiten; 0 erstmals im Archiv verzeichnete PDF-Dateiinhalte. Unveränderte Originaldateien anhand ihrer Datei-Hashes erkannt und vorhandene Auszüge und dokumentierte frühere Sichtprüfungen wiederverwendet. Keine neue heutige Sichtprüfung unveränderter Originale behauptet. 14 Dateifassungen mit Auslesegrenzen; keine vollständige Texterkennung behauptet.
+0 neue kuratierte PDF-Auswertungen oder Gutachten. Keine neue öffentliche Originalkopie erforderlich; bestehende historische Quellenfallbacks erhalten. Keine technischen Zeichnungen erzeugt oder ungeprüfte Bilder übernommen. Keine neue tatsächlich verfügbare Fläche aus einem alten Plan oder Betreiberprojekt abgeleitet.
+
+Geprüfte Gemeinden
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen.
+Gemeinden mit neu gesichertem Rechenzentrumsflächenfund: 0. Gemeinden ohne neuen gesicherten Fund / weiterhin offen: alle 51. Quellenkategorien Gemeindeseite, öffentlicher Ratszugang, Bebauungspläne/Flächennutzungsplan, Amtsblatt und Wirtschaftsquellen anhand Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme und Sondergebiet abgeglichen. Fehlende Zugänge und Kategorien in der lokalen Prüfmatrix festgehalten. 51 Teilprüfungen sind keine 51 vollständigen Aktenprüfungen. Nicht gefunden bedeutet nicht widerlegt. Alle bleiben systematisch offen.
+
+PDF-Verfügbarkeit und Linkprüfung
+205 erfasste Dokumentquellen geprüft: 205 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1715 unterschiedliche öffentliche Links geprüft: 1682 erreichbar, 33 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+
+Fragen, Uploads, Partner und Statistikänderungen
+0 neue oder freigegebene Fragen, 0 verdächtige Fragen. Datenbank und Ordner pdfs/manual-uploads/ geprüft: 0 neue manuelle Uploads, 0 verarbeitet. Kein Fragen-PDF erforderlich. Keine Kontaktaufnahme, Reservierung, Bewerbung oder Antragstellung.
+Kuratierter Bestand unverändert: 266 Befunde, 205 Dokumentauswertungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 34 Standortdatensätze, 24 Unternehmen, 39 Bebauungs-/Gewerbepläne, 5 Medien, 9 technische Originalzeichnungen und 15 Anforderungen. Änderungen in diesen Bereichen jeweils +0. Tagesabdeckung: 51 Teilprüfungen. Standortzahl ist keine Zahl bestätigt freier Flächen.
+
+Offene Zugänge und nächster Schritt
+Mehrere Ratszugänge bleiben eingeschränkt oder nur als Oberfläche erreichbar. Konkrete Aktenlücken in der lokalen Prüfmatrix dokumentiert. Gemeinderatsentscheidung Freiburg und Mittelmatten-Unterlagen ab 08.12.2026 gezielt nachprüfen; Hochdorfer Terminabweichung beim nächsten belastbaren Veröffentlichungsnachweis klären. Keine automatische Eignungszusage aus Flächengröße, allgemeinen Glasfaseranzeigen oder Netzprojekten. Historische gemeldete Laufnachweislücke vom 29.11.2026 nicht erneut als neuen Fehler ausgegeben.
+Nur Website-Daten, Prüfdateien und Tagesbericht zur Veröffentlichung ausgewählt. Keine Laufzeitordner, Zugangsdaten, lokalen Sicherungen oder Roharchive veröffentlicht.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-06.txt
