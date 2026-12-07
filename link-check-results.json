@@ -1,7 +1,7 @@
 {
   "checked": 1715,
-  "ok": 1682,
-  "blocked": 33,
+  "ok": 1686,
+  "blocked": 29,
   "broken": 0,
   "results": [
     {
@@ -27,30 +27,6 @@
       "ok": false,
       "blocked": true,
       "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 59,
-      "field": "sourceUrl",
-      "title": "20 offene BW-Gemeinden geprueft: keine direkten RZ-Funde",
-      "url": "https://www.muenstertal.de/",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.muenstertal.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
-    },
-    {
-      "collection": "findings",
-      "index": 82,
-      "field": "sourceUrl",
-      "title": "Cron #3: Baden-Baden und Karlsruhe-Nord geprueft; Philippsburg als RZ-Fund revalidiert",
-      "url": "https://www.zaisenhausen.de/",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
     },
     {
       "collection": "findings",
@@ -138,18 +114,6 @@
     },
     {
       "collection": "findings",
-      "index": 131,
-      "field": "sourceUrl",
-      "title": "Ravensburg/Sigmaringen: 20 Gemeinden geprueft",
-      "url": "https://www.wangen.de/",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
-    },
-    {
-      "collection": "findings",
       "index": 127,
       "field": "sourceUrl",
       "title": "Schemmerhofen/Bodenseekreis/Altshausen: 19 Gemeinden geprüft, 1 technisch offen",
@@ -171,18 +135,6 @@
       "ok": false,
       "blocked": true,
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    },
-    {
-      "collection": "media",
-      "index": 4,
-      "field": "imageUrl",
-      "title": "HPC-KÃ¼hlsystem mit Energie-RÃ¼ckgewinnung",
-      "url": "https://www.nlr.gov/computational-science/data-center-cooling-system",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.nlr.gov', port=443): Read timed out. (read timeout=25)"
     },
     {
       "collection": "sites",
@@ -972,6 +924,18 @@
       "url": "https://www.lichtenwald.de/",
       "status": 200,
       "finalUrl": "https://www.lichtenwald.de/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 59,
+      "field": "sourceUrl",
+      "title": "20 offene BW-Gemeinden geprueft: keine direkten RZ-Funde",
+      "url": "https://www.muenstertal.de/",
+      "status": 200,
+      "finalUrl": "https://www.muenstertal.de/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -7026,6 +6990,18 @@
     },
     {
       "collection": "findings",
+      "index": 82,
+      "field": "sourceUrl",
+      "title": "Cron #3: Baden-Baden und Karlsruhe-Nord geprueft; Philippsburg als RZ-Fund revalidiert",
+      "url": "https://www.zaisenhausen.de/",
+      "status": 200,
+      "finalUrl": "https://www.zaisenhausen.de/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
       "index": 196,
       "field": "sourceUrl",
       "title": "Crusoe Spark Liquid: modulare Leistungsklasse bis 3,5 Megawatt angekündigt",
@@ -12609,6 +12585,18 @@
       "index": 131,
       "field": "sourceUrl",
       "title": "Ravensburg/Sigmaringen: 20 Gemeinden geprueft",
+      "url": "https://www.wangen.de/",
+      "status": 200,
+      "finalUrl": "https://www.wangen.de/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 131,
+      "field": "sourceUrl",
+      "title": "Ravensburg/Sigmaringen: 20 Gemeinden geprueft",
       "url": "https://www.wolfegg.de/buerger-und-rathaus/startseite",
       "status": 200,
       "finalUrl": "https://www.wolfegg.de/buerger-und-rathaus/startseite",
@@ -17460,6 +17448,18 @@
       "url": "https://www.netze-bw.de/unsernetz/netzausbau/denzlingen",
       "status": 200,
       "finalUrl": "https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "media",
+      "index": 4,
+      "field": "imageUrl",
+      "title": "HPC-KÃ¼hlsystem mit Energie-RÃ¼ckgewinnung",
+      "url": "https://www.nlr.gov/computational-science/data-center-cooling-system",
+      "status": 200,
+      "finalUrl": "https://www.nlr.gov/computational-science/data-center-cooling-system",
       "ok": true,
       "blocked": false,
       "error": ""
