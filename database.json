@@ -336,6 +336,19 @@
       "bwFit": "iAccess sollte KonversionsflÃ¤chen, UmspannwerksnÃ¤he, Speicherprojekte und PV-/Wind-PPA-Potenziale gemeinsam bewerten.",
       "tags": "Konversion, Kraftwerk, Kaserne, Hochspannung, PPA",
       "source": "heise.de"
+    },
+    {
+      "id": "id-2026-12-08-stufenweiser-netzanschluss",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "name": "Stufenweisen Netzanschluss konkretisieren",
+      "category": "Strom / modularer Ausbau",
+      "threshold": "Vorschlag für Standortprüfung: Anfangsbezugsleistung, spätere Leistungsstufen, Termine und Einschränkungen getrennt bestätigen lassen.",
+      "importance": "hoch",
+      "notes": "FfE-Diskussionspapier, Seiten 8–9: Anschlussfreigabe entsprechend Projektfortschritt als Option; flexible Vereinbarungen müssen Versorgungssicherheit erhalten. Kein allgemeiner Anspruch oder Nachweis verfügbarer Leistung.",
+      "bwFit": "Auf den jeweiligen Netzbetreiber und Standort beziehen; kein Rückschluss von Umspannwerksnähe auf freie Bezugsleistung.",
+      "source": "https://www.ffe.de/veroeffentlichungen/aktuelle-herausforderungen-und-loesungsoptionen-fuer-rechenzentren-in-deutschland/",
+      "tags": "Vorschlag, Netzanschluss, modular"
     }
   ],
   "sites": [
@@ -5704,6 +5717,108 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/www.breisach.de/7995ea7ef8b0c262.pdf",
       "tags": "Originalquelle, Mittelmatten, Vorentwurf, Firmenareal, kein freies Angebot"
+    },
+    {
+      "id": "id-2026-12-08-pdf-01",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "municipality": "Breisach am Rhein",
+      "documentTitle": "Mittelmatten: Deckblatt und Satzungsentwurf",
+      "documentType": "Vorentwurf / Satzungsentwurf",
+      "pages": "5",
+      "keyFacts": "Stand 17.11.2026, Fassung frühzeitige Beteiligung. Titel Satzungen belegt keine rechtskräftige Satzung.",
+      "technicalFacts": "Firmenareal, kein Angebot verfügbarer Rechenzentrumsflächen.",
+      "planningFacts": "Text aller 5 Seiten ausgelesen; Deckblatt visuell geprüft.",
+      "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/%281%29%2026-11-17%20Cover%20und%20Satzungen%20%2826-10-30%29.pdf",
+      "sourcePageUrl": "https://www.breisach.de/de/bekanntmachungen/aufstellung-bebauungsplan-3-erweiterung-gewerbegebiet-mittelmatten-fruehzeitige",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.breisach.de/830505d5b0515970.pdf",
+      "tags": "Originalquelle, fachliche Teilprüfung, kein Verfügbarkeitsnachweis"
+    },
+    {
+      "id": "id-2026-12-08-pdf-02",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "municipality": "Breisach am Rhein",
+      "documentTitle": "Mittelmatten: Planzeichnung 3. Erweiterung",
+      "documentType": "Original-Planzeichnung / Vorentwurf",
+      "pages": "1",
+      "keyFacts": "Vorentwurf 17.11.2026: Gewerbegebiet; Grundflächenzahl 0,7, Geschossflächenzahl 2,4, maximale Gebäudehöhe 12 m; Grünflächen und Gewässerrandstreifen gesondert dargestellt.",
+      "technicalFacts": "Keine Rechenzentrumszulassung oder freie Parzelle daraus abgeleitet.",
+      "planningFacts": "1 Originalplan vollständig visuell geprüft, Text ausgelesen. Keine erfundene Zeichnung; kein technisches Rechenzentrumsschema.",
+      "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/%282%29%2026-11-17%20Bebauungsplan%203.%20Erweiterung%20GE%20Mittelmatten%20%2826-10-30%29.pdf",
+      "sourcePageUrl": "https://www.breisach.de/de/bekanntmachungen/aufstellung-bebauungsplan-3-erweiterung-gewerbegebiet-mittelmatten-fruehzeitige",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.breisach.de/5ca3a5395eb5b392.pdf",
+      "tags": "Originalquelle, fachliche Teilprüfung, kein Verfügbarkeitsnachweis"
+    },
+    {
+      "id": "id-2026-12-08-pdf-03",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "municipality": "Breisach am Rhein",
+      "documentTitle": "Mittelmatten: Bebauungsvorschriften",
+      "documentType": "Bebauungsvorschriften / Vorentwurf",
+      "pages": "9",
+      "keyFacts": "Stand 17.11.2026, frühzeitige Beteiligung: Gewerbebetriebe, Lager- und Bürogebäude nach beschriebenen Vorgaben; hochbauliche Nebenanlagen grundsätzlich im Baufenster.",
+      "technicalFacts": "Technische Aufbauten auf 10 % der überbaubaren Fläche bis 2 m über Gebäudehöhe; öffentliche Versorgungsnebenanlagen gesondert geregelt. Keine Leistungsgarantie.",
+      "planningFacts": "Alle 9 Seiten textlich ausgewertet; Seite 1 visuell geprüft. Keine rechtliche Einzelfallfreigabe eines Rechenzentrums.",
+      "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/%283%29%2026-11-17%20Bebauungsvorschriften%20%2826-10-30%29.pdf",
+      "sourcePageUrl": "https://www.breisach.de/de/bekanntmachungen/aufstellung-bebauungsplan-3-erweiterung-gewerbegebiet-mittelmatten-fruehzeitige",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.breisach.de/8292032a969f5756.pdf",
+      "tags": "Originalquelle, fachliche Teilprüfung, kein Verfügbarkeitsnachweis"
+    },
+    {
+      "id": "id-2026-12-08-pdf-04",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "municipality": "Breisach am Rhein",
+      "documentTitle": "Mittelmatten: Begründung",
+      "documentType": "Begründung / Vorentwurf",
+      "pages": "12",
+      "keyFacts": "Stand 17.11.2026: ca. 2,0 ha sichern und erweitern bestehendes Areal Menner Tiefbau GmbH. Frühzeitige Beteiligung, weiterer Verfahrensabschluss offen.",
+      "technicalFacts": "Begründung Seite 6 beschreibt 48 m³/h Löschwassergrundschutz über 2 h im öffentlichen Trinkwassernetz. Kein objektspezifischer Rechenzentrums-Brandschutznachweis und keine aktuelle Hydrantenmessung.",
+      "planningFacts": "Alle 12 Seiten textlich ausgewertet; Seiten 2 und 6 visuell geprüft.",
+      "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/%284%29%2026-11-17%20Begr%C3%BCndung%20%2826-10-30%29.pdf",
+      "sourcePageUrl": "https://www.breisach.de/de/bekanntmachungen/aufstellung-bebauungsplan-3-erweiterung-gewerbegebiet-mittelmatten-fruehzeitige",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.breisach.de/e59ff328c11bce8e.pdf",
+      "tags": "Originalquelle, fachliche Teilprüfung, kein Verfügbarkeitsnachweis"
+    },
+    {
+      "id": "id-2026-12-08-pdf-05",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "municipality": "Breisach am Rhein",
+      "documentTitle": "Mittelmatten: Umweltsteckbrief und Scoping",
+      "documentType": "Umweltsteckbrief / Scoping-Paper",
+      "pages": "8",
+      "keyFacts": "Dokumentstand 23.10.2026, trotz Dateiname 26-10-29. Scoping-Paper, kein abgeschlossener vollständiger Umweltbericht. Weitere Erhebungen zu Vögeln, Reptilien und Habitatstrukturen sowie Umweltbericht vorgesehen.",
+      "technicalFacts": "Seite 3 nennt Wasserschutzgebiet und Hinweise aus dem Landschaftsrahmenplan zu Bodenbelastungen mit Blei und Arsen; kein parzellenscharfes Altlastengutachten. Gesamtbewertung mittel bis hoch; Artenschutzprüfung offen.",
+      "planningFacts": "Alle 8 Seiten textlich ausgewertet; Seiten 3 und 8 visuell geprüft. Fotos von Acker, Garten und Lagerfläche nicht als Rechenzentrumsfotos übernommen.",
+      "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/%285%29%2026-11-17%20Umweltsteckbrief%20%2826-10-29%29.pdf",
+      "sourcePageUrl": "https://www.breisach.de/de/bekanntmachungen/aufstellung-bebauungsplan-3-erweiterung-gewerbegebiet-mittelmatten-fruehzeitige",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.breisach.de/9f24bfce751067b5.pdf",
+      "tags": "Originalquelle, fachliche Teilprüfung, kein Verfügbarkeitsnachweis"
+    },
+    {
+      "id": "id-2026-12-08-pdf-06",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "municipality": "Baden-Württemberg / überregional",
+      "documentTitle": "FfE: Kooperationsforum Rechenzentren 2026 – Diskussionspapier",
+      "documentType": "Fachliches Diskussionspapier",
+      "pages": "20",
+      "keyFacts": "Original-Impressum 17.11.2026, begleitende Webseite 03.12.2026. Stufenweise Netzkapazitätsfreigabe kann zum modularen Ausbau passen. Flexible Anschlüsse erfordern ein tragfähiges Verfügbarkeitskonzept.",
+      "technicalFacts": "Abwärmebeispiel auf Seite 11: 10 MW elektrische Leistung, 30 Jahre, 15 % Wärmenutzung, 30 °C Abwärme, 90 °C Fernwärme und 0 EUR/MWh Abwärmepreis. Knapp 3 km nur unter Modellannahmen; keine pauschale Micro-Rechenzentrumsgrenze.",
+      "planningFacts": "20 Seiten textlich erschlossen; Seiten 8, 9, 11 und 20 visuell geprüft. Vorschläge, keine Anschlusszusage oder bestätigte aktuelle Rechtslage. Original nur verlinkt; kein öffentliches Wiederhochladen wegen Nutzungsvorbehalt im Impressum.",
+      "sourceUrl": "https://www.ffe.de/wp-content/uploads/2026/12/FfE_Kooperationsforum-Rechenzentrum-2026_Diskussionspapier.pdf",
+      "sourcePageUrl": "https://www.ffe.de/veroeffentlichungen/aktuelle-herausforderungen-und-loesungsoptionen-fuer-rechenzentren-in-deutschland/",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.ffe.de/738a200b6928acc4.pdf",
+      "tags": "Originalquelle, fachliche Teilprüfung, kein Verfügbarkeitsnachweis"
     }
   ],
   "media": [
@@ -11151,15 +11266,57 @@
     {
       "id": "id-2026-12-05-breisach-mittelmatten-3",
       "created": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-08",
       "title": "Breisach-Oberrimsingen: Mittelmatten-Erweiterung sichert Firmenareal, kein freies Flächenangebot",
       "topic": "Bauleitplanung / Einordnung Gewerbegebiet",
       "publisher": "Stadt Breisach am Rhein",
-      "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
-      "summary": "Amtliche Bekanntmachung datiert 30.11.2026, signiert 02.12.2026: Aufstellungsbeschluss und Billigung des Vorentwurfs am 17.11.2026 für die 3. Erweiterung Gewerbegebiet Mittelmatten. Etwa 2,0 ha am südlichen Ortsrand Oberrimsingen dienen der Sicherung und Erweiterung des bestehenden Betriebsareals Menner Tiefbau GmbH. Teils Lagerfläche, teils Landwirtschaft; überwiegend Außenbereich. Angekündigte frühzeitige Veröffentlichung 08.12.2026 bis einschließlich 12.01.2027.",
-      "confidence": "2 Originalseiten vollständig textlich und visuell geprüft. Bekanntmachung ist kein genehmigter Endplan oder Verkaufsangebot; keine vollständige Prüfung künftig veröffentlichter Vorentwurfsunterlagen.",
-      "action": "Eigene Bewertung: keine freie Rechenzentrumsfläche daraus ableiten. Vorentwurf, Begründung und Umweltbericht nach Beginn der angekündigten Veröffentlichung gezielt nachprüfen. Beim heutigen Abruf kein eindeutig zugeordnetes weiteres Mittelmatten-Unterlagenpaket auf den geprüften offiziellen Seiten gefunden; fremde Offenlagepläne nicht zugeordnet. Eigentümerverfügbarkeit, zulässige Nutzung und Stromleistung bleiben offen. Keine Kontaktaufnahme oder Stellungnahme.",
-      "tags": "Breisach, Oberrimsingen, Mittelmatten, Firmenareal, Vorentwurf, keine freie Fläche"
+      "sourceUrl": "https://www.breisach.de/de/bekanntmachungen/aufstellung-bebauungsplan-3-erweiterung-gewerbegebiet-mittelmatten-fruehzeitige",
+      "summary": "Belegt: 5 auf der amtlichen Einzelseite zugeordnete Vorentwurfsunterlagen lokal gesichert und textlich ausgewertet: Satzungsentwurf 5 Seiten, Planzeichnung 1 Seite, Bebauungsvorschriften 9 Seiten, Begründung 12 Seiten und Umweltsteckbrief 8 Seiten. Planfassung 17.11.2026, Umweltsteckbrief 23.10.2026. Frühzeitige Beteiligung 08.12.2026 bis 12.01.2027. Ca. 2,0 ha zur Sicherung und Erweiterung des bestehenden Firmenareals Menner Tiefbau GmbH; weiterhin kein freies Flächenangebot.",
+      "confidence": "Originaltexte aller 35 neuen Seiten ausgelesen; Planzeichnung sowie ausgewählte entscheidende Seiten visuell geprüft. Vorentwurf und Scoping, keine abgeschlossene Genehmigung oder vollständige Umweltprüfung.",
+      "action": "Eigene Bewertung: niedrige Priorität als frei verfügbare Rechenzentrumsfläche. Vorentwurf: Gewerbegebiet, Grundflächenzahl 0,7, Geschossflächenzahl 2,4 und maximale Gebäudehöhe 12 m. Begründung nennt 48 m³/h Löschwassergrundschutz für 2 h; kein objektspezifischer Brandschutznachweis. Umweltsteckbrief enthält Wasserschutz- und Bodenbelastungshinweise sowie offenen Artenerhebungsbedarf. Rechenzentrumsnutzung, Eigentümerbereitschaft, verfügbare Bezugsleistung, Kühlung und Carrier bleiben offen. Keine Anfrage oder Stellungnahme abgegeben.",
+      "tags": "Breisach, Oberrimsingen, Mittelmatten, Firmenareal, Vorentwurf, keine freie Fläche",
+      "revisionHistory": [
+        {
+          "date": "2026-12-08",
+          "reason": "5 eindeutig zugeordnete Vorentwurfsunterlagen jetzt geprüft; bisherigen Befund erhalten.",
+          "previousRecord": {
+            "id": "id-2026-12-05-breisach-mittelmatten-3",
+            "created": "2026-12-05",
+            "updated": "2026-12-05",
+            "title": "Breisach-Oberrimsingen: Mittelmatten-Erweiterung sichert Firmenareal, kein freies Flächenangebot",
+            "topic": "Bauleitplanung / Einordnung Gewerbegebiet",
+            "publisher": "Stadt Breisach am Rhein",
+            "sourceUrl": "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
+            "summary": "Amtliche Bekanntmachung datiert 30.11.2026, signiert 02.12.2026: Aufstellungsbeschluss und Billigung des Vorentwurfs am 17.11.2026 für die 3. Erweiterung Gewerbegebiet Mittelmatten. Etwa 2,0 ha am südlichen Ortsrand Oberrimsingen dienen der Sicherung und Erweiterung des bestehenden Betriebsareals Menner Tiefbau GmbH. Teils Lagerfläche, teils Landwirtschaft; überwiegend Außenbereich. Angekündigte frühzeitige Veröffentlichung 08.12.2026 bis einschließlich 12.01.2027.",
+            "confidence": "2 Originalseiten vollständig textlich und visuell geprüft. Bekanntmachung ist kein genehmigter Endplan oder Verkaufsangebot; keine vollständige Prüfung künftig veröffentlichter Vorentwurfsunterlagen.",
+            "action": "Eigene Bewertung: keine freie Rechenzentrumsfläche daraus ableiten. Vorentwurf, Begründung und Umweltbericht nach Beginn der angekündigten Veröffentlichung gezielt nachprüfen. Beim heutigen Abruf kein eindeutig zugeordnetes weiteres Mittelmatten-Unterlagenpaket auf den geprüften offiziellen Seiten gefunden; fremde Offenlagepläne nicht zugeordnet. Eigentümerverfügbarkeit, zulässige Nutzung und Stromleistung bleiben offen. Keine Kontaktaufnahme oder Stellungnahme.",
+            "tags": "Breisach, Oberrimsingen, Mittelmatten, Firmenareal, Vorentwurf, keine freie Fläche"
+          }
+        }
+      ],
+      "additionalSourceUrls": [
+        "https://www.breisach.de/dokumente/bekanntmachungen/%281%29%2026-11-17%20Cover%20und%20Satzungen%20%2826-10-30%29.pdf",
+        "https://www.breisach.de/dokumente/bekanntmachungen/%282%29%2026-11-17%20Bebauungsplan%203.%20Erweiterung%20GE%20Mittelmatten%20%2826-10-30%29.pdf",
+        "https://www.breisach.de/dokumente/bekanntmachungen/%283%29%2026-11-17%20Bebauungsvorschriften%20%2826-10-30%29.pdf",
+        "https://www.breisach.de/dokumente/bekanntmachungen/%284%29%2026-11-17%20Begr%C3%BCndung%20%2826-10-30%29.pdf",
+        "https://www.breisach.de/dokumente/bekanntmachungen/%285%29%2026-11-17%20Umweltsteckbrief%20%2826-10-29%29.pdf"
+      ]
+    },
+    {
+      "id": "id-2026-12-08-ffe-modular-netzanschluss",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "title": "FfE: Stufenweisen Netzanschluss modularer Rechenzentren prüfen",
+      "topic": "Netzanschluss / modularer Ausbau / Abwärme",
+      "publisher": "Forschungsstelle für Energiewirtschaft e. V.",
+      "sourceUrl": "https://www.ffe.de/veroeffentlichungen/aktuelle-herausforderungen-und-loesungsoptionen-fuer-rechenzentren-in-deutschland/",
+      "additionalSourceUrls": [
+        "https://www.ffe.de/wp-content/uploads/2026/12/FfE_Kooperationsforum-Rechenzentrum-2026_Diskussionspapier.pdf"
+      ],
+      "summary": "Fachliches Diskussionspapier: Stufenweise Kapazitätsfreigabe als Option für modularen Ausbau; flexible Netzanschlüsse nur mit tragfähigem Verfügbarkeits- und Redundanzkonzept. Modell zur Abwärmenutzung betrifft 10 MW elektrische Leistung und ist keine pauschale Entfernungsgrenze für kleine Anlagen.",
+      "confidence": "20 Originalseiten textlich erschlossen, Seiten 8, 9, 11 und 20 visuell geprüft. Impressum 17.11.2026, Webseite 03.12.2026. Branchenforum und Analysen, keine lokale Anschlusszusage und keine ungeprüfte Übernahme gesetzlicher Aussagen.",
+      "action": "Eigene Schlussfolgerung: Bei konkretem Standort Anfangsleistung und spätere Ausbaustufen getrennt mit Netzbetreiber klären; verbindliche Leistung und Flexibilitätsbedingungen dokumentieren. Abwärmefall mit tatsächlichem Lastgang, Temperaturniveau, Wärmesenke und Leitungskosten rechnen. Keine externe Kontaktaufnahme.",
+      "tags": "FfE, Netzanschluss, modular, Abwärme, Diskussionspapier"
     }
   ],
   "gridChecks": [
@@ -11750,7 +11907,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-07",
+    "lastRun": "2026-12-08",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -11778,8 +11935,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-07",
-    "lastResearchSummary": "51 kommunale Teilprüfungen fortgeführt; keine neue gesicherte freie Rechenzentrumsfläche aus den heute ausgewerteten Quellen.",
+    "lastResearchRun": "2026-12-08",
+    "lastResearchSummary": "51 kommunale Teilprüfungen; 5 Mittelmatten-Vorentwurfsdokumente und FfE-Diskussionspapier ergänzt. Keine neue gesicherte freie Rechenzentrumsfläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."

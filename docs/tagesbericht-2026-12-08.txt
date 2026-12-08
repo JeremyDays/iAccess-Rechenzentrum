@@ -1,0 +1,57 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Versand durch Codex.
+
+Tagesbericht Rechenzentrum-Recherche | 08.12.2026
+Auslöser 07:25:12 Uhr Europe/Berlin; zunächst Vorlauf, Sperren und Quellen vorbereitet. Fällige Recherche ab 07:30 Uhr ausgeführt. Vorlauf 07.12.2026 abgeschlossen, heutiger Lauf zuvor nicht ausgeführt; keine gemeinsame Sperre in den geprüften Laufverzeichnissen vorgefunden. Veröffentlichten Datenbestand vor Änderungen mit lokalem Bestand abgeglichen. Keine zusätzliche Zeitsteuerung und kein doppelter Tagesbericht.
+
+Ergebnis und Änderungen
+51 offene Gemeinden teilweise geprüft. 1 neuer fachlicher Befund, 1 bestehender Mittelmatten-Befund mit erhaltener Vorfassung fortgeschrieben, 6 neue Dokumentauswertungen und 1 neue Anforderung. Keine neue gesicherte freie Rechenzentrumsfläche, keine zugesicherte Strombezugsleistung und keine neue Partnerschaft. Keine Fotos oder technischen Rechenzentrumszeichnungen ergänzt.
+
+Breisach-Oberrimsingen: neue Mittelmatten-Unterlagen
+Auf der amtlichen Einzelseite jetzt 5 eindeutig zugeordnete Vorentwurfsunterlagen gefunden und lokal gesichert: Deckblatt/Satzungsentwurf 5 Seiten, Planzeichnung 1 Seite, Bebauungsvorschriften 9 Seiten, Begründung 12 Seiten, Umweltsteckbrief 8 Seiten. Planfassung 17.11.2026, frühzeitige Beteiligung 08.12.2026 bis 12.01.2027. Umweltsteckbrief im Dokument datiert 23.10.2026, trotz abweichendem Dateinamensbestandteil 26-10-29. Alle 35 Seiten textlich ausgewertet, Originalplan und ausgewählte entscheidende Seiten visuell geprüft. Keine vollständige unabhängige Fachprüfung behauptet.
+Belegt im Vorentwurf: Gewerbegebiet mit Grundflächenzahl 0,7, Geschossflächenzahl 2,4, maximaler Gebäudehöhe 12 m. Begründung Seite 6 beschreibt 48 m³/h Löschwassergrundschutz für 2 h aus dem öffentlichen Trinkwassernetz. Dies ist eine Aussage des Vorentwurfs, kein objektspezifischer Rechenzentrums-Brandschutznachweis und keine aktuelle Hydrantenmessung. Das ca. 2,0 ha große Gebiet sichert/erweitert bestehendes Firmenareal; kein freies Angebot.
+Der Umweltsteckbrief ist ein Scoping-Paper. Seite 3 nennt Wasserschutzgebiet und Bodenbelastungshinweise aus dem Landschaftsrahmenplan; daraus kein parzellenscharfes Altlastengutachten abgeleitet. Seite 8 fordert weitere faunistische Untersuchungen und einen Umweltbericht. Kein bereits abgeschlossener Artenschutz- oder Umweltbericht unterstellt. Satzungsentwurf ist keine rechtskräftige Satzung. Alte Solarpark-Unterlagen der allgemeinen Offenlageseite nicht Mittelmatten zugeordnet.
+Eigene Bewertung: niedrige Priorität als frei verfügbare Fläche. Eigentümerbereitschaft, Rechenzentrumsnutzung, Netzleistung, Kühlung und Carrier bleiben offen. Keine Anfrage oder Stellungnahme abgegeben.
+Amtliche Verfahrensseite: https://www.breisach.de/de/bekanntmachungen/aufstellung-bebauungsplan-3-erweiterung-gewerbegebiet-mittelmatten-fruehzeitige
+Originale:
+- Mittelmatten: Deckblatt und Satzungsentwurf: https://www.breisach.de/dokumente/bekanntmachungen/%281%29%2026-11-17%20Cover%20und%20Satzungen%20%2826-10-30%29.pdf
+- Mittelmatten: Planzeichnung 3. Erweiterung: https://www.breisach.de/dokumente/bekanntmachungen/%282%29%2026-11-17%20Bebauungsplan%203.%20Erweiterung%20GE%20Mittelmatten%20%2826-10-30%29.pdf
+- Mittelmatten: Bebauungsvorschriften: https://www.breisach.de/dokumente/bekanntmachungen/%283%29%2026-11-17%20Bebauungsvorschriften%20%2826-10-30%29.pdf
+- Mittelmatten: Begründung: https://www.breisach.de/dokumente/bekanntmachungen/%284%29%2026-11-17%20Begr%C3%BCndung%20%2826-10-30%29.pdf
+- Mittelmatten: Umweltsteckbrief und Scoping: https://www.breisach.de/dokumente/bekanntmachungen/%285%29%2026-11-17%20Umweltsteckbrief%20%2826-10-29%29.pdf
+
+Fachquelle zum modularen Netzanschluss
+Neu aufgenommenes FfE-Diskussionspapier, 20 Seiten; Impressum 17.11.2026, begleitende Webseite 03.12.2026. Text erschlossen, Seiten 8, 9, 11 und 20 visuell geprüft. Stufenweise Netzkapazitätsfreigabe kann modularen Ausbau unterstützen; flexible Anschlüsse verlangen ein tragfähiges Verfügbarkeitskonzept. Abwärmebeispiel: 10 MW elektrische Leistung, 30 Jahre, 15 % Wärmenutzung, 30 °C Abwärme, 90 °C Fernwärme, Abwärmepreis 0 EUR/MWh. Knapp 3 km gelten nur unter diesen Modellannahmen; keine pauschale wirtschaftliche Entfernung für kleine Anlagen. Eigene Schlussfolgerung als neue Anforderung: Anfangsleistung und spätere Anschlussstufen standortbezogen getrennt klären. Keine lokale Kapazitätszusage oder ungeprüfte aktuelle Gesetzeslage übernommen. Original wegen Nutzungsvorbehalt nur beim Herausgeber verlinkt; kein öffentliches Wiederhochladen.
+Herausgeberseite: https://www.ffe.de/veroeffentlichungen/aktuelle-herausforderungen-und-loesungsoptionen-fuer-rechenzentren-in-deutschland/
+Original: https://www.ffe.de/wp-content/uploads/2026/12/FfE_Kooperationsforum-Rechenzentrum-2026_Diskussionspapier.pdf
+
+Weitere offene kommunale Vorgänge
+Freiburg: Gemeinderat heute 08.12.2026, laut öffentlicher Akte Beginn 16:00 Uhr. G-26/215 weiterhin Tagesordnungspunkt 25. Beim morgendlichen Abruf keine Beschlussnummer oder Abstimmung hinterlegt. Kein vorweggenommenes Sitzungsergebnis und kein vollzogener Grundstückskauf. Amtliches Hochdorfer Ergebnis vom 04.12.2026 bleibt die belegte zustimmende Kenntnisnahme des Ortschaftsrats; Terminabweichung 2031/2032 weiterhin offen.
+https://ris.freiburg.de/meeting?id=2026-GR-304
+Oberried: neue Einladung zur Sitzung am 14.12.2026 gelesen; kein neuer Rechenzentrumsbeleg daraus. Keine neue Ergebnisveröffentlichung zur Sitzung 01.12.2026 in der geprüften Übersicht gefunden. Bahlinger Amtsblatt 04.12.2026 zusätzlich gelesen; kein neuer entsprechender Befund aus den geprüften Inhalten.
+
+Breite Nachrichtenprüfung und Partner
+Heise/iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionale Presse, Betreiber-, Stadtwerke- und Netzbetreiberquellen gesucht und erreichbare Inhalte gelesen. Neue überregionale Meldungen nicht als lokale Flächenangebote oder vereinbarte Partnerschaften gewertet. Suchtreffer allein nicht als Originalbelege verwendet. Keine vollständige Sichtung sämtlicher Bezahlinhalte behauptet; eingeschränkte Zugriffe dokumentiert. Bereits bekannte Netz- und Carrierprojekte nicht doppelt gezählt. Neue Partner: 0.
+
+Lokales Quellenarchiv, PDFs und Gutachten
+776 unterschiedliche Adressen versucht; 739 lokal archiviert; 16 erstmals im Quellenarchiv verzeichnet. 110 unterschiedliche PDF-Dateifassungen mit zusammen 1625 Dateiseiten; 8 neue PDF-Dateiinhalte. Davon 6 in die Datenbank übernommen, zusammen 55 Seiten. Neue Adresse oder Dateifassung ist nicht automatisch ein neuer Sachbefund. Weitere neue Einladung und Amtsblatt gelesen, ohne zusätzlichen kuratierten Rechenzentrumsbefund. Unveränderte Originale anhand Datei-Hashes erkannt; frühere Sichtprüfung nicht als heute erneut erfolgt ausgegeben. 12 Dateifassungen mit Auslesegrenzen; keine vollständige Texterkennung behauptet. Historische Kalenderwoche-50-Ausgaben nicht als aktuelle 2026-Ausgaben gewertet. Ergänzend 15 bekannte aktuelle Originaldokumente aus 2026 revalidiert.
+Sicherung mit scripts/archive-sources.py. Keine neuen Bilder übernommen: Acker-, Garten- und Lagerfotos sind keine Rechenzentrumsfotos. Der amtliche Bebauungsplan ist ein Original-Lageplan, kein neu erzeugtes technisches Rechenzentrumsschema. Bestehende Quellenfallbacks erhalten.
+
+Geprüfte Gemeinden
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen.
+Gemeinden mit neu gesichertem Rechenzentrumsflächenfund: 0. Neue konkret auswertbare Bauleitplanungsunterlagen: Breisach, weiterhin ohne freie Fläche. Gemeinden ohne neuen gesicherten Fund / weiter offen: alle 51.
+Gemeindeseite, öffentlicher Ratszugang, Bebauungspläne/Flächennutzungsplan, Amtsblatt und Wirtschaftsquellen anhand Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme und Sondergebiet abgeglichen. Fehlende Zugänge und Kategorien in der lokalen Prüfmatrix festgehalten. 51 Teilprüfungen sind keine 51 vollständigen Aktenprüfungen. Nicht gefunden bedeutet nicht widerlegt; systematische Prüfung bleibt offen.
+
+PDF-Verfügbarkeit und Linkprüfung
+211 erfasste Dokumentquellen geprüft: 211 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1723 unterschiedliche öffentliche Links geprüft: 1676 erreichbar, 47 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+
+Fragen, Uploads und Statistikänderungen
+0 neue oder freigegebene Fragen, 0 verdächtige Fragen. Datenbank und Ordner pdfs/manual-uploads/ geprüft: 0 neue manuelle Uploads, 0 verarbeitet. Kein Fragen-PDF erforderlich.
+Bestand: 267 Befunde (+1), 211 Dokumentauswertungen (+6), 16 Anforderungen (+1). Zusätzlich 1 bestehender Befund mit vollständiger Vorfassung aktualisiert. Unverändert: 34 Standortdatensätze, 24 Unternehmen, 39 Bebauungs-/Gewerbepläne, 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 5 Medien, 9 technische Originalzeichnungen. Standortzahl ist keine Zahl bestätigt freier Flächen. Tagesabdeckung: 51 Teilprüfungen.
+
+Nächster Schritt und Veröffentlichung
+Freiburger Entscheidung erst nach belastbarer Ergebnisveröffentlichung übernehmen. Mittelmatten im weiteren Verfahren verfolgen; kein freies Angebot daraus konstruieren. Konkrete Standorte weiter nach Fläche, Anschlussleistung, Carrieranbindung und Wärmesenke getrennt bewerten. Keine Kontaktaufnahme, Reservierung, Bewerbung oder Antragstellung.
+Nur Website-Daten, Prüfdateien und Tagesbericht zur Veröffentlichung ausgewählt. Keine Laufzeitordner, Zugangsdaten, lokalen Sicherungen oder Roharchive veröffentlicht. Quellen und frühere Fassungen erhalten.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-08.txt
