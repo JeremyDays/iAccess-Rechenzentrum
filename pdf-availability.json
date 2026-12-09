@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-08",
-  "total": 211,
+  "checkedAt": "2026-12-09",
+  "total": 213,
   "localAvailable": 70,
-  "publicAvailable": 211,
+  "publicAvailable": 213,
   "publicBlocked": 0,
   "publicUnavailable": 0,
   "items": [
@@ -3591,6 +3591,40 @@
       "status": 200,
       "finalUrl": "https://www.ffe.de/wp-content/uploads/2026/12/FfE_Kooperationsforum-Rechenzentrum-2026_Diskussionspapier.pdf",
       "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg: Antwort zur Standortwahl Umspannwerk Besançonallee / Matsuyamaallee",
+      "documentType": "Öffentliche Verwaltungsantwort / Ratsanlage",
+      "pages": "2",
+      "publicUrl": "https://ris.freiburg.de/api.php?document_type_id=14&document_relation_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&agenda_item_attachment_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&id=69&json=1&platform=ris&system=ris",
+      "currentSourceUrl": "https://ris.freiburg.de/api.php?document_type_id=14&document_relation_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&agenda_item_attachment_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&id=69&json=1&platform=ris&system=ris",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://ris.freiburg.de/api.php?document_type_id=14&document_relation_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&agenda_item_attachment_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&id=69&json=1&platform=ris&system=ris",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Amtsblatt 923 vom 05.12.2026: Umspannwerksplanung",
+      "documentType": "Amtliches Amtsblatt / Planungsbericht",
+      "pages": "12",
+      "publicUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E-1621361357/freiburg/daten/news/amtsblatt/pdf/Amtsblatt_923.pdf",
+      "currentSourceUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E-1621361357/freiburg/daten/news/amtsblatt/pdf/Amtsblatt_923.pdf",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 304,
+      "finalUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E-1621361357/freiburg/daten/news/amtsblatt/pdf/Amtsblatt_923.pdf",
+      "contentType": "",
       "error": ""
     }
   ]

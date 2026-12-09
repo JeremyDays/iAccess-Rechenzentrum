@@ -5819,6 +5819,39 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/www.ffe.de/738a200b6928acc4.pdf",
       "tags": "Originalquelle, fachliche Teilprüfung, kein Verfügbarkeitsnachweis"
+    },
+    {
+      "id": "id-2026-12-09-pdf-01",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg: Antwort zur Standortwahl Umspannwerk Besançonallee / Matsuyamaallee",
+      "documentType": "Öffentliche Verwaltungsantwort / Ratsanlage",
+      "pages": "2",
+      "keyFacts": "Antwort des Bürgermeisteramts Dezernat V vom 08.12.2026 zu G-26/215, Tagesordnungspunkt 25. Laut Stadt wurde die Alternative Schlattwegbrücke geprüft und zugunsten Besançonallee / Matsuyamaallee verworfen.",
+      "technicalFacts": "Genannte Auswahlkriterien: Schutzgebiete und regionalplanerisch bedeutsame Flächen vermeiden, Nähe vorhandene 110-kV-Leitung, vorhandene Infrastruktur, Siedlungsnähe und Erschließbarkeit. Kürzere neue Leitungstrassen als Begründung; keine bezifferte Kundenanschlussleistung.",
+      "planningFacts": "Vertiefte Alternativenuntersuchung zu Natur, Umwelt und Mensch laut Antwort erst im Planfeststellungsverfahren. 2 Originalseiten vollständig textlich und visuell geprüft. Verwaltungsantwort ist weder Planfeststellungsbeschluss noch Grundstückskauf oder Rechenzentrumszulassung. Kein Gemeinderatsergebnis aus der Antwort abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=14&document_relation_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&agenda_item_attachment_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/b691c003a0358586.pdf",
+      "tags": "Originalquelle, Standortvergleich, Umspannwerk, Verfahren offen"
+    },
+    {
+      "id": "id-2026-12-09-pdf-02",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Amtsblatt 923 vom 05.12.2026: Umspannwerksplanung",
+      "documentType": "Amtliches Amtsblatt / Planungsbericht",
+      "pages": "12",
+      "keyFacts": "12 Seiten textlich ausgelesen; projektrelevanter Beitrag auf Seite 5 ausgewertet und visuell geprüft. Stadt berichtet über neue Umspannwerke unter anderem St. Georgen, Hochdorf und Zarten sowie Modernisierungen bestehender Anlagen.",
+      "technicalFacts": "Beitrag nennt für Freiburg-Süd ca. 18.400 m² städtische und private Gesamtfläche und ca. 23,4 Mio. EUR Projektkosten; keine alleinige städtische Verkaufsfläche und kein Rechenzentrumsbudget. Bereits bekannte Planung, keine unabhängige Bestätigung aus anderem Ursprung.",
+      "planningFacts": "Amtsblatt vor der Sitzung vom 08.12.2026 erschienen: Ankündigung der Grundstücksentscheidung ist kein Beschlussergebnis. Keine freie Bezugsleistung oder verfügbare Rechenzentrumsfläche daraus abgeleitet. Übrige Amtsblattthemen nicht als fachlich vollständig geprüft ausgegeben.",
+      "sourceUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E-1621361357/freiburg/daten/news/amtsblatt/pdf/Amtsblatt_923.pdf",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.freiburg.de/c5d51a23e97a0a56.pdf",
+      "tags": "Originalquelle, Amtsblatt, Netzplanung, kein Vollzugsnachweis"
     }
   ],
   "media": [
@@ -9104,7 +9137,7 @@
       "publishedDate": "2026-08-05",
       "topic": "Nachrichten- und Fachquellenmonitoring Rechenzentren",
       "publisher": "Google News RSS; DataCenter-Insider; CloudComputing-Insider; DatacenterDynamics; heise/iX; Golem; Uni Freiburg; Denzlingen; TransnetBW",
-      "sourceUrl": "https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/specials/rechenzentrum/; https://www.golem.de/news/branchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/news/bitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://rz.uni-freiburg.de/de/rz/aktuell/stoerungen/2026-05-22-17-10-folgemeldung-auswirkungen-stromausfall-auf-zentrale-systeme-des-rechenzentrums; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
+      "sourceUrl": "https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/specials/rechenzentrum/; https://www.golem.de/news/branchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/news/bitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://uni-freiburg.de/rz-status; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
       "title": "News-Screening: Netzanschluss, Souveraenitaet und Standortakzeptanz",
       "summary": "Breite Sichtung bestaetigt: Strom- und Netzanschluss, planbare Genehmigungen, Cloud-/KI-Souveraenitaet, wasserarme Kuehlung, Abwaermenutzung und kommunale Akzeptanz bleiben die harten Standortfilter. Es gab keinen neuen konkreten RZ-Flaechenfund im Raum Freiburg/Denzlingen/Emmendingen.",
       "relevance": "Flexible Netzanschluesse und Edge-Nachfrage sind fuer modulare Micro-/Edge-RZ relevant, aber nur mit belastbarer SLA-, Mess-, Steuerungs- und Speicherlogik. Die Uni-Freiburg-Stoerung zeigt zusaetzlich, dass USV-/Stromresilienz im Prioritaetsraum nicht nur Flaechenthema, sondern Betriebskriterium ist.",
@@ -9122,7 +9155,44 @@
         "Abwaerme",
         "Souveraenitaet"
       ],
-      "archiveNote": "Fach- und Nachrichtenseiten wurden lokal gesichert, soweit technisch moeglich; keine neuen Bilder uebernommen."
+      "archiveNote": "Fach- und Nachrichtenseiten wurden lokal gesichert, soweit technisch moeglich; keine neuen Bilder uebernommen.",
+      "revisionHistory": [
+        {
+          "date": "2026-12-09",
+          "reason": "Historischer Originalpfad nach Weiterleitung nicht erreichbar. Aktuelles Statusportal nur Kontext; historische Originalbelege lokal erhalten.",
+          "previousRecord": {
+            "id": "id-2026-08-05-news-monitoring",
+            "date": "2026-08-05",
+            "publishedDate": "2026-08-05",
+            "topic": "Nachrichten- und Fachquellenmonitoring Rechenzentren",
+            "publisher": "Google News RSS; DataCenter-Insider; CloudComputing-Insider; DatacenterDynamics; heise/iX; Golem; Uni Freiburg; Denzlingen; TransnetBW",
+            "sourceUrl": "https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/specials/rechenzentrum/; https://www.golem.de/news/branchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/news/bitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://rz.uni-freiburg.de/de/rz/aktuell/stoerungen/2026-05-22-17-10-folgemeldung-auswirkungen-stromausfall-auf-zentrale-systeme-des-rechenzentrums; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
+            "title": "News-Screening: Netzanschluss, Souveraenitaet und Standortakzeptanz",
+            "summary": "Breite Sichtung bestaetigt: Strom- und Netzanschluss, planbare Genehmigungen, Cloud-/KI-Souveraenitaet, wasserarme Kuehlung, Abwaermenutzung und kommunale Akzeptanz bleiben die harten Standortfilter. Es gab keinen neuen konkreten RZ-Flaechenfund im Raum Freiburg/Denzlingen/Emmendingen.",
+            "relevance": "Flexible Netzanschluesse und Edge-Nachfrage sind fuer modulare Micro-/Edge-RZ relevant, aber nur mit belastbarer SLA-, Mess-, Steuerungs- und Speicherlogik. Die Uni-Freiburg-Stoerung zeigt zusaetzlich, dass USV-/Stromresilienz im Prioritaetsraum nicht nur Flaechenthema, sondern Betriebskriterium ist.",
+            "action": "Kleine iAccess-Standorte weiter auf 0,25-2 MW Startklasse, MS-Anschluss, zwei Glasfaserwege, wasserarme Kuehlung, Schallabstand, Brandschutz und konkrete Waermeabnehmer filtern.",
+            "status": "neu aufgenommen",
+            "tags": [
+              "News",
+              "Rechenzentrum",
+              "Baden-Wuerttemberg",
+              "Freiburg",
+              "Denzlingen",
+              "Edge",
+              "Netzanschluss",
+              "Kuehlung",
+              "Abwaerme",
+              "Souveraenitaet"
+            ],
+            "archiveNote": "Fach- und Nachrichtenseiten wurden lokal gesichert, soweit technisch moeglich; keine neuen Bilder uebernommen."
+          }
+        }
+      ],
+      "updated": "2026-12-09",
+      "localArchivedSourceFiles": [
+        "assets/source-archive/rz.uni-freiburg.de/8a77574cf31d0f5c.html"
+      ],
+      "sourceAvailabilityNote": "09.12.2026: Historische Detailadresse liefert nach Weiterleitung 404. Historischer Sachbeleg nur in der angegebenen lokal erhaltenen Originalkopie; heutiges offizielles Statusportal ist ein Kontextverweis und bestätigt die damalige Meldung nicht erneut. Aussage nicht als heute erneut belegter Vorfall gewertet."
     },
     {
       "id": "id-2026-08-05-ravensburg-sigmaringen-screening",
@@ -9130,7 +9200,7 @@
       "publishedDate": "2026-08-05",
       "topic": "Kommunalrecherche Baden-Wuerttemberg",
       "publisher": "Kommunale Primaerquellen BW",
-      "sourceUrl": "https://gemeinde-hagnau.ris-portal.de/; https://www.ravensburg.de/; https://www.stadt-weingarten.de/startseite; https://www.gemeinde-vogt.de/de/startseite; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Bekanntmachung_zur_fruehzeitigen_Unterrichtung_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Lageplan_Grund_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Lageplan_Annburg_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/01_2026-06-18__FNPae_Agri_PV_Grund_Vogt_und_Annaburg_Wolfegg_PLAN.pdf; https://www.wolfegg.de/buerger-und-rathaus/startseite; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Wolfegg_Alttann_Festsetzungen_%C3%BCberarbeitet.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Haselweg_Alttann_PLAN.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Wolfegg_Alttann_Begr%C3%BCndung_Umweltbericht_Arten_extra.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/220831_Begr%C3%BCndung_FNP%C3%A4_Wolfegg_Alttann__002_.pdf; https://www.achberg.de/willkommen; https://www.amtzell.de/; https://www.wangen.de/; https://www.horgenzell.de/; https://www.gemeinde-wilhelmsdorf.de/; https://www.argenbuehl.de/willkommen; https://www.aulendorf.de/startseite; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/ANZEIGE_Formular_nach_LGastG.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbe_Anmeldung_mit_Hinweisen_ab_2020.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbeabmeldung.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbe_Ummeldung_mit_Hinweisen_2020.pdf; https://www.bad-wurzach.de/stadt/de/startseite; https://www.kisslegg.de/buerger/startseite-buerger; https://www.gammertingen.de/; https://www.hettingen.de/startseite; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_Langensteig_V_Wohnen_Hettingen_1._%C3%84nderung_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_Ka__ppelebru__hl_III_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_IKG-Berg_Inneringen_2021_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_IKG-Berg_Inneringen_Planfassung_2021_mit__Ausfertigung.pdf; https://www.neufra.de/startseite; https://www.neufra.de/fileadmin/Dateien/Webseite/Dateien/Formulare/Eintragung_Gewerbebetrieb.pdf; https://www.veringenstadt.de/startseite; https://www.veringenstadt.de/fileadmin/Website/Dateien/Gewerbegebiete/Lageplan_IKG_Berg_freie_Grundst%C3%BCcke_07_2024.pdf; https://www.veringenstadt.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungsplan_IKG-Berg_Inneringen_2021.pdf; https://www.stadt-scheer.de/de/stadtverwaltung/index.php; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/Am-Heudorfer-Kreuz-Nord/201012_6227_P_BP_zeichnerischerTeil-Am-Heudorfer-Kreuz-Nord.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/Am-Heudorfer-Kreuz-Nord/201012_6227_AHKN-Satzung-Begruendung.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/knebelaecker-heudorf/knebelaecker-textliche-festsetzungen.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/knebelaecker-heudorf/knebelaecker-planzeichnung1.pdf; https://www.leibertingen.de/; https://www.leibertingen.de/wp-content/uploads/2024/04/unterschr.-Abwassersatzung-vom-12.12.2023.pdf; https://www.leibertingen.de/wp-content/uploads/2023/05/Leibertingen-Gewerbeflaeche-221221.pdf; https://www.leibertingen.de/wp-content/uploads/2023/05/Kreenheinstetten-Gewerbeflaeche-221221.pdf; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://www.denzlingen.de/p/flaechennutzungsplan; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fspecials%2Frechenzentrum%2F; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbranchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://rz.uni-freiburg.de/de/rz/aktuell/stoerungen/2026-05-22-17-10-folgemeldung-auswirkungen-stromausfall-auf-zentrale-systeme-des-rechenzentrums; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene; https://www.messkirch.de/willkommen; https://www.messkirch.de/de/aktuelles/Amtsblatt; https://www.messkirch.de/de/rathaus-service/stadtverwaltung/oeffentliche-Bekanntmachungen; https://www.messkirch.de/de/rathaus-service/Gemeinderat; https://www.messkirch.de/de/leben-in-messkirch/Trinkwasserversorgung",
+      "sourceUrl": "https://gemeinde-hagnau.ris-portal.de/; https://www.ravensburg.de/; https://www.stadt-weingarten.de/startseite; https://www.gemeinde-vogt.de/de/startseite; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Bekanntmachung_zur_fruehzeitigen_Unterrichtung_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Lageplan_Grund_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Lageplan_Annburg_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/01_2026-06-18__FNPae_Agri_PV_Grund_Vogt_und_Annaburg_Wolfegg_PLAN.pdf; https://www.wolfegg.de/buerger-und-rathaus/startseite; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Wolfegg_Alttann_Festsetzungen_%C3%BCberarbeitet.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Haselweg_Alttann_PLAN.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Wolfegg_Alttann_Begr%C3%BCndung_Umweltbericht_Arten_extra.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/220831_Begr%C3%BCndung_FNP%C3%A4_Wolfegg_Alttann__002_.pdf; https://www.achberg.de/willkommen; https://www.amtzell.de/; https://www.wangen.de/; https://www.horgenzell.de/; https://www.gemeinde-wilhelmsdorf.de/; https://www.argenbuehl.de/willkommen; https://www.aulendorf.de/startseite; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/ANZEIGE_Formular_nach_LGastG.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbe_Anmeldung_mit_Hinweisen_ab_2020.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbeabmeldung.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbe_Ummeldung_mit_Hinweisen_2020.pdf; https://www.bad-wurzach.de/stadt/de/startseite; https://www.kisslegg.de/buerger/startseite-buerger; https://www.gammertingen.de/; https://www.hettingen.de/startseite; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_Langensteig_V_Wohnen_Hettingen_1._%C3%84nderung_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_Ka__ppelebru__hl_III_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_IKG-Berg_Inneringen_2021_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_IKG-Berg_Inneringen_Planfassung_2021_mit__Ausfertigung.pdf; https://www.neufra.de/startseite; https://www.neufra.de/fileadmin/Dateien/Webseite/Dateien/Formulare/Eintragung_Gewerbebetrieb.pdf; https://www.veringenstadt.de/startseite; https://www.veringenstadt.de/fileadmin/Website/Dateien/Gewerbegebiete/Lageplan_IKG_Berg_freie_Grundst%C3%BCcke_07_2024.pdf; https://www.veringenstadt.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungsplan_IKG-Berg_Inneringen_2021.pdf; https://www.stadt-scheer.de/de/stadtverwaltung/index.php; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/Am-Heudorfer-Kreuz-Nord/201012_6227_P_BP_zeichnerischerTeil-Am-Heudorfer-Kreuz-Nord.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/Am-Heudorfer-Kreuz-Nord/201012_6227_AHKN-Satzung-Begruendung.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/knebelaecker-heudorf/knebelaecker-textliche-festsetzungen.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/knebelaecker-heudorf/knebelaecker-planzeichnung1.pdf; https://www.leibertingen.de/; https://www.leibertingen.de/wp-content/uploads/2024/04/unterschr.-Abwassersatzung-vom-12.12.2023.pdf; https://www.leibertingen.de/wp-content/uploads/2023/05/Leibertingen-Gewerbeflaeche-221221.pdf; https://www.leibertingen.de/wp-content/uploads/2023/05/Kreenheinstetten-Gewerbeflaeche-221221.pdf; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://www.denzlingen.de/p/flaechennutzungsplan; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fspecials%2Frechenzentrum%2F; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbranchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://uni-freiburg.de/rz-status; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene; https://www.messkirch.de/willkommen; https://www.messkirch.de/de/aktuelles/Amtsblatt; https://www.messkirch.de/de/rathaus-service/stadtverwaltung/oeffentliche-Bekanntmachungen; https://www.messkirch.de/de/rathaus-service/Gemeinderat; https://www.messkirch.de/de/leben-in-messkirch/Trinkwasserversorgung",
       "title": "Ravensburg/Sigmaringen: 20 Gemeinden geprueft",
       "summary": "Geprueft wurden Hagnau am Bodensee, 13 weitere Gemeinden im Landkreis Ravensburg und 6 Gemeinden im Landkreis Sigmaringen ueber offizielle kommunale Startseiten sowie automatisch entdeckte Bau-/Gewerbe-/Breitband-/Rats-/Amtsblatt-/Energiepfade. Es ergab sich kein belastbarer neuer Treffer zu Rechenzentrum, Datacenter/Data Center oder Serverfarm. Nach Scheer-Verbindungsabbruch wurde Messkirch als Ersatzgemeinde belastbar nachgezogen.",
       "relevance": "Ravensburg, Weingarten, Wangen im Allgaeu, Aulendorf, Bad Wurzach, Kisslegg, Gammertingen und Veringenstadt bleiben nur bei konkretem Flaechen-/Netzsignal mittlere Vorfilter. Fuer den iAccess-Prioritaetsraum bleibt Freiburg/Denzlingen/Emmendingen deutlich wichtiger. Messkirch ergaenzt den Sigmaringen-Block als mittlerer Vorfilter nur bei konkretem GE/GI- oder Netzsignal.",
@@ -9155,7 +9225,51 @@
           "reason": "Alter Pfad liefert 404; geprüfter amtlicher Einstieg. Kein neuer fachlicher Standortnachweis."
         }
       ],
-      "lastLinkReviewedAt": "2026-10-21"
+      "lastLinkReviewedAt": "2026-10-21",
+      "revisionHistory": [
+        {
+          "date": "2026-12-09",
+          "reason": "Historischer Originalpfad nach Weiterleitung nicht erreichbar. Aktuelles Statusportal nur Kontext; historische Originalbelege lokal erhalten.",
+          "previousRecord": {
+            "id": "id-2026-08-05-ravensburg-sigmaringen-screening",
+            "date": "2026-08-05",
+            "publishedDate": "2026-08-05",
+            "topic": "Kommunalrecherche Baden-Wuerttemberg",
+            "publisher": "Kommunale Primaerquellen BW",
+            "sourceUrl": "https://gemeinde-hagnau.ris-portal.de/; https://www.ravensburg.de/; https://www.stadt-weingarten.de/startseite; https://www.gemeinde-vogt.de/de/startseite; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Bekanntmachung_zur_fruehzeitigen_Unterrichtung_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Lageplan_Grund_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/Lageplan_Annburg_02.07.2026.pdf; https://www.gemeinde-vogt.de/fileadmin/Dateien/Bilder/Bauleitplaene_und_Baugebiete/01_2026-06-18__FNPae_Agri_PV_Grund_Vogt_und_Annaburg_Wolfegg_PLAN.pdf; https://www.wolfegg.de/buerger-und-rathaus/startseite; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Wolfegg_Alttann_Festsetzungen_%C3%BCberarbeitet.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Haselweg_Alttann_PLAN.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/230227_BP_Wolfegg_Alttann_Begr%C3%BCndung_Umweltbericht_Arten_extra.pdf; https://www.wolfegg.de/fileadmin/Dateien/Webseite/Dateien/Bauen/Neubaugebiet_Haselweg/220831_Begr%C3%BCndung_FNP%C3%A4_Wolfegg_Alttann__002_.pdf; https://www.achberg.de/willkommen; https://www.amtzell.de/; https://www.wangen.de/; https://www.horgenzell.de/; https://www.gemeinde-wilhelmsdorf.de/; https://www.argenbuehl.de/willkommen; https://www.aulendorf.de/startseite; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/ANZEIGE_Formular_nach_LGastG.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbe_Anmeldung_mit_Hinweisen_ab_2020.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbeabmeldung.pdf; https://www.aulendorf.de/fileadmin/Dateien/Dateien/Rathausformulare/Gewerbe_Ummeldung_mit_Hinweisen_2020.pdf; https://www.bad-wurzach.de/stadt/de/startseite; https://www.kisslegg.de/buerger/startseite-buerger; https://www.gammertingen.de/; https://www.hettingen.de/startseite; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_Langensteig_V_Wohnen_Hettingen_1._%C3%84nderung_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_Ka__ppelebru__hl_III_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_IKG-Berg_Inneringen_2021_gesamt.pdf; https://www.hettingen.de/fileadmin/Dateien/Website/Dateien/Bauen/Bebauungsplan_IKG-Berg_Inneringen_Planfassung_2021_mit__Ausfertigung.pdf; https://www.neufra.de/startseite; https://www.neufra.de/fileadmin/Dateien/Webseite/Dateien/Formulare/Eintragung_Gewerbebetrieb.pdf; https://www.veringenstadt.de/startseite; https://www.veringenstadt.de/fileadmin/Website/Dateien/Gewerbegebiete/Lageplan_IKG_Berg_freie_Grundst%C3%BCcke_07_2024.pdf; https://www.veringenstadt.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungsplan_IKG-Berg_Inneringen_2021.pdf; https://www.stadt-scheer.de/de/stadtverwaltung/index.php; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/Am-Heudorfer-Kreuz-Nord/201012_6227_P_BP_zeichnerischerTeil-Am-Heudorfer-Kreuz-Nord.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/Am-Heudorfer-Kreuz-Nord/201012_6227_AHKN-Satzung-Begruendung.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/knebelaecker-heudorf/knebelaecker-textliche-festsetzungen.pdf; https://www.stadt-scheer.de/default-wAssets/docs/buergerservice/bebauungsplaene/rechtskraeftig/knebelaecker-heudorf/knebelaecker-planzeichnung1.pdf; https://www.leibertingen.de/; https://www.leibertingen.de/wp-content/uploads/2024/04/unterschr.-Abwassersatzung-vom-12.12.2023.pdf; https://www.leibertingen.de/wp-content/uploads/2023/05/Leibertingen-Gewerbeflaeche-221221.pdf; https://www.leibertingen.de/wp-content/uploads/2023/05/Kreenheinstetten-Gewerbeflaeche-221221.pdf; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://www.denzlingen.de/p/flaechennutzungsplan; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fspecials%2Frechenzentrum%2F; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbranchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fbitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://rz.uni-freiburg.de/de/rz/aktuell/stoerungen/2026-05-22-17-10-folgemeldung-auswirkungen-stromausfall-auf-zentrale-systeme-des-rechenzentrums; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene; https://www.messkirch.de/willkommen; https://www.messkirch.de/de/aktuelles/Amtsblatt; https://www.messkirch.de/de/rathaus-service/stadtverwaltung/oeffentliche-Bekanntmachungen; https://www.messkirch.de/de/rathaus-service/Gemeinderat; https://www.messkirch.de/de/leben-in-messkirch/Trinkwasserversorgung",
+            "title": "Ravensburg/Sigmaringen: 20 Gemeinden geprueft",
+            "summary": "Geprueft wurden Hagnau am Bodensee, 13 weitere Gemeinden im Landkreis Ravensburg und 6 Gemeinden im Landkreis Sigmaringen ueber offizielle kommunale Startseiten sowie automatisch entdeckte Bau-/Gewerbe-/Breitband-/Rats-/Amtsblatt-/Energiepfade. Es ergab sich kein belastbarer neuer Treffer zu Rechenzentrum, Datacenter/Data Center oder Serverfarm. Nach Scheer-Verbindungsabbruch wurde Messkirch als Ersatzgemeinde belastbar nachgezogen.",
+            "relevance": "Ravensburg, Weingarten, Wangen im Allgaeu, Aulendorf, Bad Wurzach, Kisslegg, Gammertingen und Veringenstadt bleiben nur bei konkretem Flaechen-/Netzsignal mittlere Vorfilter. Fuer den iAccess-Prioritaetsraum bleibt Freiburg/Denzlingen/Emmendingen deutlich wichtiger. Messkirch ergaenzt den Sigmaringen-Block als mittlerer Vorfilter nur bei konkretem GE/GI- oder Netzsignal.",
+            "action": "Coverage im Landkreis Sigmaringen ab Messkirch/Sauldorf fortsetzen; parallel Prioritaetsraum Suedbaden gegen konkrete GE/GI-Bestandsflaechen, Netzanschluss, Carrier-Redundanz, Schall und Abwaermeabnehmer verschneiden.",
+            "status": "neu aufgenommen",
+            "tags": [
+              "Kommunalrecherche",
+              "Baden-Wuerttemberg",
+              "Ravensburg",
+              "Sigmaringen",
+              "Gewerbe",
+              "Glasfaser",
+              "kein RZ-Fund"
+            ],
+            "archiveNote": "Kommunale Quellen und gefundene planungs-/infrastrukturbezogene PDF-Hinweise wurden fuer lokale Archivierung und Linkpruefung in sourceUrl aufgenommen.",
+            "sourceLinkHistory": [
+              {
+                "date": "2026-10-21",
+                "field": "sourceUrl",
+                "oldUrl": "https://www.amtzell.de/willkommen",
+                "replacement": "https://www.amtzell.de/",
+                "reason": "Alter Pfad liefert 404; geprüfter amtlicher Einstieg. Kein neuer fachlicher Standortnachweis."
+              }
+            ],
+            "lastLinkReviewedAt": "2026-10-21"
+          }
+        }
+      ],
+      "updated": "2026-12-09",
+      "localArchivedSourceFiles": [
+        "assets/source-archive/rz.uni-freiburg.de/8a77574cf31d0f5c.html"
+      ],
+      "sourceAvailabilityNote": "09.12.2026: Historische Detailadresse liefert nach Weiterleitung 404. Historischer Sachbeleg nur in der angegebenen lokal erhaltenen Originalkopie; heutiges offizielles Statusportal ist ein Kontextverweis und bestätigt die damalige Meldung nicht erneut. Aussage nicht als heute erneut belegter Vorfall gewertet."
     },
     {
       "id": "id-2026-08-05-news-monitoring",
@@ -9163,7 +9277,7 @@
       "publishedDate": "2026-08-05",
       "topic": "Nachrichten- und Fachquellenmonitoring Rechenzentren",
       "publisher": "Google News RSS; DataCenter-Insider; CloudComputing-Insider; DatacenterDynamics; heise/iX; Golem; Uni Freiburg; Denzlingen; TransnetBW",
-      "sourceUrl": "https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/specials/rechenzentrum/; https://www.golem.de/news/branchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/news/bitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://rz.uni-freiburg.de/de/rz/aktuell/stoerungen/2026-05-22-17-10-folgemeldung-auswirkungen-stromausfall-auf-zentrale-systeme-des-rechenzentrums; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
+      "sourceUrl": "https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/specials/rechenzentrum/; https://www.golem.de/news/branchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/news/bitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://uni-freiburg.de/rz-status; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
       "title": "News-Screening: Netzanschluss, Souveraenitaet und Standortakzeptanz",
       "summary": "Breite Sichtung bestaetigt: Strom- und Netzanschluss, planbare Genehmigungen, Cloud-/KI-Souveraenitaet, wasserarme Kuehlung, Abwaermenutzung und kommunale Akzeptanz bleiben die harten Standortfilter. Es gab keinen neuen konkreten RZ-Flaechenfund im Raum Freiburg/Denzlingen/Emmendingen.",
       "relevance": "Flexible Netzanschluesse und Edge-Nachfrage sind fuer modulare Micro-/Edge-RZ relevant, aber nur mit belastbarer SLA-, Mess-, Steuerungs- und Speicherlogik. Die Uni-Freiburg-Stoerung zeigt zusaetzlich, dass USV-/Stromresilienz im Prioritaetsraum nicht nur Flaechenthema, sondern Betriebskriterium ist.",
@@ -9181,7 +9295,44 @@
         "Abwaerme",
         "Souveraenitaet"
       ],
-      "archiveNote": "Fach- und Nachrichtenseiten wurden fuer lokale Sicherung in assets/source-archive aufgenommen; keine neuen Bilder uebernommen."
+      "archiveNote": "Fach- und Nachrichtenseiten wurden fuer lokale Sicherung in assets/source-archive aufgenommen; keine neuen Bilder uebernommen.",
+      "revisionHistory": [
+        {
+          "date": "2026-12-09",
+          "reason": "Historischer Originalpfad nach Weiterleitung nicht erreichbar. Aktuelles Statusportal nur Kontext; historische Originalbelege lokal erhalten.",
+          "previousRecord": {
+            "id": "id-2026-08-05-news-monitoring",
+            "date": "2026-08-05",
+            "publishedDate": "2026-08-05",
+            "topic": "Nachrichten- und Fachquellenmonitoring Rechenzentren",
+            "publisher": "Google News RSS; DataCenter-Insider; CloudComputing-Insider; DatacenterDynamics; heise/iX; Golem; Uni Freiburg; Denzlingen; TransnetBW",
+            "sourceUrl": "https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/flexible-netzanschluesse-fuer-rechenzentren-die-branche-muss-jetzt-handeln-a-0da72e0ae22e2ce5b0ae324ec5a44463/; https://www.datacenter-insider.de/unternehmen-wollen-rechenzentren-in-deutschland-doch-der-ausbau-stockt-a-2dd804f57ed40a77a522eea834355983/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.cloudcomputing-insider.de/; https://www.cloudcomputing-insider.de/enterprise-cloud-index-dach-cloud-ki-edge-container-a-674b8bf40d944b8043fd821b302bb103/; https://www.datacenterdynamics.com/en/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/; https://www.heise.de/thema/Rechenzentrum; https://www.heise.de/select/ix/2026/4/2604212384521858866; https://www.golem.de/specials/rechenzentrum/; https://www.golem.de/news/branchenverbaende-umweltauflagen-schleifen-fuer-openai-rechenzentrum-in-deutschland-2607-211172.html; https://www.golem.de/news/bitkom-cloud-report-2026-cloud-ausfall-wuerde-jedes-zweite-unternehmen-lahmlegen-2607-210560.html; https://rz.uni-freiburg.de/de/rz/aktuell/stoerungen/2026-05-22-17-10-folgemeldung-auswirkungen-stromausfall-auf-zentrale-systeme-des-rechenzentrums; https://www.denzlingen.de/de/aktuelles/show.php?id=1964; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
+            "title": "News-Screening: Netzanschluss, Souveraenitaet und Standortakzeptanz",
+            "summary": "Breite Sichtung bestaetigt: Strom- und Netzanschluss, planbare Genehmigungen, Cloud-/KI-Souveraenitaet, wasserarme Kuehlung, Abwaermenutzung und kommunale Akzeptanz bleiben die harten Standortfilter. Es gab keinen neuen konkreten RZ-Flaechenfund im Raum Freiburg/Denzlingen/Emmendingen.",
+            "relevance": "Flexible Netzanschluesse und Edge-Nachfrage sind fuer modulare Micro-/Edge-RZ relevant, aber nur mit belastbarer SLA-, Mess-, Steuerungs- und Speicherlogik. Die Uni-Freiburg-Stoerung zeigt zusaetzlich, dass USV-/Stromresilienz im Prioritaetsraum nicht nur Flaechenthema, sondern Betriebskriterium ist.",
+            "action": "Kleine iAccess-Standorte weiter auf 0,25-2 MW Startklasse, MS-Anschluss, zwei Glasfaserwege, wasserarme Kuehlung, Schallabstand, Brandschutz und konkrete Waermeabnehmer filtern.",
+            "status": "neu aufgenommen",
+            "tags": [
+              "News",
+              "Rechenzentrum",
+              "Baden-Wuerttemberg",
+              "Freiburg",
+              "Denzlingen",
+              "Edge",
+              "Netzanschluss",
+              "Kuehlung",
+              "Abwaerme",
+              "Souveraenitaet"
+            ],
+            "archiveNote": "Fach- und Nachrichtenseiten wurden fuer lokale Sicherung in assets/source-archive aufgenommen; keine neuen Bilder uebernommen."
+          }
+        }
+      ],
+      "updated": "2026-12-09",
+      "localArchivedSourceFiles": [
+        "assets/source-archive/rz.uni-freiburg.de/8a77574cf31d0f5c.html"
+      ],
+      "sourceAvailabilityNote": "09.12.2026: Historische Detailadresse liefert nach Weiterleitung 404. Historischer Sachbeleg nur in der angegebenen lokal erhaltenen Originalkopie; heutiges offizielles Statusportal ist ein Kontextverweis und bestätigt die damalige Meldung nicht erneut. Aussage nicht als heute erneut belegter Vorfall gewertet."
     },
     {
       "id": "id-2026-08-06-sigmaringen-finish",
@@ -10455,15 +10606,38 @@
     {
       "id": "id-2026-10-27-stromausfall",
       "created": "2026-10-27",
-      "updated": "2026-10-27",
+      "updated": "2026-12-09",
       "title": "Freiburger Stromausfall: Kern- und Rechendienste unterschiedlich betroffen",
       "topic": "Standortrisiken / Betrieb",
       "summary": "Stadt Freiburg meldet Stromausfall am 25.10.2026. Das Universitätsrechenzentrum erklärt: abgesicherte Kerndienste waren nicht betroffen, bewusst nicht abgesicherte Rechenressourcen teilweise ausgefallen. Wiederinbetriebnahme gemeldet, einzelne virtuelle Maschinen konnten noch Probleme haben. Kein Totalausfall des Rechenzentrums belegt.",
       "sourceUrl": "https://www.freiburg.de/pb/2659386.html",
-      "additionalSourceUrl": "https://rz.uni-freiburg.de/de/rz/aktuell/stoerungen/2026-10-25-17-05",
+      "additionalSourceUrl": "https://uni-freiburg.de/rz-status",
       "confidence": "Kommunale Meldung und Erklärung des betroffenen Betreibers; keine unabhängige technische Ereignisanalyse",
       "action": "Eigene Schlussfolgerung: Schutzumfang, Batterieüberbrückung, Ersatzversorgung, Kühlung und Wiederanlauf nach Dienstklasse prüfen. Keine Ausfallwahrscheinlichkeit oder generelle Untauglichkeit eines Standorts aus einem Einzelereignis ableiten.",
-      "tags": "Einzelereignis, Schutzumfang unterscheiden, keine Zuverlässigkeitsstatistik"
+      "tags": "Einzelereignis, Schutzumfang unterscheiden, keine Zuverlässigkeitsstatistik",
+      "revisionHistory": [
+        {
+          "date": "2026-12-09",
+          "reason": "Historischer Originalpfad nach Weiterleitung nicht erreichbar. Aktuelles Statusportal nur Kontext; historische Originalbelege lokal erhalten.",
+          "previousRecord": {
+            "id": "id-2026-10-27-stromausfall",
+            "created": "2026-10-27",
+            "updated": "2026-10-27",
+            "title": "Freiburger Stromausfall: Kern- und Rechendienste unterschiedlich betroffen",
+            "topic": "Standortrisiken / Betrieb",
+            "summary": "Stadt Freiburg meldet Stromausfall am 25.10.2026. Das Universitätsrechenzentrum erklärt: abgesicherte Kerndienste waren nicht betroffen, bewusst nicht abgesicherte Rechenressourcen teilweise ausgefallen. Wiederinbetriebnahme gemeldet, einzelne virtuelle Maschinen konnten noch Probleme haben. Kein Totalausfall des Rechenzentrums belegt.",
+            "sourceUrl": "https://www.freiburg.de/pb/2659386.html",
+            "additionalSourceUrl": "https://rz.uni-freiburg.de/de/rz/aktuell/stoerungen/2026-10-25-17-05",
+            "confidence": "Kommunale Meldung und Erklärung des betroffenen Betreibers; keine unabhängige technische Ereignisanalyse",
+            "action": "Eigene Schlussfolgerung: Schutzumfang, Batterieüberbrückung, Ersatzversorgung, Kühlung und Wiederanlauf nach Dienstklasse prüfen. Keine Ausfallwahrscheinlichkeit oder generelle Untauglichkeit eines Standorts aus einem Einzelereignis ableiten.",
+            "tags": "Einzelereignis, Schutzumfang unterscheiden, keine Zuverlässigkeitsstatistik"
+          }
+        }
+      ],
+      "localArchivedSourceFiles": [
+        "assets/source-archive/rz.uni-freiburg.de/33d548316cbd7bd4.html"
+      ],
+      "sourceAvailabilityNote": "09.12.2026: Historische Detailadresse liefert nach Weiterleitung 404. Historischer Sachbeleg nur in der angegebenen lokal erhaltenen Originalkopie; heutiges offizielles Statusportal ist ein Kontextverweis und bestätigt die damalige Meldung nicht erneut. Aussage nicht als heute erneut belegter Vorfall gewertet."
     },
     {
       "id": "id-2026-10-27-telemaxx",
@@ -11173,13 +11347,13 @@
     {
       "id": "id-2026-11-26-freiburg-umspannwerke",
       "created": "2026-11-26",
-      "updated": "2026-12-05",
-      "title": "Freiburg: Hochdorfer Anhörung belegt; Umspannwerkstermin 2031/2032 ungeklärt",
+      "updated": "2026-12-09",
+      "title": "Freiburg: Standortwahl Freiburg-Süd erläutert; Verfahren und Beschlussergebnis offen",
       "topic": "Regionale Netzplanung / Flächenerwerb und Terminrisiken",
-      "summary": "Belegt: Die öffentliche Vorlage G-26/215 vom 27.10.2026 schlägt Grundstücksverkäufe an Badenova Netze für Umspannwerke vor. Das amtliche Mitteilungsblatt 04.12.2026 berichtet, dass der Ortschaftsrat die Drucksache G-26/215 am 30.11.2026 einstimmig zustimmend zur Kenntnis nahm. Dies ist kein Grundstückskaufvertrag und keine Gemeinderatsentscheidung; Termin 08.12.2026 bleibt getrennt. Hochdorf: städtische Flurstücke 1927/55 und 2551/3 sowie privates 2551/4, Zufahrt Weißerlenstraße; Vorlage nennt geplante Inbetriebnahme 2031; der neue Hochdorfer Ergebnisbericht nennt dagegen Betrieb im Jahr 2032 nach Genehmigungsverfahren. Terminabweichung ungeklärt, keine bestätigte Verschiebung unterstellt. Freiburg-Süd: städtische Teilflächen 28622/28626 und 28624 sowie privates 28623, bisher Landwirtschaft; geplante Inbetriebnahme 2032. Vorbereitete Verfahren und spätere Termine sind keine Genehmigung oder freie Bezugsleistung. Anlage 1 ist widersprüchlich: 8 Flächenzeilen ergeben rechnerisch 25.028 m², die ausgewiesene Gesamtsumme lautet 30.355 m². Beide Werte unverändert dokumentiert, Differenz 5.327 m² ungeklärt.",
-      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-0.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-0.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-1.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-1.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/meeting?id=2026-OR_HD-253; https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
-      "confidence": "Öffentliche Originalvorlage und beide Anlagen vollständig textlich ausgelesen; Finanzanlage Seite 2 und Lagepläne Seiten 3/4 visuell geprüft. Planung, keine zugesicherte Umsetzung. Neues amtliches Mitteilungsblatt: 12 Seiten ausgelesen; projektrelevante Seiten 3/4 visuell geprüft. RIS-Ergebnisfelder weiterhin leer; separates amtliches Ergebnis berücksichtigt.",
-      "action": "Eigene Bewertung: Hochdorf/Haid langfristig weiterbeobachten; diese Umspannwerksflächen nicht als freie Rechenzentrumsangebote führen. Nach den angekündigten Sitzungen den tatsächlichen Beschluss und danach Grundstückserwerb, Verfahren, Baufortschritt und konkrete Verbrauchsanschlussleistung prüfen. Bedarfsaussage bis 2030 und spätere Projekttermine bleiben erklärungsbedürftig. Anhörung jetzt durch separates amtliches Ergebnis belegt; Gemeinderatsentscheidung, Vollzug und Terminabweichung 2031/2032 weiter nachprüfen. Keine Anfrage, Reservierung oder Bewerbung ausgeführt.",
+      "summary": "Belegt: Die öffentliche Vorlage G-26/215 vom 27.10.2026 schlägt Grundstücksverkäufe an Badenova Netze für Umspannwerke vor. Das amtliche Mitteilungsblatt 04.12.2026 berichtet, dass der Ortschaftsrat die Drucksache G-26/215 am 30.11.2026 einstimmig zustimmend zur Kenntnis nahm. Dies ist kein Grundstückskaufvertrag und keine Gemeinderatsentscheidung; Ergebnis der Gemeinderatssitzung vom 08.12.2026 beim Abruf 09.12.2026 noch nicht in der geprüften öffentlichen Akte veröffentlicht. Hochdorf: städtische Flurstücke 1927/55 und 2551/3 sowie privates 2551/4, Zufahrt Weißerlenstraße; Vorlage nennt geplante Inbetriebnahme 2031; der neue Hochdorfer Ergebnisbericht nennt dagegen Betrieb im Jahr 2032 nach Genehmigungsverfahren. Terminabweichung ungeklärt, keine bestätigte Verschiebung unterstellt. Freiburg-Süd: städtische Teilflächen 28622/28626 und 28624 sowie privates 28623, bisher Landwirtschaft; geplante Inbetriebnahme 2032. Vorbereitete Verfahren und spätere Termine sind keine Genehmigung oder freie Bezugsleistung. Anlage 1 ist widersprüchlich: 8 Flächenzeilen ergeben rechnerisch 25.028 m², die ausgewiesene Gesamtsumme lautet 30.355 m². Beide Werte unverändert dokumentiert, Differenz 5.327 m² ungeklärt. Neue Verwaltungsantwort 08.12.2026: Alternative Schlattwegbrücke laut Stadt geprüft und verworfen. Bevorzugter Standort Besançonallee / Matsuyamaallee unter anderem wegen Nähe zur 110-kV-Leitung, bestehender Infrastruktur und kürzerer neuer Leitungstrassen. Vertiefte Alternativenprüfung laut Antwort erst im Planfeststellungsverfahren.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-0.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-0.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-1.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-1.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/meeting?id=2026-OR_HD-253; https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf; https://ris.freiburg.de/api.php?document_type_id=14&document_relation_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&agenda_item_attachment_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&id=69&json=1&platform=ris&system=ris; https://www.freiburg.de/pb/site/Freiburg/get/documents_E-1621361357/freiburg/daten/news/amtsblatt/pdf/Amtsblatt_923.pdf; https://ris.freiburg.de/meeting?id=2026-GR-304",
+      "confidence": "Öffentliche Originalvorlage und beide Anlagen vollständig textlich ausgelesen; Finanzanlage Seite 2 und Lagepläne Seiten 3/4 visuell geprüft. Planung, keine zugesicherte Umsetzung. Neues amtliches Mitteilungsblatt: 12 Seiten ausgelesen; projektrelevante Seiten 3/4 visuell geprüft. RIS-Ergebnisfelder weiterhin leer; separates amtliches Ergebnis berücksichtigt. Neue Antwort: 2 Seiten vollständig textlich und visuell geprüft. Amtsblatt 923: 12 Seiten ausgelesen, relevanter Beitrag Seite 5 visuell geprüft. Beide städtischer Ursprung, keine voneinander unabhängigen Bestätigungen.",
+      "action": "Eigene Bewertung: Standortwahl besser nachvollziehbar, aber weiterhin kein Planfeststellungs-, Grundstücksvollzugs- oder Verbrauchsanschlussnachweis. Leere Ergebnisfelder am 09.12.2026 bedeuten fehlende Veröffentlichung, nicht nachgewiesen fehlende Beschlussfassung. Ergebnis, Verkaufsvollzug, vertiefte Alternativenprüfung und verfügbare Bezugsleistung getrennt nachprüfen. Hochdorfer Terminabweichung 2031/2032 und Flächensummendifferenz bleiben offen. Keine Anfrage oder Reservierung.",
       "tags": "Freiburg, Hochdorf, Freiburg-Süd, Badenova Netze, Umspannwerk, Vorlage, Termin offen, Quellenwiderspruch",
       "revisionHistory": [
         {
@@ -11196,6 +11370,40 @@
             "confidence": "Öffentliche Originalvorlage und beide Anlagen vollständig textlich ausgelesen; Finanzanlage Seite 2 und Lagepläne Seiten 3/4 visuell geprüft. Planung, keine zugesicherte Umsetzung.",
             "action": "Eigene Bewertung: Hochdorf/Haid langfristig weiterbeobachten; diese Umspannwerksflächen nicht als freie Rechenzentrumsangebote führen. Nach den angekündigten Sitzungen den tatsächlichen Beschluss und danach Grundstückserwerb, Verfahren, Baufortschritt und konkrete Verbrauchsanschlussleistung prüfen. Bedarfsaussage bis 2030 und spätere Projekttermine bleiben erklärungsbedürftig. Die vorformulierte Anhörungszeile mit künftigem Datum ist kein Nachweis einer bereits erfolgten Anhörung. Keine Anfrage, Reservierung oder Bewerbung ausgeführt.",
             "tags": "Freiburg, Hochdorf, Freiburg-Süd, Badenova Netze, Umspannwerk, Vorlage, Termin offen, Quellenwiderspruch"
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "reason": "Neue öffentliche Verwaltungsantwort 08.12.2026 zur Standortwahl und amtlicher Planungskontext; keine Entscheidung unterstellt.",
+          "previousRecord": {
+            "id": "id-2026-11-26-freiburg-umspannwerke",
+            "created": "2026-11-26",
+            "updated": "2026-12-05",
+            "title": "Freiburg: Hochdorfer Anhörung belegt; Umspannwerkstermin 2031/2032 ungeklärt",
+            "topic": "Regionale Netzplanung / Flächenerwerb und Terminrisiken",
+            "summary": "Belegt: Die öffentliche Vorlage G-26/215 vom 27.10.2026 schlägt Grundstücksverkäufe an Badenova Netze für Umspannwerke vor. Das amtliche Mitteilungsblatt 04.12.2026 berichtet, dass der Ortschaftsrat die Drucksache G-26/215 am 30.11.2026 einstimmig zustimmend zur Kenntnis nahm. Dies ist kein Grundstückskaufvertrag und keine Gemeinderatsentscheidung; Termin 08.12.2026 bleibt getrennt. Hochdorf: städtische Flurstücke 1927/55 und 2551/3 sowie privates 2551/4, Zufahrt Weißerlenstraße; Vorlage nennt geplante Inbetriebnahme 2031; der neue Hochdorfer Ergebnisbericht nennt dagegen Betrieb im Jahr 2032 nach Genehmigungsverfahren. Terminabweichung ungeklärt, keine bestätigte Verschiebung unterstellt. Freiburg-Süd: städtische Teilflächen 28622/28626 und 28624 sowie privates 28623, bisher Landwirtschaft; geplante Inbetriebnahme 2032. Vorbereitete Verfahren und spätere Termine sind keine Genehmigung oder freie Bezugsleistung. Anlage 1 ist widersprüchlich: 8 Flächenzeilen ergeben rechnerisch 25.028 m², die ausgewiesene Gesamtsumme lautet 30.355 m². Beide Werte unverändert dokumentiert, Differenz 5.327 m² ungeklärt.",
+            "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-0.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-0.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-1.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-1.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/meeting?id=2026-OR_HD-253; https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+            "confidence": "Öffentliche Originalvorlage und beide Anlagen vollständig textlich ausgelesen; Finanzanlage Seite 2 und Lagepläne Seiten 3/4 visuell geprüft. Planung, keine zugesicherte Umsetzung. Neues amtliches Mitteilungsblatt: 12 Seiten ausgelesen; projektrelevante Seiten 3/4 visuell geprüft. RIS-Ergebnisfelder weiterhin leer; separates amtliches Ergebnis berücksichtigt.",
+            "action": "Eigene Bewertung: Hochdorf/Haid langfristig weiterbeobachten; diese Umspannwerksflächen nicht als freie Rechenzentrumsangebote führen. Nach den angekündigten Sitzungen den tatsächlichen Beschluss und danach Grundstückserwerb, Verfahren, Baufortschritt und konkrete Verbrauchsanschlussleistung prüfen. Bedarfsaussage bis 2030 und spätere Projekttermine bleiben erklärungsbedürftig. Anhörung jetzt durch separates amtliches Ergebnis belegt; Gemeinderatsentscheidung, Vollzug und Terminabweichung 2031/2032 weiter nachprüfen. Keine Anfrage, Reservierung oder Bewerbung ausgeführt.",
+            "tags": "Freiburg, Hochdorf, Freiburg-Süd, Badenova Netze, Umspannwerk, Vorlage, Termin offen, Quellenwiderspruch",
+            "revisionHistory": [
+              {
+                "updated": "2026-12-05",
+                "reason": "Neues amtliches Mitteilungsblatt 04.12.2026, projektrelevante Seiten 3/4 textlich und visuell geprüft.",
+                "previousRecord": {
+                  "id": "id-2026-11-26-freiburg-umspannwerke",
+                  "created": "2026-11-26",
+                  "updated": "2026-11-26",
+                  "title": "Freiburg: geplante Umspannwerke Hochdorf 2031 und Freiburg-Süd 2032; Grundstücksentscheidung noch offen",
+                  "topic": "Regionale Netzplanung / Flächenerwerb und Terminrisiken",
+                  "summary": "Belegt: Die öffentliche Vorlage G-26/215 vom 27.10.2026 schlägt Grundstücksverkäufe an Badenova Netze für Umspannwerke vor. Hochdorfer Anhörung am 30.11.2026 und Gemeinderatsentscheidung am 08.12.2026 angekündigt; kein bereits vollzogener Verkauf nachgewiesen. Hochdorf: städtische Flurstücke 1927/55 und 2551/3 sowie privates 2551/4, Zufahrt Weißerlenstraße; geplante Inbetriebnahme 2031. Freiburg-Süd: städtische Teilflächen 28622/28626 und 28624 sowie privates 28623, bisher Landwirtschaft; geplante Inbetriebnahme 2032. Vorbereitete Verfahren und spätere Termine sind keine Genehmigung oder freie Bezugsleistung. Anlage 1 ist widersprüchlich: 8 Flächenzeilen ergeben rechnerisch 25.028 m², die ausgewiesene Gesamtsumme lautet 30.355 m². Beide Werte unverändert dokumentiert, Differenz 5.327 m² ungeklärt.",
+                  "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-0.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-0.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942810100215%7C20261120110447-1.pdf%7C&submission_attachment_id=5942810100215%7C20261120110447-1.pdf%7C&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/meeting?id=2026-OR_HD-253; https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region",
+                  "confidence": "Öffentliche Originalvorlage und beide Anlagen vollständig textlich ausgelesen; Finanzanlage Seite 2 und Lagepläne Seiten 3/4 visuell geprüft. Planung, keine zugesicherte Umsetzung.",
+                  "action": "Eigene Bewertung: Hochdorf/Haid langfristig weiterbeobachten; diese Umspannwerksflächen nicht als freie Rechenzentrumsangebote führen. Nach den angekündigten Sitzungen den tatsächlichen Beschluss und danach Grundstückserwerb, Verfahren, Baufortschritt und konkrete Verbrauchsanschlussleistung prüfen. Bedarfsaussage bis 2030 und spätere Projekttermine bleiben erklärungsbedürftig. Die vorformulierte Anhörungszeile mit künftigem Datum ist kein Nachweis einer bereits erfolgten Anhörung. Keine Anfrage, Reservierung oder Bewerbung ausgeführt.",
+                  "tags": "Freiburg, Hochdorf, Freiburg-Süd, Badenova Netze, Umspannwerk, Vorlage, Termin offen, Quellenwiderspruch"
+                }
+              }
+            ]
           }
         }
       ]
@@ -11576,15 +11784,15 @@
     {
       "id": "id-2026-11-26-freiburg-netzplanung",
       "created": "2026-11-26",
-      "updated": "2026-12-05",
+      "updated": "2026-12-09",
       "site": "Umspannwerksplanung Hochdorf / Freiburg-Süd; keine angebotene Rechenzentrumsfläche",
       "municipality": "Freiburg im Breisgau",
       "targetPowerMw": "Keine konkrete freie Bezugsleistung bestätigt",
       "gridOperator": "Badenova Netze GmbH, Vorhabenträger laut Originalvorlage; konkrete Anschlusszuständigkeit am Kundenobjekt offen",
       "voltageLevel": "Umspannwerksprojekt; konkrete Kundenanschlussspannung offen",
-      "capacityStatus": "Ortschaftsrat nahm G-26/215 am 30.11.2026 laut amtlichem Mitteilungsblatt einstimmig zustimmend zur Kenntnis. Gemeinderatsentscheidung 08.12.2026 und Verkaufsvollzug offen. Hochdorf: Vorlage 2031, Ergebnisbericht 2032; Terminabweichung ungeklärt. Freiburg-Süd laut Vorlage 2032. Keine freie Bezugsleistung oder Anschlusszusage.",
-      "nextAction": "Gemeinderatsentscheidung 08.12.2026, Verkaufsvollzug, Betreiberbestätigung zum abweichenden Hochdorf-Termin sowie Genehmigung und Baufortschritt getrennt nachprüfen. Keine Reservierung oder Antragstellung.",
-      "source": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+      "capacityStatus": "Amtliche Anhörung Hochdorf belegt. Neue Verwaltungsantwort 08.12.2026 erläutert Standortwahl Freiburg-Süd, unter anderem Nähe vorhandene 110-kV-Leitung; vertiefte Alternativenprüfung erst im Planfeststellungsverfahren. Kein veröffentlichtes Beschlussergebnis zu G-26/215 in der geprüften Akte am 09.12.2026. Kein Rückschluss auf ausgefallene Sitzung. Hochdorf 2031/2032 weiter ungeklärt; keine freie Bezugsleistung oder Anschlusszusage.",
+      "nextAction": "Veröffentlichtes Ergebnis der Sitzung 08.12.2026, Verkaufsvollzug, vertiefte Alternativenprüfung, Hochdorfer Termin und konkrete Kundenanschlussleistung getrennt prüfen. Keine Reservierung oder Antragstellung.",
+      "source": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf; https://ris.freiburg.de/api.php?document_type_id=14&document_relation_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&agenda_item_attachment_id=2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&id=69&json=1&platform=ris&system=ris; https://ris.freiburg.de/meeting?id=2026-GR-304",
       "tags": "Originalvorlage, keine Netzreservierung, langfristiger Ausbau, Flächennutzung Umspannwerk",
       "revisionHistory": [
         {
@@ -11603,6 +11811,44 @@
             "nextAction": "Tatsächliche Beschlüsse nach 30.11. und 08.12.2026 sowie weitere Erwerbs-, Genehmigungs- und Baufortschritte prüfen; konkrete Anschlussauskunft objektbezogen erforderlich. Keine Reservierung oder Antragstellung.",
             "source": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris",
             "tags": "Originalvorlage, keine Netzreservierung, langfristiger Ausbau, Flächennutzung Umspannwerk"
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "reason": "Neue öffentliche Verwaltungsantwort 08.12.2026 zur Standortwahl und amtlicher Planungskontext; keine Entscheidung unterstellt.",
+          "previousRecord": {
+            "id": "id-2026-11-26-freiburg-netzplanung",
+            "created": "2026-11-26",
+            "updated": "2026-12-05",
+            "site": "Umspannwerksplanung Hochdorf / Freiburg-Süd; keine angebotene Rechenzentrumsfläche",
+            "municipality": "Freiburg im Breisgau",
+            "targetPowerMw": "Keine konkrete freie Bezugsleistung bestätigt",
+            "gridOperator": "Badenova Netze GmbH, Vorhabenträger laut Originalvorlage; konkrete Anschlusszuständigkeit am Kundenobjekt offen",
+            "voltageLevel": "Umspannwerksprojekt; konkrete Kundenanschlussspannung offen",
+            "capacityStatus": "Ortschaftsrat nahm G-26/215 am 30.11.2026 laut amtlichem Mitteilungsblatt einstimmig zustimmend zur Kenntnis. Gemeinderatsentscheidung 08.12.2026 und Verkaufsvollzug offen. Hochdorf: Vorlage 2031, Ergebnisbericht 2032; Terminabweichung ungeklärt. Freiburg-Süd laut Vorlage 2032. Keine freie Bezugsleistung oder Anschlusszusage.",
+            "nextAction": "Gemeinderatsentscheidung 08.12.2026, Verkaufsvollzug, Betreiberbestätigung zum abweichenden Hochdorf-Termin sowie Genehmigung und Baufortschritt getrennt nachprüfen. Keine Reservierung oder Antragstellung.",
+            "source": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris; https://www.freiburg.de/pb/site/Freiburg/get/documents_E1934087744/freiburg/daten/ortschaften/hochdorf/Hochdorf_aktuell_KW%2049%20vom_04.12.2026.pdf",
+            "tags": "Originalvorlage, keine Netzreservierung, langfristiger Ausbau, Flächennutzung Umspannwerk",
+            "revisionHistory": [
+              {
+                "updated": "2026-12-05",
+                "reason": "Neues amtliches Mitteilungsblatt 04.12.2026, projektrelevante Seiten 3/4 textlich und visuell geprüft.",
+                "previousRecord": {
+                  "id": "id-2026-11-26-freiburg-netzplanung",
+                  "created": "2026-11-26",
+                  "updated": "2026-11-26",
+                  "site": "Umspannwerksplanung Hochdorf / Freiburg-Süd; keine angebotene Rechenzentrumsfläche",
+                  "municipality": "Freiburg im Breisgau",
+                  "targetPowerMw": "Keine konkrete freie Bezugsleistung bestätigt",
+                  "gridOperator": "Badenova Netze GmbH, Vorhabenträger laut Originalvorlage; konkrete Anschlusszuständigkeit am Kundenobjekt offen",
+                  "voltageLevel": "Umspannwerksprojekt; konkrete Kundenanschlussspannung offen",
+                  "capacityStatus": "Vorlage G-26/215 vom 27.10.2026; Grundstücksverkauf noch Beschlussvorschlag. Inbetriebnahme geplant: Hochdorf 2031, Freiburg-Süd 2032. Keine Anschlusszusage.",
+                  "nextAction": "Tatsächliche Beschlüsse nach 30.11. und 08.12.2026 sowie weitere Erwerbs-, Genehmigungs- und Baufortschritte prüfen; konkrete Anschlussauskunft objektbezogen erforderlich. Keine Reservierung oder Antragstellung.",
+                  "source": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942810100215&submission_id=5942810100215&id=69&json=1&platform=ris&system=ris",
+                  "tags": "Originalvorlage, keine Netzreservierung, langfristiger Ausbau, Flächennutzung Umspannwerk"
+                }
+              }
+            ]
           }
         }
       ]
@@ -11907,7 +12153,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-08",
+    "lastRun": "2026-12-09",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -11935,8 +12181,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-08",
-    "lastResearchSummary": "51 kommunale Teilprüfungen; 5 Mittelmatten-Vorentwurfsdokumente und FfE-Diskussionspapier ergänzt. Keine neue gesicherte freie Rechenzentrumsfläche.",
+    "lastResearchRun": "2026-12-09",
+    "lastResearchSummary": "51 kommunale Teilprüfungen; Verwaltungsantwort zur Standortwahl Freiburg-Süd und Amtsblatt ergänzt. Kein veröffentlichtes Gemeinderatsergebnis oder neue gesicherte freie Fläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."
