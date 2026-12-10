@@ -1,0 +1,51 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Versand durch Codex.
+
+Tagesbericht Rechenzentrum-Recherche | 10.12.2026
+Auslöser 07:31:50 Uhr Europe/Berlin; fälligen Lauf einmal ausgeführt. Vorlauf 09.12.2026 abgeschlossen; kein bereits ausgeführter heutiger Lauf und keine gemeinsame Sperre in den geprüften Laufverzeichnissen vorgefunden. Veröffentlichten Datenbestand vor Änderungen mit lokalem Bestand abgeglichen. Fehlendes optionales Kategoriefeld im übernommenen Prüfdatensatz abgefangen; derselbe Tageslauf erfolgreich fortgesetzt. Kein unvollständiger Start als Quellenprüfung gezählt. Keine zusätzliche Zeitsteuerung und kein doppelter Tagesbericht.
+
+Ergebnis und Änderungen
+51 offene Gemeinden teilweise geprüft. 0 neue Befunddatensätze, Dokumentauswertungen, Standortdatensätze, Partner oder Anforderungen. 3 bestehende Freiburger Datensatzzeilen mit vollständig erhaltener Vorfassung aktualisiert: Befund, Netzprüfung und Dokumentquelle. Anlass ist die geänderte öffentliche Sitzungsfassung und die neue Adresse einer inhaltlich identischen Originalantwort. Keine neue gesicherte freie Rechenzentrumsfläche und keine zugesicherte Strombezugsleistung. Keine Fotos, Illustrationen oder technischen Zeichnungen ergänzt.
+
+Freiburg: geänderte Sitzungsfassung, Beschlussinhalt weiterhin nicht belegt
+Die öffentliche Akte zur Sitzung vom 08.12.2026 wird jetzt als ni_2026-GR-304 geführt. Niederschriftsstatus ist nun true; dies ist eine Änderung der Oberfläche und Metadaten. Die gezielt geprüften Ergebnisfelder zu Tagesordnungspunkt 25, G-26/215, enthalten weiterhin keine Beschlussnummer oder Abstimmung. Auch die von der öffentlichen Oberfläche verwendete Dokumentstruktur wurde abgerufen: In der gelieferten öffentlichen Auswahl kein Protokoll-/Ergebnisdokument der dort vorgesehenen Dokumenttypen gefunden. Aus einem gesetzten Niederschriftsstatus allein daher keinen tatsächlichen Beschluss abgeleitet. Das bedeutet fehlender öffentlicher Inhaltsnachweis, nicht nachgewiesen ausgefallene Sitzung oder unterbliebene Beschlussfassung. Keine Rechteausweitung oder Anmeldung für nicht öffentliche Akten versucht.
+Ratsakte: https://ris.freiburg.de/meeting?id=ni_2026-GR-304
+Geprüfte öffentliche Dokumentstruktur: https://ris.freiburg.de/api.php?json=true&id=documents&action=structure&relation_id=ni_2026-GR-304&relation_type=meeting
+
+Bekannte Verwaltungsantwort unter neuer Originaladresse
+Der bisherige Originalpfad zur Antwort vom 08.12.2026 lieferte einen Serverfehler. Der neue Pfad stammt aus der aktuellen öffentlichen Dokumentauswahl und liefert exakt dieselbe 2-seitige Datei. Datei-Hash b691c003a0358586 unverändert; keine neue Antwort und kein neuer Sachbefund gezählt. Alte Adresse und vollständige Vorfassungen bleiben in der Änderungshistorie erhalten. Frühere Sichtprüfung beider Originalseiten nicht als heute erneut erfolgt ausgegeben.
+Bekannte Aussage bleibt: Standortalternative Schlattwegbrücke laut Stadt verworfen; Besançonallee / Matsuyamaallee unter anderem wegen Nähe zur 110-kV-Leitung und kürzerer neuer Leitungstrassen bevorzugt. Vertiefte Alternativenprüfung laut Antwort erst im Planfeststellungsverfahren. Keine Planfeststellung, kein Kaufvollzug, keine Rechenzentrumszulassung oder freie Kundenanschlussleistung daraus abgeleitet.
+Aktuelles Original: https://ris.freiburg.de/api.php?document_type_id=14&document_relation_id=ni_2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&agenda_item_attachment_id=ni_2026-GR-304%7C5942810100215%7C1%7C20261208121711.pdf&id=69&json=1&platform=ris&system=ris
+Hochdorfer Terminabweichung 2031 in der Vorlage / 2032 im Ergebnisbericht sowie frühere Flächensummendifferenz weiter offen. Keine bestätigte Verschiebung oder korrigierte Fläche erfunden.
+
+Neue kommunale Dokumente und lokale Texterkennung
+6 erstmals archivierte PDF-Dateiinhalte: Gundelfinger Nachrichten vom 09.12.2026, Stadtzeitung Neuenburg vom 10.12.2026, Entsorgungssatzungsänderung Herbolzheim, Einladung Gemeinderat Weisweil 16.12.2026 sowie Amtsblätter Malterdingen und Staufen vom 10.12.2026. Keine davon als neue Rechenzentrums-Dokumentauswertung kuratiert.
+Herbolzheim 2 Seiten, Malterdingen 12 Seiten und Staufen 20 Seiten enthielten keine ausreichende eingebettete Textebene. Alle 34 Bildseiten mit vorhandenem lokalem Windows-Texterkennungsweg de-DE ausgelesen; Originaldateien unverändert erhalten. Erkannter Text und Seitenzuordnung dauerhaft lokal gespeichert. Automatische Erkennung kann Fehler enthalten und ist keine vollständige manuelle Fachprüfung. Keine negativen Sachschlüsse aus zuvor leerem Text gezogen. Erkannter Gewerbegebietshinweis in Staufen betrifft eine Anzeigenadresse, kein Flächenangebot; Entsorgungssatzung ist kein Rechenzentrumsprojekt. Kein neuer gesicherter Flächenfund aus den geprüften Inhalten.
+Die 5 Mittelmatten-Vorentwurfsunterlagen und das Freiburger Amtsblatt 923 erneut unverändert erkannt; keine doppelte Dokumentauswertung. Firmenareal Mittelmatten weiterhin kein freies Angebot; Umwelt- und Artenerhebungen offen. FfE-Diskussionspapier ebenfalls unverändert; keine neue Anschlusszusage oder pauschale Abwärme-Entfernungsgrenze daraus abgeleitet. Ergänzend 15 bekannte aktuelle Originaldokumente aus 2026 direkt revalidiert.
+
+Breite Nachrichtenprüfung und Partner
+Heise/iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionale Presse, Betreiber-, Stadtwerke- und Netzbetreiberquellen breit gesucht und erreichbare Inhalte gelesen. Suchtreffer, ältere Meldungen und tatsächliche Originalinhalte getrennt. Überregionale Betreiberprojekte nicht als lokale Flächenangebote oder vereinbarte Partnerschaften übernommen. Keine ungeprüfte Übernahme neuer Gesetzesbehauptungen aus Nachrichten. Keine vollständige Sichtung sämtlicher Bezahlinhalte behauptet; eingeschränkte Zugriffe dokumentiert. Neue Partner: 0.
+
+Lokales Quellenarchiv, PDFs und Gutachten
+781 unterschiedliche Adressen versucht; 753 lokal archiviert; 11 erstmals im Quellenarchiv verzeichnet. 113 unterschiedliche PDF-Dateifassungen mit zusammen 1624 Dateiseiten; 6 neue PDF-Dateiinhalte. Neue Adresse oder Dateifassung ist nicht automatisch ein neuer Sachbefund. 11 übrige Dateifassungen mit Auslesegrenzen; keine vollständige Texterkennung des gesamten Altbestands behauptet. Historische Kalenderwoche-50-Ausgaben nicht als aktuelle 2026-Ausgaben gewertet.
+Sicherung mit scripts/archive-sources.py. Frühere Sichtprüfungen unveränderter Originale nur per Datei-Hash revalidiert. Keine technischen Zeichnungen erfunden oder ungeprüften Bilder übernommen. Bestehende Quellenfallbacks und lokal erhaltene historische Universitätsmeldungen unverändert bewahrt. Aktuelles Statusportal bleibt nur Kontextverweis, keine erneute Bestätigung früherer Ereignisse. Keine Roharchive veröffentlicht.
+
+Geprüfte Gemeinden
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen.
+Gemeinden mit neu gesichertem Rechenzentrumsflächenfund: 0. Gemeinden ohne neuen gesicherten Fund / weiterhin offen: alle 51.
+Gemeindeseite, öffentlicher Ratszugang, Bebauungspläne/Flächennutzungsplan, Amtsblatt und Wirtschaftsquellen anhand Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme und Sondergebiet abgeglichen. Fehlende Zugänge und Kategorien in der lokalen Prüfmatrix festgehalten. 51 Teilprüfungen sind keine 51 vollständigen Aktenprüfungen. Nicht gefunden bedeutet nicht widerlegt; systematische Prüfung bleibt offen.
+
+PDF-Verfügbarkeit und Linkprüfung
+213 erfasste Dokumentquellen geprüft: 213 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1726 unterschiedliche öffentliche Links geprüft: 1692 erreichbar, 34 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 8 × HTTP 403; 8 × Zertifikatsprüfung fehlgeschlagen; 1 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen, Uploads und Statistikänderungen
+0 neue oder freigegebene Fragen, 0 verdächtige Fragen. Datenbank und Ordner pdfs/manual-uploads/ geprüft: 0 neue manuelle Uploads, 0 verarbeitet. Kein Fragen-PDF erforderlich.
+Kuratierte Anzahl unverändert: 213 Dokumentauswertungen, 267 Befunde, 16 Anforderungen, 34 Standortdatensätze, 24 Unternehmen, 39 Bebauungs-/Gewerbepläne, 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 5 Medien, 9 technische Originalzeichnungen. Ergänzungen jeweils +0. Zusätzlich 3 bestehende Datensatzzeilen mit vollständiger Vorfassung aktualisiert. Standortzahl ist keine Zahl bestätigt freier Flächen. Tagesabdeckung: 51 Teilprüfungen; 34 neue Bildseiten lokal ausgelesen.
+
+Nächster Schritt und Veröffentlichung
+Freiburger Beschlussinhalt erst nach tatsächlichem öffentlichem Inhaltsnachweis übernehmen. Metadatenstatus, Grundstücksvollzug, vertiefte Alternativenprüfung und konkrete Kundenanschlussleistung getrennt verfolgen. Hochdorfer Terminabweichung und Flächensummendifferenz weiter klären. Keine Kontaktaufnahme, Reservierung, Bewerbung oder Antragstellung.
+Nur Website-Daten, Prüfdateien und Tagesbericht zur Veröffentlichung ausgewählt. Keine Laufzeitordner, Zugangsdaten, lokalen Sicherungen oder Roharchive veröffentlicht. Quellen und frühere Fassungen erhalten.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-10.txt
