@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-10",
-  "total": 213,
+  "checkedAt": "2026-12-11",
+  "total": 215,
   "localAvailable": 70,
-  "publicAvailable": 213,
+  "publicAvailable": 215,
   "publicBlocked": 0,
   "publicUnavailable": 0,
   "items": [
@@ -2824,7 +2824,7 @@
       "ok": true,
       "blocked": false,
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
       "contentType": "application/pdf",
       "error": ""
     },
@@ -3625,6 +3625,40 @@
       "status": 304,
       "finalUrl": "https://www.freiburg.de/pb/site/Freiburg/get/documents_E-1621361357/freiburg/daten/news/amtsblatt/pdf/Amtsblatt_923.pdf",
       "contentType": "",
+      "error": ""
+    },
+    {
+      "municipality": "Eichstetten am Kaiserstuhl",
+      "documentTitle": "Eichstetter Nachrichten 11.12.2026: Bürgerinitiative zu Batteriespeicher und Standortbelastung",
+      "documentType": "Gemeindenachrichten / Bürgerbeitrag",
+      "pages": "16",
+      "publicUrl": "https://www.eichstetten.de/fileadmin/Dateien/Website/Dateien/Nachrichtenblatt/2026/95_2026_0050.pdf",
+      "currentSourceUrl": "https://www.eichstetten.de/fileadmin/Dateien/Website/Dateien/Nachrichtenblatt/2026/95_2026_0050.pdf",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.eichstetten.de/fileadmin/Dateien/Website/Dateien/Nachrichtenblatt/2026/95_2026_0050.pdf",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Eichstetten am Kaiserstuhl",
+      "documentTitle": "ARISE-Projektvorstellung Batteriespeicher Eichstetten vom 03.12.2026",
+      "documentType": "Öffentlich verlinkte Projektpräsentation",
+      "pages": "12",
+      "publicUrl": "https://drive.google.com/uc?export=download&id=1B-2-WVXIIgm0MzAjSRyTpD_1pHjYlpVX",
+      "currentSourceUrl": "https://drive.google.com/uc?export=download&id=1B-2-WVXIIgm0MzAjSRyTpD_1pHjYlpVX",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://drive.usercontent.google.com/download?id=1B-2-WVXIIgm0MzAjSRyTpD_1pHjYlpVX&export=download",
+      "contentType": "application/octet-stream",
       "error": ""
     }
   ]
