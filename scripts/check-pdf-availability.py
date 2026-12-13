@@ -17,7 +17,11 @@ def check_url(url):
         return {"ok": False, "status": None, "finalUrl": "", "error": "missing url"}
     headers = {"User-Agent": "iAccess PDF checker contact hornick@iaccess.de"}
     try:
-        response = requests.head(url, headers=headers, timeout=20, allow_redirects=True)
+        try:
+            response = requests.head(url, headers=headers, timeout=20, allow_redirects=True)
+        except requests.TooManyRedirects:
+            # Confirm a HEAD redirect loop with the actual document request.
+            response = requests.get(url, headers=headers, timeout=30, allow_redirects=True, stream=True)
         # Some document APIs reject HEAD with 404 while GET serves the original.
         if response.status_code in {403, 404, 405, 406, 429} or response.status_code >= 500:
             response = requests.get(url, headers=headers, timeout=30, allow_redirects=True, stream=True)

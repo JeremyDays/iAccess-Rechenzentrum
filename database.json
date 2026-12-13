@@ -6033,6 +6033,74 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/www.gemeinde-sasbach.de/21c2f030f1e93373.pdf",
       "tags": "Amtliche Bekanntmachung, 3,14 ha, Entwurf, Beteiligung angekündigt"
+    },
+    {
+      "id": "id-2026-12-13-pdf-01",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "municipality": "Landkreis Breisgau-Hochschwarzwald",
+      "documentTitle": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
+      "documentType": "Amtliche Haushaltsanlage",
+      "pages": "1",
+      "keyFacts": "1 Originalseite textlich ausgelesen; Tabellenüberschriften und relevante Zeile zusätzlich visuell geprüft. Ansatz 2026 200.000 EUR plus 220.000 EUR Ermächtigungsübertragung ergeben 420.000 EUR verfügbare Haushaltsmittel für Erweiterung Rechenzentrum mit USV-Anlage inklusive WLAN-Ausleuchtung.",
+      "technicalFacts": "Stand 31.10.2026: 0 EUR Mittelabfluss und 0 EUR durch Aufträge gebunden. Erwarteter Mittelabfluss zum 31.12.2026 100.000 EUR, geplante Übertragung ins Folgejahr 320.000 EUR. Zukunftswerte sind Planwerte. Keine USV-Leistung oder Rechenzentrumsfläche angegeben.",
+      "planningFacts": "Rechenzentrumszeile enthält keinen konkreten Ort. Benachbarte Zeile nennt AST Titisee-Neustadt, gehört aber zu separater Brandschutzmaßnahme. Aggregator-Ortszuordnung nicht als belegt übernommen. Keine neue Grundstücksfläche oder Bauzulassung.",
+      "sourceUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
+      "sourcePageUrl": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/kreistag.lkbh.net/23bf4a75bf72bcac.pdf",
+      "tags": "Originalquelle, Quellenkritik, keine freie Fläche"
+    },
+    {
+      "id": "id-2026-12-13-pdf-02",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "municipality": "Landkreis Breisgau-Hochschwarzwald",
+      "documentTitle": "Landkreis Breisgau-Hochschwarzwald: Informationsvorlage DRS 103/2026",
+      "documentType": "Amtliche Informationsvorlage",
+      "pages": "3",
+      "keyFacts": "3 Originalseiten textlich ausgelesen. Bericht der Verwaltung zum Stand der Investitionen, Beratungsfolge bis Struktur- und Finanzausschuss 08.12.2026. Anlage 1 Investitionsbericht, Anlage 2 Kreisstraßenbau.",
+      "technicalFacts": "Informationsvorlage behandelt laufende Bewirtschaftung der Investitionen im Kernhaushalt und Eigenbetrieb Bau. Keine technische Rechenzentrumsplanung, Ausschreibung oder Leistungsbeschreibung.",
+      "planningFacts": "Vorlage lautet Kenntnisgabe. Eine Informationsvorlage ersetzt weder Vergabebeschluss noch Bau- oder Netzanschlussgenehmigung. Rechenzentrumsstandort aus diesem Dokument nicht bestimmt.",
+      "sourceUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
+      "sourcePageUrl": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/kreistag.lkbh.net/bf03f439de647b9f.pdf",
+      "tags": "Originalquelle, Quellenkritik, keine freie Fläche"
+    },
+    {
+      "id": "id-2026-12-13-pdf-03",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "municipality": "Landkreis Breisgau-Hochschwarzwald",
+      "documentTitle": "Landkreis Breisgau-Hochschwarzwald: Kenntnisnahme DRS 103/2026 am 08.12.2026",
+      "documentType": "Amtliches Beschlussprotokoll",
+      "pages": "1",
+      "keyFacts": "1 Originalseite vollständig textlich und visuell geprüft. Struktur- und Finanzausschuss nahm am 08.12.2026 die Information zum Stand der Investitionen zur Kenntnis.",
+      "technicalFacts": "Kein gesonderter technischer Rechenzentrumsbeschluss in diesem Protokoll dokumentiert.",
+      "planningFacts": "Kenntnisnahme nicht als Auftragsvergabe, Baubeginn oder Umsetzung der Rechenzentrumserweiterung gewertet. Sitzung fand in Freiburg statt; Sitzungsort ist kein Rechenzentrumsstandort.",
+      "sourceUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
+      "sourcePageUrl": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/kreistag.lkbh.net/cb9e3620593948a0.pdf",
+      "tags": "Originalquelle, Quellenkritik, keine freie Fläche"
+    },
+    {
+      "id": "id-2026-12-13-pdf-04",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "municipality": "Überregional / Brandenburg; methodischer Kontext",
+      "documentTitle": "IHK Potsdam: Gewerbeflächen neu denken – Energieinfrastruktur und Gewerbeflächenentwicklung",
+      "documentType": "Studie / überregionaler Planungskontext",
+      "pages": "60",
+      "keyFacts": "60 Seiten lokal ausgelesen; Schwerpunkte Seiten 45–48, 55–56 und Impressum, Seiten 46 und 55 zusätzlich visuell geprüft. Vorgestellt laut Herausgeber am 08.12.2026. Fokus Potsdam/Brandenburg, kein Baden-Württemberg-Flächenangebot.",
+      "technicalFacts": "Empfehlung zur gemeinsamen Planung von Gewerbe, Energie, digitalen Netzen und Wärme. Baden-Württemberg-Tabelle beruht auf Datenstand 2025 und Ausbaupotenzial ohne Zeitraum; kein aktueller Kapazitätsnachweis.",
+      "planningFacts": "Pauschale Flächenangabe rund 1 ha für kleinere bis mittlere Anlagen und Einteilung Edge bis 5 MW sind Studienangaben, keine Norm oder Ausschlussgrenze für Container-/Micro-Rechenzentren. Keine neue Rechtsanforderung übernommen. Urheberrechtshinweis: nur Original verlinkt, keine öffentliche Spiegelkopie.",
+      "sourceUrl": "https://www.ihk.de/blueprint/servlet/resource/blob/7261040/bf9c1ea07bead205638dfcbec268c8cf/ihk-studie-energieinfrastruktur-und-gewerbeflaechenentwicklung-data.pdf",
+      "sourcePageUrl": "https://www.ihk.de/potsdam/servicemarken/presse/pressemitteilungen/immobilientag-261208-7261036",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.ihk.de/501e8f8ba2147353.pdf",
+      "tags": "Originalquelle, Quellenkritik, keine freie Fläche"
     }
   ],
   "media": [
@@ -12006,6 +12074,20 @@
       "confidence": "Bürgerbeitrag Seiten 8–9 und ausgewählte Präsentationsfolien visuell geprüft; Texte lokal gesichert. Öffentliches Ratsportal antwortet 403, daher kein unabhängiger Beschlussabgleich zur Sitzung 03.12.2026 möglich. Interessenlage und begrenzte Quellenunabhängigkeit berücksichtigt.",
       "action": "Eigene Bewertung: Bei Standortsuche im Umfeld kumulierte Schallbelastung, Akzeptanz und Anschlussverfügbarkeit früh prüfen. Batteriespeicherfläche und angekündigte Netzleistung nicht als für iAccess verfügbar behandeln. Ratsbeschluss, Genehmigungsstand und vollständiges Schallgutachten bei öffentlicher Verfügbarkeit nachprüfen. Keine Kontaktaufnahme oder Registrierung.",
       "tags": "Eichstetten, Batteriespeicher, Schall, Akzeptanz, keine freie Fläche"
+    },
+    {
+      "id": "id-2026-12-13-lkbh-rechenzentrum-usv",
+      "created": "2026-12-13",
+      "updated": "2026-12-13",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Rechenzentrumserweiterung im Investitionsbericht, genauer Standort offen",
+      "topic": "Regionale Rechenzentrumsinfrastruktur / Haushaltsstand / Quellenkritik",
+      "sourceUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
+      "additionalSourceUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
+      "contextSourceUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
+      "summary": "Amtliche Anlage 1 zu DRS 103/2026 nennt Erweiterung Rechenzentrum mit USV-Anlage inklusive WLAN-Ausleuchtung. Stand 31.10.2026 stehen 200.000 EUR Ansatz plus 220.000 EUR Übertragung, zusammen 420.000 EUR, zur Verfügung; Mittelabfluss und Auftragsbindung jeweils 0 EUR. Für Jahresende sind 100.000 EUR Mittelabfluss und 320.000 EUR Folgejahresübertragung geplant, nicht als Ist bestätigt. Ausschuss nahm den Bericht am 08.12.2026 lediglich zur Kenntnis.",
+      "confidence": "Amtliche Originaltabelle und Beschlussprotokoll jeweils 1 Seite textlich und visuell geprüft; Informationsvorlage 3 Seiten textlich ausgelesen. Beide Teile desselben Verwaltungsvorgangs, keine unabhängigen Bestätigungen. Aggregator nennt Titisee-Neustadt; konkrete Rechenzentrumszeile enthält diese Ortsangabe nicht. Keine automatische Übertragung der Ortsangabe aus benachbarter Brandschutzzeile.",
+      "action": "Eigene Bewertung: Belegter regionaler Infrastrukturbedarf, kein neues freies Grundstück. Genauen Rechenzentrumsstandort, technische Leistung und tatsächlichen Vergabe-/Umsetzungsstand nur anhand weiterer Originalunterlagen nachführen. Keine Kontaktaufnahme, Bewerbung oder Angebotsabgabe.",
+      "tags": "Landkreis Breisgau-Hochschwarzwald, USV, Haushalt, Kenntnisnahme, Standort offen, keine freie Fläche"
     }
   ],
   "gridChecks": [
@@ -12906,7 +12988,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-12",
+    "lastRun": "2026-12-13",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -12934,8 +13016,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-12",
-    "lastResearchSummary": "51 kommunale Teilprüfungen; Freiburger Verkaufszustimmung für Umspannwerke und Sasbacher Entwurfsfortschritt neu belegt. 2 Dokumentauswertungen ergänzt, keine gesicherte freie Rechenzentrumsfläche.",
+    "lastResearchRun": "2026-12-13",
+    "lastResearchSummary": "51 kommunale Teilprüfungen; 1 neuer amtlich belegter regionaler Infrastrukturbefund, 4 Dokumentauswertungen ergänzt. Keine neue gesicherte freie Rechenzentrumsfläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."

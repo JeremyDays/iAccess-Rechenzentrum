@@ -57,7 +57,12 @@ def check(row):
     headers = {"User-Agent": "iAccess link checker contact hornick@iaccess.de"}
     result = {**row, "status": None, "finalUrl": "", "ok": False, "blocked": False, "error": ""}
     try:
-        response = requests.head(url, headers=headers, timeout=25, allow_redirects=True)
+        try:
+            response = requests.head(url, headers=headers, timeout=25, allow_redirects=True)
+        except requests.TooManyRedirects:
+            # Some document servers loop on HEAD but serve the original on GET.
+            # A failed GET still follows the normal error classification below.
+            response = requests.get(url, headers=headers, timeout=45, allow_redirects=True, stream=True)
         # Confirm HEAD-only 404 responses with the request used by a browser.
         if response.status_code in {403, 404, 405, 406, 429} or response.status_code >= 500:
             response = requests.get(url, headers=headers, timeout=45, allow_redirects=True, stream=True)
