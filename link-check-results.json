@@ -1,21 +1,9 @@
 {
-  "checked": 1739,
-  "ok": 1708,
-  "blocked": 31,
+  "checked": 1750,
+  "ok": 1722,
+  "blocked": 28,
   "broken": 0,
   "results": [
-    {
-      "collection": "companies",
-      "index": 12,
-      "field": "contact",
-      "title": "Data4",
-      "url": "https://www.data4group.com",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    },
     {
       "collection": "companies",
       "index": 15,
@@ -63,18 +51,6 @@
       "ok": false,
       "blocked": true,
       "error": "HTTPSConnectionPool(host='www.hagnau-bodensee.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
-    },
-    {
-      "collection": "findings",
-      "index": 48,
-      "field": "source",
-      "title": "Hohentengen verbindet Gemeindewerke, Internetpfad und Waermeplanung",
-      "url": "https://www.hohentengen.de/de/",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.hohentengen.de', port=443): Read timed out. (read timeout=25)"
     },
     {
       "collection": "findings",
@@ -147,18 +123,6 @@
       "ok": false,
       "blocked": true,
       "error": "HTTPSConnectionPool(host='www.hagnau.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
-    },
-    {
-      "collection": "findings",
-      "index": 94,
-      "field": "sourceUrl",
-      "title": "Zweiter Tageslauf: 20 weitere offene Gemeinden bis Simmozheim geprueft",
-      "url": "https://www.ladenburg.de/willkommen",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.ladenburg.de', port=443): Max retries exceeded with url: /willkommen (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ladenburg.de', port=443) at 0x1ee593e1190>, 'Connection to www.ladenburg.de timed out. (connect timeout=25)'))"
     },
     {
       "collection": "sites",
@@ -486,6 +450,18 @@
     },
     {
       "collection": "companies",
+      "index": 12,
+      "field": "contact",
+      "title": "Data4",
+      "url": "https://www.data4group.com",
+      "status": 200,
+      "finalUrl": "https://www.data4group.com/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "companies",
       "index": 11,
       "field": "contact",
       "title": "Deutsche Telekom / T-Systems",
@@ -791,7 +767,7 @@
       "title": "Fire Protection & Life Safety Design Manual",
       "url": "https://www.wbdg.org/FFC/SI/fpls_design_manual_2014.pdf",
       "status": 200,
-      "finalUrl": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com:443/FFC/SI/fpls_design_manual_2014.pdf",
+      "finalUrl": "https://www.wbdg.org/FFC/SI/fpls_design_manual_2014.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -815,7 +791,7 @@
       "title": "NIH Sustainable Data Center Design Guide",
       "url": "https://www.wbdg.org/FFC/NIH/nih_sustainable_data_center_design_guide_2013.pdf",
       "status": 200,
-      "finalUrl": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com:443/FFC/NIH/nih_sustainable_data_center_design_guide_2013.pdf",
+      "finalUrl": "https://www.wbdg.org/FFC/NIH/nih_sustainable_data_center_design_guide_2013.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -9126,6 +9102,18 @@
     },
     {
       "collection": "findings",
+      "index": 48,
+      "field": "source",
+      "title": "Hohentengen verbindet Gemeindewerke, Internetpfad und Waermeplanung",
+      "url": "https://www.hohentengen.de/de/",
+      "status": 200,
+      "finalUrl": "https://www.hohentengen.de/de/startseite.html",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
       "index": 213,
       "field": "sourceUrl",
       "title": "Infineon und Enphase: 900-Volt-Schalter in Entwicklung, Produktionsqualifizierung offen",
@@ -17325,6 +17313,18 @@
       "index": 94,
       "field": "sourceUrl",
       "title": "Zweiter Tageslauf: 20 weitere offene Gemeinden bis Simmozheim geprueft",
+      "url": "https://www.ladenburg.de/willkommen",
+      "status": 200,
+      "finalUrl": "https://www.ladenburg.de/willkommen",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 94,
+      "field": "sourceUrl",
+      "title": "Zweiter Tageslauf: 20 weitere offene Gemeinden bis Simmozheim geprueft",
       "url": "https://www.leimen.de/startseite",
       "status": 200,
       "finalUrl": "https://www.leimen.de/startseite",
@@ -19499,7 +19499,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -19512,6 +19512,18 @@
       "url": "https://www.merzhausen.de/fileadmin/Gemeinde_Merzhausen/Dateien/Projekte/Aktuelles_Projekte/Sachsenheimer-Areal_Stellungnahme_Hochwassersituation.pdf",
       "status": 200,
       "finalUrl": "https://www.merzhausen.de/fileadmin/Gemeinde_Merzhausen/Dateien/Projekte/Aktuelles_Projekte/Sachsenheimer-Areal_Stellungnahme_Hochwassersituation.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 144,
+      "field": "sourceUrl",
+      "title": "Sasbach GE Nord: Begründung Stand 30.07.2025",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gewerbegebiete/02_GE_Nord_Begr%C3%BCndung_signiert.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gewerbegebiete/02_GE_Nord_Begr%C3%BCndung_signiert.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -19548,6 +19560,18 @@
       "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gewerbegebiete/05_GE_Nord_Umweltsteckbrief_2025-07-28_signiert.pdf",
       "status": 200,
       "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gewerbegebiete/05_GE_Nord_Umweltsteckbrief_2025-07-28_signiert.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 216,
+      "field": "sourceUrl",
+      "title": "Sasbacher Amtsblatt 11.12.2026: Entwurfsveröffentlichung Gewerbegebiet Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gemeindeblatt/Gemeindeblatt_2026/50_2026.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gemeindeblatt/Gemeindeblatt_2026/50_2026.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20683,11 +20707,11 @@
     {
       "collection": "zoningPlans",
       "index": 35,
-      "field": "additionalSourceUrl",
+      "field": "documents",
       "title": "GE Nord",
-      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gemeindeblatt/Gemeindeblatt_2026/50_2026.pdf",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/01_GE_Nord_Satzung.pdf",
       "status": 200,
-      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gemeindeblatt/Gemeindeblatt_2026/50_2026.pdf",
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/01_GE_Nord_Satzung.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20697,9 +20721,117 @@
       "index": 35,
       "field": "documents",
       "title": "GE Nord",
-      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gewerbegebiete/02_GE_Nord_Begr%C3%BCndung_signiert.pdf",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/02_GE_Nord_Begr%C3%BCndung.pdf",
       "status": 200,
-      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gewerbegebiete/02_GE_Nord_Begr%C3%BCndung_signiert.pdf",
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/02_GE_Nord_Begr%C3%BCndung.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "documents",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/03_GE_Nord_Festsetzung.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/03_GE_Nord_Festsetzung.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "documents",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/04_GE_Nord_ZT_M500_2026-11-11.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/04_GE_Nord_ZT_M500_2026-11-11.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "documents",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/05_GE_Nord_Abw%C3%A4gungstabelle.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/05_GE_Nord_Abw%C3%A4gungstabelle.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "documents",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/06_GE_Nord_Umweltbericht_2026-10-29.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/06_GE_Nord_Umweltbericht_2026-10-29.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "documents",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/07_GE_Nord_Entw%C3%A4sserungskonzept_Erl%C3%A4uterungsbericht_mit_Anlagen.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/07_GE_Nord_Entw%C3%A4sserungskonzept_Erl%C3%A4uterungsbericht_mit_Anlagen.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "documents",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/08_GE_Nord_Schalltechnische_Untersuchung.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/08_GE_Nord_Schalltechnische_Untersuchung.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "documents",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/09_GE_Nord_%C3%9Cbersichtsplan_M5000_2026-11-02_-_signiert.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/09_GE_Nord_%C3%9Cbersichtsplan_M5000_2026-11-02_-_signiert.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "documents",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/Ver%C3%B6ffentlichung_GE_Nord_-_signiert.pdf",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/Ver%C3%B6ffentlichung_GE_Nord_-_signiert.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 35,
+      "field": "sourceUrl",
+      "title": "GE Nord",
+      "url": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/85/bebauungsplan-ortseingang-nord",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/85/bebauungsplan-ortseingang-nord",
       "ok": true,
       "blocked": false,
       "error": ""
