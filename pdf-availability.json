@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-14",
-  "total": 231,
+  "checkedAt": "2026-12-15",
+  "total": 233,
   "localAvailable": 70,
-  "publicAvailable": 231,
+  "publicAvailable": 233,
   "publicBlocked": 0,
   "publicUnavailable": 0,
   "items": [
@@ -2824,7 +2824,7 @@
       "ok": true,
       "blocked": false,
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
       "contentType": "application/pdf",
       "error": ""
     },
@@ -3930,6 +3930,40 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/08_GE_Nord_Schalltechnische_Untersuchung.pdf",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Deutschland / überregional",
+      "documentTitle": "Bitkom / Borderstep: Rechenzentren in Deutschland 2026 – erweiterte Studie vom 14.12.2026",
+      "documentType": "Branchenstudie / Methodik",
+      "pages": "80",
+      "publicUrl": "https://www.bitkom.org/sites/main/files/2026-12/bitkom-studie-rechenzentren-in-deutschland-2026.pdf",
+      "currentSourceUrl": "https://www.bitkom.org/sites/main/files/2026-12/bitkom-studie-rechenzentren-in-deutschland-2026.pdf",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.bitkom.org/sites/main/files/2026-12/bitkom-studie-rechenzentren-in-deutschland-2026.pdf",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Deutschland / überregional",
+      "documentTitle": "Bitkom: Fast fünf Jahre bis zum fertigen Rechenzentrum, Presseinformation 14.12.2026",
+      "documentType": "Presseinformation zur Branchenstudie",
+      "pages": "2",
+      "publicUrl": "https://www.bitkom.org/print/pdf/node/28918",
+      "currentSourceUrl": "https://www.bitkom.org/print/pdf/node/28918",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.bitkom.org/print/pdf/node/28918",
       "contentType": "application/pdf",
       "error": ""
     }

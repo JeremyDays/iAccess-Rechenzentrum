@@ -1,0 +1,57 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 15.12.2026
+Auslöser: 15.12.2026, 07:33:02 Europe/Berlin.
+
+Ergebnis und Änderungen
+51 offene Gemeinden teilweise erneut geprüft. Keine neue gesicherte freie Rechenzentrumsfläche. 1 neuer Befund und 2 neue Dokumentauswertungen mit insgesamt 82 Seiten ergänzt. 12 vorhandene Datensätze ausschließlich mit nachvollziehbarer Quellenkorrektur beziehungsweise ergänzender Quellenbewertung aktualisiert; vollständige Vorfassungen erhalten. Keine neuen Partner, Fotos oder technischen Zeichnungen.
+
+Neue Quellen und Einordnung
+Bitkom veröffentlichte am 14.12.2026 eine erweiterte Borderstep-Studie (80 Seiten) und eine zugehörige Presseinformation (2 Seiten). Beide lokal gesichert und textlich ausgelesen; Studienseiten 40 und 69 am 15.12.2026 visuell geprüft. Presseinformation und Studie sind dieselbe Ursprungsinformation, keine unabhängigen Bestätigungen.
+Die Presseinformation nennt im Befragungsdurchschnitt 56 Monate bis zum fertigen Rechenzentrum: gerundet 15 Monate Anforderungsdefinition und Standortsuche, 11 Monate konkrete Planung bis Bauantrag, 10 Monate Genehmigung und 20 Monate Bau bis Inbetriebnahme. Für diese Zeitangaben nennt die Studie n = 51 aus der Expertenbefragung 19.08.–04.10.2026. Die Gesamtbefragung mit 150 Teilnehmenden darf nicht mit dieser Teilstichprobe gleichgesetzt werden. Keine amtliche Vollerhebung tatsächlich fertiggestellter Projekte und keine gesetzliche Frist.
+Eigene Bewertung: Modulare und standardisierte Bauweise kann die eigentliche Bauphase verkürzen. Standortsuche, Bauleitplanung, Genehmigung und Netzanschluss bleiben gesonderte Arbeitsschritte. Kein fester Zeitansatz oder Leistungsversprechen für ein kleines Container- oder Micro-Rechenzentrum aus diesen Durchschnittswerten abgeleitet. Keine neue baden-württembergische Standortzusage.
+Studie: https://www.bitkom.org/sites/main/files/2026-12/bitkom-studie-rechenzentren-in-deutschland-2026.pdf
+Presseinformation: https://www.bitkom.org/print/pdf/node/28918
+Veröffentlichungsseite: https://www.bitkom.org/Presse/Presseinformation/Fast-fuenf-Jahre-zum-fertigen-Rechenzentrum
+
+Sasbach am Kaiserstuhl – Quellenkorrektur
+Die amtliche Detailseite wurde von Ortseingang Nord in Gewerbegebiet Nord umbenannt. Der bisherige Pfad liefert 404; der tatsächlich verlinkte neue Pfad liefert den Fachinhalt. 10 am 14.12.2026 bereits erfasste Originaldokumente sind weiterhin bytegleich erreichbar. Keine erneute Erfassung dieser 177 Dokumentseiten als neue Unterlagen. Quellenverweise in 10 Dokumentauswertungen, 1 Bebauungsplaneintrag und 1 Befund berichtigt; historische Nachweise erhalten.
+Weiterhin Entwurf, keine belegte Rechtskraft, Grundstücksverfügbarkeit, Rechenzentrumsgenehmigung oder freie Netzleistung. Offene geotechnische Grundlagen, konkretisierungsbedürftige Entwässerung und Löschwasserversorgung sowie Nachtlärmkontingente bleiben Prüfpunkte. Die bereits dokumentierten widersprüchlichen gerundeten Teilflächenangaben und die falsche Kopfzeile in den Festsetzungen bleiben offen. Originalgutachten unverändert; keine fachliche Freigabe oder unabhängige Prüfung behauptet.
+Aktuelle amtliche Seite: https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/85/bebauungsplan-gewerbegebiet-nord
+
+Regionale Befunde und Prüfgrenzen
+Freiburg: Vorhandene Originalentscheidung zum Verkauf von Umspannwerksflächen und ergänzende Verwaltungsantwort revalidiert. Verkaufszustimmung ersetzt weder einen vollzogenen Eigentumsübergang noch eine Rechenzentrumsgenehmigung oder gesicherte Anschlussleistung.
+Landkreis Breisgau-Hochschwarzwald: Vorhandener Investitionsbericht zur Rechenzentrumserweiterung revalidiert. Der genaue Standort und die tatsächliche Vergabe beziehungsweise Umsetzung bleiben offen. Haushaltsplanung nicht als tatsächliche Ausgabe ausgewiesen.
+Eichstetten: Betreiberpräsentation zu einem Batteriespeicher bleibt eine Betreiberquelle; keine unabhängige Anschlussbestätigung oder freie Rechenzentrumsfläche daraus abgeleitet.
+Breisach Mittelmatten III: Entwurfsplanung für ein bestehendes Betriebsareal bleibt von einem freien Grundstücksangebot und einer Rechenzentrumszulassung zu unterscheiden.
+Weitere neu gespeicherte Amtsblattausgaben und fachfremde Bekanntmachungen nicht automatisch als neue Rechenzentrumsquellen kuratiert. Hinweise auf Gewerbeplanung sind ohne Originalakten, Verfügbarkeit und technische Eignung keine gesicherten Standorte.
+
+Nachrichtensuche
+Breite Suche und Direktabrufe unter anderem bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern und Netzbetreibern. Einzelne gesperrte Seiten nicht als vollständig geprüft ausgegeben. Neue sachliche Einträge nur mit ausgelesenen Originalquellen; Suchtreffer allein nicht als Beleg verwendet.
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen
+Alle 51 Gemeinden bleiben Teilprüfungen mit systematischer Aktenprüfung offen. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsseiten anhand vorhandener Quellen und entdeckter Verweise geprüft; zugangsgesperrte, fehlerhafte oder inhaltsleere Oberflächen als Lücken dokumentiert. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet.
+Gemeinden mit bereits belegten Rechenzentrums- oder technischen Infrastrukturbezügen unter anderem Freiburg und Sasbach; dies sind keine neuen freien Flächen. In den übrigen Teilprüfungen heute kein neuer gesicherter freier Standort aus den ausgewerteten Unterlagen. Nicht gefunden bedeutet weder widerlegt noch vollständig ausgeschlossen. Detailmatrix und Quellenarchiv lokal fortgeschrieben.
+
+Lokale Sicherung und PDF-Auswertung
+805 Abrufpositionen; 779 erfolgreich lokal archiviert. 10 gegenüber dem Vorlauf neu archivierte Quellenadressen. 133 unterschiedliche PDF-Dateien mit insgesamt 2006 Seiten in den ausgewerteten Abrufen; 6 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 9 PDF-Dateien mit unvollständiger Texterschließung; daraus keine vollständige Prüfung behauptet.
+Neue Dateiinhalte sind nicht automatisch neue Sachbefunde. 2 Bitkom-Dokumente mit 82 Seiten neu in die Datenbank übernommen; übrige neue PDF-Dateiinhalte nicht als neue Rechenzentrumsgutachten gezählt. Frühere Textauszüge bei identischem Datei-Hash wiederverwendet; keine heutige vollständige Sichtprüfung oder neue vollständige Texterkennung behauptet. Keine unbearbeiteten Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht. Originale technischer Zeichnungen nicht nachgebaut und keine ungeprüften Bilder aufgenommen.
+
+PDF-Verfügbarkeit und Linkprüfung
+233 erfasste Dokumentquellen geprüft: 233 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1754 unterschiedliche öffentliche Links geprüft: 1724 erreichbar, 30 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 8 × HTTP 403; 18 × HTTP 429; 2 × Zertifikatsprüfung fehlgeschlagen; 1 × Verbindung abgebrochen oder nicht aufgebaut; 1 × Zeitüberschreitung. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank; Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe, keine Uploads verarbeitet. Deshalb kein Fragen-PDF erstellt; nur normaler Tagesbericht.
+
+Statistik und Veröffentlichung
+Befunde 269 → 270; Dokumentauswertungen 231 → 233. Unverändert: 34 Standorte, 24 Unternehmen, 16 Anforderungen, 39 Bebauungsplaneinträge, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 6 Kapazitätsmarkteinträge. Neue Partner 0, neue gesicherte freie Flächen 0. 12 bestehende Datensätze mit Vorfassung aktualisiert. Aktueller veröffentlichter Datenbestand vor Änderungen mit lokalem Bestand abgeglichen; kein doppelter Tagesbericht für 15.12.2026 vorhanden. Lauf vom 14.12.2026 bereits abgeschlossen und nicht wiederholt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-15.txt
+Die tatsächliche Veröffentlichung sowie der Versand werden separat im lokalen Fortschrittsprotokoll nach Ausführung nachgewiesen. Aus einem Versandnachweis folgt keine Zustellung oder Kenntnisnahme.
+
+Nächste Schritte
+Offene Ratsakten und technische Standortunterlagen weiter prüfen. Netzanschluss, Grundstücksverfügbarkeit, Bauzulässigkeit, Kühlung, Entwässerung und Brandschutz projektspezifisch bestätigen. Keine Kontaktaufnahme oder verbindliche Zusage aus dieser Recherche abgeleitet.

@@ -1,7 +1,7 @@
 {
-  "checked": 1750,
-  "ok": 1722,
-  "blocked": 28,
+  "checked": 1754,
+  "ok": 1724,
+  "blocked": 30,
   "broken": 0,
   "results": [
     {
@@ -24,6 +24,18 @@
       "url": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
       "status": 403,
       "finalUrl": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 429,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": false,
       "blocked": true,
       "error": ""
@@ -111,6 +123,18 @@
       "ok": false,
       "blocked": true,
       "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
+    },
+    {
+      "collection": "findings",
+      "index": 101,
+      "field": "sourceUrl",
+      "title": "Rottweil-/Schwarzwald-Baar-Block geprueft: keine neuen RZ-Flaechenfunde",
+      "url": "https://www.aichhalden.de/",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.aichhalden.de', port=443): Read timed out. (read timeout=25)"
     },
     {
       "collection": "findings",
@@ -7194,18 +7218,6 @@
     },
     {
       "collection": "findings",
-      "index": 167,
-      "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 200,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
       "index": 69,
       "field": "sourceUrl",
       "title": "EU-Entwurf zu RZ-Oekostrom: strengere zeit- und zonengleiche Anrechnung offenbar abgeschwaecht",
@@ -12801,18 +12813,6 @@
       "index": 101,
       "field": "sourceUrl",
       "title": "Rottweil-/Schwarzwald-Baar-Block geprueft: keine neuen RZ-Flaechenfunde",
-      "url": "https://www.aichhalden.de/",
-      "status": 200,
-      "finalUrl": "https://www.aichhalden.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 101,
-      "field": "sourceUrl",
-      "title": "Rottweil-/Schwarzwald-Baar-Block geprueft: keine neuen RZ-Flaechenfunde",
       "url": "https://www.boesingen.de/",
       "status": 200,
       "finalUrl": "https://www.boesingen.de/",
@@ -18090,6 +18090,54 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 231,
+      "field": "sourcePageUrl",
+      "title": "Bitkom / Borderstep: Rechenzentren in Deutschland 2026 – erweiterte Studie vom 14.12.2026",
+      "url": "https://www.bitkom.org/Bitkom/Publikationen/Studie-Rechenzentren-in-Deutschland",
+      "status": 200,
+      "finalUrl": "https://www.bitkom.org/Bitkom/Publikationen/Studie-Rechenzentren-in-Deutschland",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 231,
+      "field": "sourceUrl",
+      "title": "Bitkom / Borderstep: Rechenzentren in Deutschland 2026 – erweiterte Studie vom 14.12.2026",
+      "url": "https://www.bitkom.org/sites/main/files/2026-12/bitkom-studie-rechenzentren-in-deutschland-2026.pdf",
+      "status": 200,
+      "finalUrl": "https://www.bitkom.org/sites/main/files/2026-12/bitkom-studie-rechenzentren-in-deutschland-2026.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 232,
+      "field": "sourcePageUrl",
+      "title": "Bitkom: Fast fünf Jahre bis zum fertigen Rechenzentrum, Presseinformation 14.12.2026",
+      "url": "https://www.bitkom.org/Presse/Presseinformation/Fast-fuenf-Jahre-zum-fertigen-Rechenzentrum",
+      "status": 200,
+      "finalUrl": "https://www.bitkom.org/Presse/Presseinformation/Fast-fuenf-Jahre-zum-fertigen-Rechenzentrum",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 232,
+      "field": "sourceUrl",
+      "title": "Bitkom: Fast fünf Jahre bis zum fertigen Rechenzentrum, Presseinformation 14.12.2026",
+      "url": "https://www.bitkom.org/print/pdf/node/28918",
+      "status": 200,
+      "finalUrl": "https://www.bitkom.org/print/pdf/node/28918",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 151,
       "field": "sourceUrl",
       "title": "Bitkom: Presseinformation zum Rechenzentrumsmarkt vom 03.11.2026",
@@ -19499,7 +19547,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20829,9 +20877,9 @@
       "index": 35,
       "field": "sourceUrl",
       "title": "GE Nord",
-      "url": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/85/bebauungsplan-ortseingang-nord",
+      "url": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/85/bebauungsplan-gewerbegebiet-nord",
       "status": 200,
-      "finalUrl": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/85/bebauungsplan-ortseingang-nord",
+      "finalUrl": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/85/bebauungsplan-gewerbegebiet-nord",
       "ok": true,
       "blocked": false,
       "error": ""
