@@ -1,7 +1,7 @@
 {
-  "checked": 1754,
-  "ok": 1724,
-  "blocked": 30,
+  "checked": 1756,
+  "ok": 1728,
+  "blocked": 28,
   "broken": 0,
   "results": [
     {
@@ -24,18 +24,6 @@
       "url": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
       "status": 403,
       "finalUrl": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
-      "ok": false,
-      "blocked": true,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 167,
-      "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 429,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": false,
       "blocked": true,
       "error": ""
@@ -123,18 +111,6 @@
       "ok": false,
       "blocked": true,
       "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
-    },
-    {
-      "collection": "findings",
-      "index": 101,
-      "field": "sourceUrl",
-      "title": "Rottweil-/Schwarzwald-Baar-Block geprueft: keine neuen RZ-Flaechenfunde",
-      "url": "https://www.aichhalden.de/",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.aichhalden.de', port=443): Read timed out. (read timeout=25)"
     },
     {
       "collection": "findings",
@@ -358,11 +334,11 @@
       "field": "documents",
       "title": "Bebauungsplan \"Rechenzentrum Eiche\"",
       "url": "https://rechenzentrum-eiche.de/download",
-      "status": 403,
-      "finalUrl": "https://rechenzentrum-eiche.de/download",
+      "status": null,
+      "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": ""
+      "error": "HTTPSConnectionPool(host='rechenzentrum-eiche.de', port=443): Max retries exceeded with url: /download (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1010)')))"
     },
     {
       "collection": "capacityMarkets",
@@ -7218,6 +7194,18 @@
     },
     {
       "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 200,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
       "index": 69,
       "field": "sourceUrl",
       "title": "EU-Entwurf zu RZ-Oekostrom: strengere zeit- und zonengleiche Anrechnung offenbar abgeschwaecht",
@@ -7272,18 +7260,6 @@
       "url": "https://www.emmendingen.de/bauen-wirtschaft/wirtschaftsfoerderung/wirtschaftsfoerderung",
       "status": 200,
       "finalUrl": "https://www.emmendingen.de/bauen-wirtschaft/wirtschaftsfoerderung/wirtschaftsfoerderung",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 54,
-      "field": "sourceUrl",
-      "title": "EnEfG-Novelle k?nnte Rechenzentrumsauflagen lockern",
-      "url": "https://www.heise.de/news/Energieeffizienz-Bundesregierung-will-Vorgaben-fuer-Rechenzentren-lockern-11342120.html",
-      "status": 200,
-      "finalUrl": "https://www.heise.de/news/Energieeffizienz-Bundesregierung-will-Vorgaben-fuer-Rechenzentren-lockern-11342120.html",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -12813,6 +12789,18 @@
       "index": 101,
       "field": "sourceUrl",
       "title": "Rottweil-/Schwarzwald-Baar-Block geprueft: keine neuen RZ-Flaechenfunde",
+      "url": "https://www.aichhalden.de/",
+      "status": 200,
+      "finalUrl": "https://www.aichhalden.de/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 101,
+      "field": "sourceUrl",
+      "title": "Rottweil-/Schwarzwald-Baar-Block geprueft: keine neuen RZ-Flaechenfunde",
       "url": "https://www.boesingen.de/",
       "status": 200,
       "finalUrl": "https://www.boesingen.de/",
@@ -15288,30 +15276,6 @@
       "url": "https://www.gailingen.de/startseite",
       "status": 200,
       "finalUrl": "https://www.gailingen.de/startseite",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 137,
-      "field": "sourceUrl",
-      "title": "Tuttlingen-/Konstanz-Block geprueft: keine neuen RZ-Flaechenfunde",
-      "url": "https://www.gottmadingen.de/fileadmin/Website/Dateien/01_Leben_in_Gottmadingen/Lage___Verkehr/Mobilit%C3%A4t/403_g%C3%BCltig_ab_14.12.2025.pdf",
-      "status": 200,
-      "finalUrl": "https://www.gottmadingen.de/fileadmin/Website/Dateien/01_Leben_in_Gottmadingen/Lage___Verkehr/Mobilit%C3%A4t/403_g%C3%BCltig_ab_14.12.2025.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 137,
-      "field": "sourceUrl",
-      "title": "Tuttlingen-/Konstanz-Block geprueft: keine neuen RZ-Flaechenfunde",
-      "url": "https://www.gottmadingen.de/fileadmin/Website/Dateien/01_Leben_in_Gottmadingen/Lage___Verkehr/Mobilit%C3%A4t/404_g%C3%BCltig_ab_14.12.2025.pdf",
-      "status": 200,
-      "finalUrl": "https://www.gottmadingen.de/fileadmin/Website/Dateien/01_Leben_in_Gottmadingen/Lage___Verkehr/Mobilit%C3%A4t/404_g%C3%BCltig_ab_14.12.2025.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -17850,6 +17814,18 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 235,
+      "field": "sourceUrl",
+      "title": "Appenweier: öffentliche Beschlüsse des Gemeinderats vom 14.12.2026",
+      "url": "https://www.appenweier.de/wMedia/docs/aktuelles/bekanntmachungen/Beschlussprotokoll-zur-Sitzung-Gemeinderat-am-14-12-2026-oeffentlich.pdf",
+      "status": 200,
+      "finalUrl": "https://www.appenweier.de/wMedia/docs/aktuelles/bekanntmachungen/Beschlussprotokoll-zur-Sitzung-Gemeinderat-am-14-12-2026-oeffentlich.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 10,
       "field": "sourceUrl",
       "title": "Artenschutzpotentialanalyse â€žRechenzentrum Eicheâ€œ",
@@ -18444,6 +18420,18 @@
       "url": "https://www.endingen.de/fileadmin/Website/Dateien/Amtliche_Bekanntmachungen/2026/Bauleitplanungen/Aufstellung_des_Bebauungsplanes_%E2%80%9E2._%C3%84nderung_und_Erweiterung_des_Bebauungsplanes_Radacker_II%E2%80%9C___Beteiligung_der_%C3%96ffentlichkeit_sowie_fr%C3%BChzeitige_Beh%C3%B6rdenbeteiligung/BPlan_2_.%C3%84nd_Radacker_I_Begr%C3%BCndung_260204_1.pdf",
       "status": 200,
       "finalUrl": "https://www.endingen.de/fileadmin/Website/Dateien/Amtliche_Bekanntmachungen/2026/Bauleitplanungen/Aufstellung_des_Bebauungsplanes_%E2%80%9E2._%C3%84nderung_und_Erweiterung_des_Bebauungsplanes_Radacker_II%E2%80%9C___Beteiligung_der_%C3%96ffentlichkeit_sowie_fr%C3%BChzeitige_Beh%C3%B6rdenbeteiligung/BPlan_2_.%C3%84nd_Radacker_I_Begr%C3%BCndung_260204_1.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 234,
+      "field": "sourceUrl",
+      "title": "Energieeffizienzreform: Ausschussempfehlungen 733/1/26 vom 11.12.2026",
+      "url": "https://dserver.bundestag.de/brd/2026/0733-1-26.pdf",
+      "status": 200,
+      "finalUrl": "https://dserver.bundestag.de/brd/2026/0733-1-26.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -19547,7 +19535,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -19908,6 +19896,42 @@
       "url": "https://www.denzlingen.de/eip/pages/bebauungsplaene-im-verfahren.php",
       "status": 200,
       "finalUrl": "https://www.denzlingen.de/p/bebauungsplaene-im-verfahren",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "requirements",
+      "index": 9,
+      "field": "contextSourceUrl",
+      "title": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
+      "url": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+      "status": 200,
+      "finalUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "requirements",
+      "index": 9,
+      "field": "sourceUrl",
+      "title": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
+      "url": "https://www.gesetze-im-internet.de/enefg/__11.html",
+      "status": 200,
+      "finalUrl": "https://www.gesetze-im-internet.de/enefg/__11.html",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "requirements",
+      "index": 9,
+      "field": "additionalSourceUrl",
+      "title": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
+      "url": "https://www.gesetze-im-internet.de/enefg/__3.html",
+      "status": 200,
+      "finalUrl": "https://www.gesetze-im-internet.de/enefg/__3.html",
       "ok": true,
       "blocked": false,
       "error": ""

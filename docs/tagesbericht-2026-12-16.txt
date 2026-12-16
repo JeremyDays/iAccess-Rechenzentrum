@@ -1,0 +1,66 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 16.12.2026
+Auslöser: 16.12.2026, 07:26:28 Europe/Berlin; Bearbeitung im bestehenden Lauf.
+
+Ergebnis
+51 offene Gemeinden teilweise geprüft. 3 amtliche Dokumente mit insgesamt 42 Seiten neu ausgewertet, 1 neuer Befund zur Breitbandstruktur Appenweiers ergänzt und 3 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Keine neue gesicherte freie Rechenzentrumsfläche, keine neuen Partnervereinbarungen, Fotos oder technischen Zeichnungen.
+
+Energieeffizienzreform – Verfahrensstand und geltendes Recht
+Belegt: Bundestagsbeschluss vom 10.12.2026, Drucksache 733/26 vom 11.12.2026. Wirtschaftsausschuss des Bundesrates empfiehlt in 733/1/26 für den 18.12.2026 ein Vermittlungsverfahren. Ausschussempfehlung ist kein Plenarbeschluss. Verkündung und Inkrafttreten der Reform aus diesen Unterlagen nicht belegt. Der aktuell abgerufene § 11 und die Definition in § 3 bleiben getrennt dokumentiert. Eigene Bewertung: Vorgesehene Lockerungen nicht vorzeitig als geltende Anforderungen der Standortplanung verwenden. Nächster Klärungsschritt ist der tatsächliche Bundesratsbeschluss, danach etwaiges Vermittlungsverfahren und Verkündung. Keine neue Zeitsteuerung eingerichtet.
+32 Seiten Gesetzesbeschluss und 3 Seiten Empfehlung lokal gesichert und textlich ausgelesen; Beschlussseiten 1 und 11 sowie Empfehlungsseite 1 visuell geprüft. Keine unabhängige rechtliche Prüfung behauptet.
+Gesetzesbeschluss: https://dserver.bundestag.de/brd/2026/0733-26.pdf
+Ausschussempfehlung: https://dserver.bundestag.de/brd/2026/0733-1-26.pdf
+Aktueller Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+Begriffsbestimmungen: https://www.gesetze-im-internet.de/enefg/__3.html
+
+Appenweier – neuer kommunaler Befund
+Die amtliche Beschlussbekanntgabe zur Sitzung vom 14.12.2026 belegt unter TOP 2 eine einstimmige Zustimmung mit 20 Ja-Stimmen zur erneuten Betrauung der Breitband Ortenau GmbH & Co. KG. Vorgesehen sind 10 Jahre ab 01.01.2027. Der Bürgermeister wird zur abschließenden Ergänzung und Unterzeichnung ermächtigt. Der Beschluss bewilligt keine konkrete zusätzliche Zahlung, Einlage oder Bürgschaft. 7 Seiten textlich ausgelesen, Seiten 3 und 4 visuell geprüft.
+Eigene Bewertung: Für die regionale Breitbandstruktur relevant; keine parzellenscharfe Glasfaserverfügbarkeit, gesicherte Bandbreite, unabhängige Carrier-Wege oder freie Rechenzentrumsfläche belegt. Unterzeichnung und tatsächlicher Leitungsausbau bleiben gesonderte Schritte. Keine Kontaktaufnahme oder vertragliche Partnerbeziehung hergestellt.
+Original: https://www.appenweier.de/wMedia/docs/aktuelles/bekanntmachungen/Beschlussprotokoll-zur-Sitzung-Gemeinderat-am-14-12-2026-oeffentlich.pdf
+
+Priorisierter Suchraum und Abgleich vorhandener Befunde
+Denzlingen: Betreiberhinweis auf Genehmigung in 11.2026 gegen amtlichen Planfeststellungsbeschluss abgeglichen. Dieser Stand ist bereits seit 17.11.2026 erfasst und wird nicht erneut als Fund gezählt. Beschluss und Bekanntmachung heute erneut lokal abgerufen. Keine nachgewiesene freie Kundenanschlussleistung, Bestandskraft oder Inbetriebnahme daraus abgeleitet. Betreiberannahme Baubeginn Ende 2027 und etwa 2 Jahre Bauzeit bleibt eine Terminannahme.
+Betreiber: https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen
+Behördenvorgang: https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/
+Freiburg: Vorhandene Verkaufszustimmung zu Umspannwerksflächen erneut anhand bytegleicher Originalentscheidung revalidiert. Geänderte Ratsportal-Strukturdaten allein sind kein neuer materieller Beschluss. Keine freie Netzleistung oder Rechenzentrumszulassung abgeleitet.
+Sasbach am Kaiserstuhl: Am 15.12.2026 korrigierter amtlicher Quellenpfad funktioniert. 10 bereits ausgewertete Entwurfsdokumente unverändert; keine doppelte Erfassung. Nachtlärm, Geotechnik, Entwässerung, Löschwasser und widersprüchliche Teilflächenangaben bleiben offene Prüfpunkte.
+Landkreis Breisgau-Hochschwarzwald: Investitionsbericht revalidiert; genauer Rechenzentrumsstandort und tatsächliche Umsetzung weiterhin offen.
+Buchenbach: Neu abgerufener Sitzungsbericht vom 07.12.2026 nennt Gewerbegebietsausweisung und kommunale Grundstücke als strategische Themen. Kein konkretes freies Grundstück oder gesicherter Leistungsanschluss daraus ableitbar; als offener Recherchehinweis in der kommunalen Quellenmatrix erhalten.
+Bitkom: Gestern bereits erfasste Studie und Presseinformation erneut abgerufen. Änderungen am erzeugten PDF-Dateiinhalt allein nicht als neue Sachquelle gezählt. Der Befragungsdurchschnitt von 56 Monaten bleibt ohne feste Übertragung auf kleine modulare Rechenzentren.
+
+Nachrichten und Betreiber
+Breite Suche sowie Direktabrufe unter anderem bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern und Netzbetreibern. Fachmeldungen und Suchtreffer anhand zugänglicher Originalquellen eingeordnet; gesperrte Oberflächen nicht als vollständig geprüft ausgegeben. Kein neuer gesicherter regionaler Flächenfund allein aus Medienmeldungen abgeleitet.
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen
+51 Teilprüfungen, keine vollständigen Aktenprüfungen. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien, Zugangssperren und fehlerhafte Seiten in der lokalen Detailmatrix dokumentiert. Alle Gemeinden bleiben für systematische Aktenprüfung offen.
+Gemeinden mit bereits belegten Rechenzentrums- beziehungsweise technischen Infrastrukturbezügen unter anderem Denzlingen, Freiburg und Sasbach. Neuer kommunaler Konnektivitätsbefund in Appenweier. Kein neuer gesicherter freier Standort aus den übrigen ausgewerteten Teilprüfungen. Nicht gefunden ist weder widerlegt noch vollständig ausgeschlossen.
+
+Lokale Sicherung und PDF-Verfügbarkeit
+809 Abrufpositionen; 784 erfolgreich lokal archiviert. 11 gegenüber dem Vorlauf neu archivierte Quellenadressen. 137 unterschiedliche PDF-Dateien mit insgesamt 2154 Seiten in den ausgewerteten Abrufen; 9 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 10 PDF-Dateien mit unvollständiger Texterschließung.
+Neue Dateiinhalte sind nicht automatisch neue Sachbefunde. 3 amtliche Dokumente mit 42 Seiten neu in die Datenbank übernommen; übrige neue PDF-Dateiinhalte nicht als neue Rechenzentrumsgutachten gezählt. Frühere Textauszüge bei identischem Datei-Hash wiederverwendet; keine heutige vollständige Sichtprüfung oder neue vollständige Texterkennung behauptet.
+Emmendingen aktuell vom 16.12.2026: 24 Dateiseiten, Seiten 1 bis 8 wegen fehlerhafter PDF-Seitenstruktur nicht ausgelesen. Deshalb keine vollständige Amtsblattprüfung oder sachliche Negativbewertung. Original unverändert lokal erhalten. Diese Lücke ist in der kommunalen Quellenmatrix vermerkt.
+Keine unbearbeiteten Archive, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht. Technische Zeichnungen nicht erfunden oder nachgebaut. Neue Bilder nicht übernommen. Originalgutachten unverändert erhalten; keine eigene fachliche Freigabe.
+
+Linkprüfung und Dokumentadressen
+2 nachgewiesene 404-Adressen betrafen ältere Busfahrpläne in einem historischen kommunalen Sammelbefund. Die fachlich nicht erforderlichen Links aus der aktiven Quellenliste entfernt; vollständige Vorfassung mit Originaladressen erhalten. Kein Rechenzentrumsnachweis ersetzt oder gelöscht.
+236 erfasste Dokumentquellen geprüft: 236 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1756 unterschiedliche öffentliche Links geprüft: 1728 erreichbar, 28 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 7 × HTTP 403; 2 × Zertifikatsprüfung fehlgeschlagen; 2 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe, keine Uploads verarbeitet. Kein Fragen-PDF erforderlich; Versand nur des normalen Tagesberichts.
+
+Statistik
+Befunde 270 → 271; Dokumentauswertungen 233 → 236. 3 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Unverändert: 34 Standorte, 24 Unternehmen, 16 Anforderungen, 39 Bebauungsplaneinträge, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen, 6 Kapazitätsmarkteinträge. Neue Partner 0, neue gesicherte freie Flächen 0.
+
+Veröffentlichung und Laufkontrolle
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 15.12.2026 bereits abgeschlossen und nicht wiederholt. Kein vorhandener Tagesbericht oder abgeschlossener Lauf für 16.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-16.txt
+Die tatsächliche Veröffentlichung und der Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.
+
+Nächste Schritte
+Offene Ratsakten, unvollständig erschlossene Dokumente und technische Standortunterlagen weiter prüfen. Netzanschluss, Grundstücksverfügbarkeit, Bauzulässigkeit, Kühlung und Brandschutz projektspezifisch bestätigen. Tatsächlichen Fortgang der Energieeffizienzreform im bestehenden täglichen Lauf verfolgen.
