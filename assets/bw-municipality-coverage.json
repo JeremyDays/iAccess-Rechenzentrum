@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "source": "51 offene Gemeinden teilweise erneut geprüft; neue Abrufe nicht automatisch als neue sachliche Befunde gezählt.",
   "total": 1101,
   "found": 17,
@@ -33,7 +33,7 @@
         "notes": "Offizieller Gemeindepfad offen; heute kein direkter Rechenzentrums-, Carrier- oder Umspannwerksfund auf der Start- und Bauleitplanungsnavigation."
       },
       "qualityReviewDate": "2026-10-18",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.aidlingen.de/",
         "https://www.aidlingen.de/rathaus-service/politik-gremien/gemeinderat-ausschuesse-1",
@@ -49,13 +49,13 @@
         "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Bekanntmachungen_2026/Bekanntmachung_der_Sitzung_Gemeinderat_am_17.12.2026.pdf",
         "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Bekanntmachungen_2026/Bekanntmachung_der_Sitzung_Verwaltungsausschuss_am_07.12.2026.pdf",
         "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Bekanntmachungen_2026/Bekanntmachung_der_Sitzung_Technischer_Ausschuss_am_07.12.2026.pdf",
+        "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Bekanntmachungen_2026/Bekanntmachung_der_Sitzung_Ortschaftsrat_Dachtel_am_16.12.2026.pdf",
         "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Bekanntmachungen_2026/Bekanntmachung_der_Sitzung_Ortschaftsrat_Deufringen_am_12.11.2026_signiert.pdf",
         "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Bekanntmachungen_2026/Bekanntmachung_der_Sitzung_Ortschaftsrat_Deufringen_am_17_09_2026.pdf",
         "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Nachrichtenblatt/2026/Aidlingen_2026_49_Text.pdf",
         "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Nachrichtenblatt/2026/Aidlingen_2026_48_Text.pdf",
         "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Nachrichtenblatt/2026/Aidlingen_2026_47_Text.pdf",
-        "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Nachrichtenblatt/2026/Aidlingen_2026_46_Text.pdf",
-        "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Nachrichtenblatt/2026/Aidlingen_2026_45_Text.pdf"
+        "https://www.aidlingen.de/fileadmin/Dateien/Dateien/Nachrichtenblatt/2026/Aidlingen_2026_46_Text.pdf"
       ],
       "lastScreeningNote": "Quellenpfade und ausgewählte Originaldokumente; vollständige Aktenprüfung und technische Grundstückseignung offen.",
       "systematicReviewPending": true,
@@ -79,7 +79,7 @@
         "notes": "Offizielle Stadtseite im A5-/Europa-Park-Korridor geprueft; wirtschaftlicher Standortpfad sichtbar, aber heute kein direkter RZ-Hinweis."
       },
       "qualityReviewDate": "2026-10-18",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.gemeindegrafenau.de/",
         "https://www.gemeindegrafenau.de/rathaus-buergerservice/gemeinderat/gemeinderat-2024-2029",
@@ -124,7 +124,7 @@
         "notes": "Offizielle Gemeinde-/Tourismusseite geoeffnet; heute kein direkter Rechenzentrumsfund im frei sichtbaren Einstiegspfad."
       },
       "qualityReviewDate": "2026-10-18",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.ehningen.de/",
         "https://www.ehningen.de/de/buergerservice/ebis-buergerinformationssystem",
@@ -176,7 +176,7 @@
         "notes": "Offizielle Stadtseite geprueft; heute kein direkter Rechenzentrumsfund auf den kommunalen Bau- und Wirtschaftswegen."
       },
       "qualityReviewDate": "2026-10-18",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.deckenpfronn.de/",
         "https://www.deckenpfronn.de/rathaus-service/gemeinderat/ratsinformationssystem",
@@ -6574,7 +6574,7 @@
       "source": "https://www.systemhaus-jerg.de/managed-service/rechenzentrum-neu ; https://bauleitplanung.freiburg.de/verfahren/6-26o/public/aktuelles/42444e0a-6f18-4df7-8bcb-875dbe64f953",
       "notes": "2026-06-20 revalidiert: offizieller Stadtpfad bleibt breit, aber heute kein neuer direkter RZ-Fund ausser bekanntem Bestand.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Detailquellen, Betreiberangaben, Strom-/Glasfaser- und Bauleitplanungsdaten vertiefen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.freiburg.de/",
@@ -6587,7 +6587,7 @@
         "https://www.freiburg.de/pb/2084213.html",
         "https://www.freiburg.de/pb/1852515.html",
         "https://www.badenova.de/ueber-uns/unser-unternehmen/pressemitteilungen/mehr-strom-fuer-morgen-badenova-netze-plant-neue-umspannwerke-in-der-region",
-        "https://www.freiburg.de/pb/,Lde/2678101.html",
+        "https://www.freiburg.de/pb/205876.html",
         "https://www.freiburg.de/pb/208764.html",
         "https://www.freiburg.de/pb/207712.html",
         "https://www.freiburg.de/pb/227228.html",
@@ -6615,7 +6615,7 @@
       "source": "https://www.badenovakonzept.de/projekte/aktuelle-projekte-gewerbebau/ ; https://www.badische-zeitung.de/auf-dem-weg-zum-neuen-gewerbegebiet",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.bad-krozingen.de/",
@@ -6647,7 +6647,7 @@
       "source": "https://www.hartheim.de/pb/Gemeinde%2BHartheim%2Bam%2BRhein/Gemeinde%2B_%2BBuergerservice/Industriepark.html ; https://www.hartheim.de/pb/-/8379/flaechennutzungsplan-einsehen/vbid191",
       "notes": "Gewerbepark Breisgau als starkes Industrieumfeld; kein direkter RZ-Hinweis auf Gemeindeseite",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.hartheim.de/",
         "https://www.hartheim.de/pb/Gemeinde+Hartheim+am+Rhein/Gemeinde+_+Buergerservice/gemeinderat+_+ausschuesse.html",
@@ -6677,7 +6677,7 @@
       "source": "https://www.gewerbepark-rheinbruecke.de/ ; https://stadt.breisach.de/de/ip/news/44/10205/0/BadenCampus-in_Breisach_foerdert_Unternehmensgruender ; https://stadt.breisach.de/de/ip/news/7/12971/0/Startschuss_fuer_den_Waermeverbund_Breisach ; https://stadt.breisach.de/de/aktuelles/bauleitplanung/offenlage",
       "notes": "2026-06-30 vertieft: Die offizielle badenova-Spur fuehrt zum BadenCampus im ehemaligen badenova-Servicecenter, zur lokalen Energieversorgung und zum Waermeverbund; der Gewerbepark Rheinbruecke bleibt mit 5,8 ha plus 16 ha Reserve ein valider Flaechenkandidat, aber ein belastbarer Nachweis fuer ein badenova-/badenIT-Rechenzentrum in Breisach fehlt weiterhin.",
       "nextAction": "Prioritaet Raum Freiburg/BW: RIM, Baugenehmigungen, Gewerbepark-Vermarktung, Netzbetreiber und Carrier standortgenau weiterpruefen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.breisach.de/",
@@ -6692,6 +6692,7 @@
         "https://breisach.ratsinfomanagement.net/",
         "https://www.breisach.de/de/aktuelles/bauleitplanung/offenlage",
         "https://www.breisach.de/de/bekanntmachungen",
+        "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-11%20Bekanntmachung%20GR-Sitzung%2015.12.2026.pdf",
         "https://www.breisach.de/dokumente/bekanntmachungen/2026-12-04-aufstellung-3-erweiterung-gewerbegebiet-mittelmatten.pdf",
         "https://www.breisach.de/dokumente/bekanntmachungen/%284%29%2026-11-17%20Begr%C3%BCndung%20%2826-10-30%29.pdf"
       ],
@@ -6729,7 +6730,7 @@
         }
       ],
       "systematicReviewPending": true,
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.ihringen.de/%2CLde/kultur-und-freizeit/3146416",
         "https://www.ihringen.de/",
@@ -6759,7 +6760,7 @@
       "source": "https://www.merdingen.de/wirtschaft%2B_%2Bbauen/gewerbegebiete ; https://www.merdingen.de/wirtschaft%2B_%2Bbauen/bauleitplanung",
       "notes": "Schlossmatten-Erweiterung und Bauleitplanung vorhanden; kein direkter RZ-Fund",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.merdingen.de/startseite",
         "https://www.merdingen.de/politik+_+verwaltung/gemeinderat",
@@ -6769,16 +6770,10 @@
         "https://www.merdingen.de/gemeinde%2B_%2Binfo/oeffentliche%2Bbekanntmachungen",
         "https://www.merdingen.de/gemeinde+_+info/amtsblatt",
         "https://www.merdingen.de/wirtschaft%2B_%2Bbauen/gewerbegebiete",
-        "https://www.merdingen.de/leben+_+wohnen/waermeplanung",
-        "https://merdingen.ratsinfomanagement.net",
-        "https://www.merdingen.de/wirtschaft+_+bauen/bauleitplanung/flaechennutzungsplan",
-        "https://www.merdingen.de/gemeinde+_+info/oeffentliche+bekanntmachungen",
-        "https://www.merdingen.de/wirtschaft+_+bauen/gewerbegebiete",
-        "https://www.merdingen.de/site/Merdingen/get/documents_E1219870187/merdingen/Merdingen_Dateien/1%20Gemeinde%20%26%20Info/Amtsblatt/2026/KW%2049%20vom%2003.12.2026.pdf",
-        "https://www.merdingen.de/site/Merdingen/get/params_E1051105803_Dattachment/755737/KW%2050%20vom%20%2010.12.2026.pdf"
+        "https://www.merdingen.de/leben+_+wohnen/waermeplanung"
       ],
       "lastScreeningNote": "Quellenpfade und ausgewählte Originaldokumente; vollständige Aktenprüfung und technische Grundstückseignung offen.",
-      "lastScreeningStatus": "Teilprüfung; Aktenprüfung offen",
+      "lastScreeningStatus": "Inhaltsabruf gescheitert; keine sachliche Negativbewertung",
       "systematicReviewPending": true
     },
     {
@@ -6791,7 +6786,7 @@
       "source": "https://buchenbach.de/p/bebauungsplaene ; https://www.buchenbach.de/p/flaechennutzungsplan-aenderung-ge-fischerrain",
       "notes": "Bauleitplanung vorhanden; keine eigene belastbare RZ-Flaeche sichtbar",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://buchenbach.de/",
         "https://buchenbach.de/p/protokolle-gemeinderat-buchenbach",
@@ -6806,8 +6801,8 @@
         "https://buchenbach.de/p/bebauungsplaene-sondergebiet-falkenhof-ii",
         "https://buchenbach.de/de/mitteilungsblatt/newsletter.php",
         "https://www.buchenbach.de/p/bebauungsplaene-gewerbegebiet-himmelreich",
-        "https://buchenbach.de/eip/media_downloads/2612/0/2026-12-07+Sitzungsbericht+offentliche+Gemeinderatssitzung+vom+07+12+2026.pdf?fl=53588328&d=33b",
-        "https://buchenbach.de/eip/media/mitteilungsblatt/mitteilungsblatt_723_1.pdf"
+        "https://buchenbach.de/eip/media/mitteilungsblatt/mitteilungsblatt_725_1.pdf",
+        "https://buchenbach.de/eip/media_downloads/2612/0/2026-12-07+Sitzungsbericht+offentliche+Gemeinderatssitzung+vom+07+12+2026.pdf?fl=53588328&d=33b"
       ],
       "lastScreeningNote": "Quellenpfade und ausgewählte Originaldokumente; vollständige Aktenprüfung und technische Grundstückseignung offen.",
       "lastScreeningStatus": "Teilprüfung; Aktenprüfung offen",
@@ -6823,7 +6818,7 @@
       "source": "https://session.kirchzarten.de/buergerinfo/getfile.asp?id=16986&type=do",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.kirchzarten.de/",
@@ -6858,7 +6853,7 @@
       "source": "https://www.oberried.de/",
       "notes": "Oberried ist topographisch anspruchsvoll und eher Randkandidat; auf dem kommunalen Einstiegspfad heute kein belastbarer Gewerbe- oder RZ-Hinweis.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.oberried.de/",
         "https://www.oberried.de/de/gemeinderat/",
@@ -6925,7 +6920,7 @@
       "source": "https://www.breisgau-hochschwarzwald.de/Start/Wirtschaft%2B_%2BMobilitaet/gundelfingen.html ; https://www.gundelfingen.de/buerger-rathaus/verwaltung/aemter",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.gundelfingen.de/",
@@ -6937,11 +6932,13 @@
         "https://www.gundelfingen.de/leben-wohnen/klima-naturschutz/kommunale-waermeplanung-kwp",
         "https://www.gundelfingen.de/fileadmin/Dateien/Teaserbilder/Aktuelles/2025-01_Bilder_Januar/Leitfaden-Kommunale-Waermeplanung_2040.jpg",
         "https://www.gundelfingen.de/buerger-rathaus/gemeinderat-politik/ratsinformationssystem",
+        "https://www.gundelfingen.de",
         "https://www.gundelfingen.de/unsere-gemeinde/aktuelles/ueberblick/2999/bekanntmachung-der-tierseuchenkasse-tsk-baden-wuerttemberg",
+        "https://www.gundelfingen.de/fileadmin/Dateien/Gundelfinger_Nachrichten/2026/GN-Seiten_2800.pdf",
         "https://www.gundelfingen.de/fileadmin/Dateien/Gundelfinger_Nachrichten/2026/GN-Seiten_2798.pdf",
-        "https://www.gundelfingen.de/fileadmin/Dateien/Gundelfinger_Nachrichten/2026/GN-Seiten_2799.pdf",
         "https://gundelfingen.ratsinfomanagement.net/",
-        "https://www.gundelfingen.de/fileadmin/Dateien/Gundelfinger_Nachrichten/2026/GN-Seiten_2797.pdf"
+        "https://www.gundelfingen.de/fileadmin/Dateien/Gundelfinger_Nachrichten/2026/GN-Seiten_2797.pdf",
+        "https://www.gundelfingen.de/fileadmin/Dateien/Gundelfinger_Nachrichten/2026/GN-Seiten_2799.pdf"
       ],
       "lastScreeningBlockers": [],
       "systematicReviewPending": true,
@@ -6981,7 +6978,7 @@
       "source": "https://www.gemeinde-eschbach.de/gemeinde-wirtschaft/wirtschaft/gewerbepark-breisgau ; https://www.gewerbepark-breisgau.de/kontakt/",
       "notes": "Gewerbepark Breisgau ist ein sehr starkes Industrieumfeld; direkter RZ-Fund auf offizieller Seite offen",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.gemeinde-eschbach.de/",
         "https://www.gemeinde-eschbach.de/freizeit-erlebnis/impressum-service/inhalt",
@@ -7032,7 +7029,7 @@
         }
       ],
       "systematicReviewPending": true,
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.heitersheim.de/",
         "https://heitersheim.ris-portal.de/",
@@ -7083,7 +7080,7 @@
       "source": "https://www.merzhausen.de/unsere-gemeinde/projekte/abgeschlossene-projekte/bebauungsplaene-abgeschlossen ; https://www.merzhausen.de/rathaus-service/bauen/buergergis",
       "notes": "Bestandsgewerbe Sauermatte wird geordnet und verdichtet; keine freie RZ-Flaeche erkennbar",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.merzhausen.de/",
         "https://www.merzhausen.de/rathaus-service/gemeinderat-politik/mitglieder",
@@ -7161,7 +7158,7 @@
       "notes": "Datenkorrektur: vorherige Coverage-Quelle zeigte irrtümlich auf Bernau. Frohmatten II/Industriegebiet-Süd bleiben als planungsseitig gut dokumentierte Gewerbe-/Industriekulisse wertvoll, aber ohne RZ-Nachweis.",
       "nextAction": "Nur bei konkretem Eigentümer-/Restflächen- oder Netzsignal vertiefen; Schallkontingente, Geotechnik, Löschwasser, Entwässerung und Carrier/PoP-Nähe prüfen.",
       "lastCheckedAt": "2026-07-22",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.boetzingen.de/",
@@ -7214,7 +7211,7 @@
         }
       ],
       "systematicReviewPending": true,
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.eichstetten.de/",
         "https://www.eichstetten.de/rathaus-service-gemeinderat/impressum-service/impressum",
@@ -7244,7 +7241,7 @@
       "source": "https://www.gottenheim.de/Rathaus/Planung/Naegelsee/ ; https://www.gottenheim.de/Gewerbe/",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.gottenheim.de/",
@@ -7302,7 +7299,7 @@
       "source": "https://www.umkirch.de/resources/01%20Website/Unterseiten/%C3%96ffentliche%20Bekanntmachungen/01-FNP%20March-Umkirch-9.%20%C3%84nd.%20Wiesenstra%C3%9Fe-Begr%C3%BCndung-Fassung%20fr%C3%BChzeitige%20Beteiligungen-240916.pdf ; https://de.wikipedia.org/wiki/March_%28Breisgau%29",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.march.de/",
@@ -7341,7 +7338,7 @@
       "source": "https://www.umkirch.de/resources/02%20Datenobjekte/Mitteilungen/2024/2024-09-02-Inkraftreten-Bebauungsplan-und-der-%C3%B6rtlichen-Bauvorschriften-Heger-Areal-e-sign.pdf ; https://www.vodafone.de/business/festnetz-internet/glasfaser-in-umkirch-freiburg/",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.umkirch.de/",
@@ -7429,7 +7426,7 @@
       "source": "https://www.gemeinde-glottertal.de/",
       "notes": "Falschen beziehungsweise ungeeigneten früheren Gemeindequellpfad korrigiert. Kein neuer bestätigter Rechenzentrumsstandort.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.gemeinde-glottertal.de/",
@@ -7440,11 +7437,23 @@
         "https://www.gemeinde-glottertal.de/de/amtsblatt/",
         "https://www.gemeinde-glottertal.de/de/amtsblatt/newsletter.php",
         "https://glottertal.ratsinfomanagement.net/",
-        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Homepage_Bebauungsplan_Areal_Gschwandersage+-+Erneute+Offenlage.pdf&m=1245&i=0&fl=52508285&d=12d",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+Offentl.Bekanntmachung_Inkrafttreten_BBP_Areal-Gschwan.pdf&m=1269&i=0&fl=53600796&d=f25",
         "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=BPL+Gewerbegebiet+Engematte_Gemarkung+Fohrental.pdf&m=424&i=3&fl=51410867&d=534",
-        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=02.2_Umweltbericht_mit_Anlagen_EW_2025-03-20.pdf&m=1111&i=4&fl=52689057&d=ea2",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+01.Cover%2BSatzung+-+16.12.2026+-++-+Beha%2C+Vera+-+.pdf&m=1269&i=2&fl=53600796&d=1d5",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+03.Zeichnerischer-Teil+-+16.12.2026+-++-+Beha%2C+Vera+-+.pdf&m=1269&i=3&fl=53600796&d=730",
+        "https://glottertal.ratsinfomanagement.net",
         "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=AL5_Umweltbericht+mit+integriertem+GOP.pdf&m=1245&i=5&fl=52508285&d=261",
-        "https://glottertal.ratsinfomanagement.net"
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+04.Bebauungsvorschriften+-+16.12.2026+-++-+Beha%2C+Vera+.pdf&m=1269&i=4&fl=53600796&d=fe6",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+05.Begrundung+-+16.12.2026+-++-+Beha%2C+Vera+-+.pdf&m=1269&i=5&fl=53600796&d=297",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+06.0.Umweltbericht+mit+integriertem+GOP+-+19.07.2026+-.pdf&m=1269&i=6&fl=53600796&d=261",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+06.1.Bestandsplan+-+19.07.2026+-++-+Beha%2C+Vera+-+.pdf&m=1269&i=7&fl=53600796&d=02f",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+06.2.Artenschutzgutachten+-+19.07.2026+-++-+Beha%2C+Vera.pdf&m=1269&i=8&fl=53600796&d=507",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+06.3.+Massnahmenplan+-+19.07.2026+-++-+Beha%2C+Vera+-+.pdf&m=1269&i=9&fl=53600796&d=c7a",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+07.Entwasserungskonzept+-+19.07.2026+-++-+Beha%2C+Vera+-.pdf&m=1269&i=10&fl=53600796&d=e30",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+08.Schalltechnische+Untersuchung+-+19.07.2026+-++-+Beh.pdf&m=1269&i=11&fl=53600796&d=198",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+09.Orientierende+Altlasten-Untersuchung+-+19.07.2026+-.pdf&m=1269&i=12&fl=53600796&d=707",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+11.Abwagung+Fruhzeitige+%2826-02-11%29+-+04.08.2026+-++-+B.pdf&m=1269&i=13&fl=53600796&d=8dc",
+        "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=621.49+-+Bebauungsplan+Areal+Gschwandersage+-+10.Abwagung+Offenlage+-+19.07.2026+-++-+Beha%2C+Vera+-+.pdf&m=1269&i=14&fl=53600796&d=4c2"
       ],
       "lastScreeningBlockers": [
         "403 Client Error: Forbidden for url: https://glottertal.ratsinfomanagement.net/"
@@ -7514,7 +7523,7 @@
       "source": "https://www.schallstadt.de/",
       "notes": "Schallstadt zeigt verkehrliche Lage an B3/Rheintalbahn sowie ein kaltes Nahwaermenetz als Infrastrukturhinweis; heute dennoch kein direkter Rechenzentrumsfund auf dem Gemeindepfad.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.schallstadt.de/",
         "https://www.schallstadt.de/de/Rathaus/Ratsinformationssystem",
@@ -7579,7 +7588,7 @@
       "source": "https://www.staufen.de/wirtschaft/gewerbegebiet ; https://www.staufen.de/301478",
       "notes": "Gaisgraben mit ca. 18 ha und Glasfasergebiet, aber kein offizieller RZ-Fund",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.staufen.de/",
         "https://www.staufen.de/service+_+verwaltung/gemeinderat/ratsinformationssystem",
@@ -7622,7 +7631,7 @@
       "source": "https://www.titisee-neustadt.de/startseite",
       "notes": "Titisee-Neustadt verlinkt auf offizieller Seite Bebauungs- und Flaechennutzungsplaene, aktuelle Planverfahren, Grundstuecke, Breitbandinformationen, kommunale Waermeplanung und das Gewerbegebiet Schlossaecker; heute kein direkter RZ-Fund.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.titisee-neustadt.de/",
         "https://www.titisee-neustadt.de/rathaus-service/gemeinderat/ratsinformationssystem",
@@ -7666,7 +7675,7 @@
       "source": "https://www.murg.de/",
       "notes": "Offizielle Hochrhein-Gemeindeseite geoeffnet; heute kein direkter Rechenzentrumsfund auf dem frei sichtbaren Einstiegspfad.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.neuenburg.de/",
         "https://www.neuenburg.de/Startseite/rathaus+_+politik/ratsinformationssystem.html",
@@ -7698,7 +7707,7 @@
       "source": "https://www.vogtsburg.de/",
       "notes": "Vogtsburg fuehrt offiziell Wirtschaft mit Standortprofil und Solarpark, dazu Bebauungsplaene, Flaechennutzungsplaene, BuergerGIS, Breitbandversorgung und Ratsinfosystem; kein direkter RZ-Fund, aber ein belastbarer Kaiserstuhl-Suchpfad.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.vogtsburg.de/",
         "https://www.vogtsburg.de/de-de/buergerservice-aktuelles/buergergis-der-stadt-vogtsburg",
@@ -7723,7 +7732,7 @@
       "source": "https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4 ; https://www.denzlingen.de/de/aktuelles/show.php?id=1877",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.denzlingen.de/",
@@ -7743,10 +7752,12 @@
         "https://www.denzlingen.de/p/wirtschaftsfoerderung",
         "https://www.denzlingen.de/de/bekanntmachungen/?file=492&id=308",
         "https://www.denzlingen.de/de/bekanntmachungen/?file=493&id=308",
-        "https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen",
-        "https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/",
         "https://rpf.baden-wuerttemberg.de/fileadmin/RP-Internet/Freiburg/Abteilung_2/Referat_24/110kV-Denzlingen/PFB_anonymisiert.pdf",
-        "https://rpf.baden-wuerttemberg.de/fileadmin/RP-Internet/Freiburg/Abteilung_2/Referat_24/110kV-Denzlingen/Bekanntmachung.pdf"
+        "https://www.denzlingen.de/p/gewerbegrundstuecke",
+        "https://www.denzlingen.de/de/aktuelles/",
+        "https://www.baupilot.com/denzlingen",
+        "https://www.denzlingen.de/de/aktuelles/show.php?id=2029",
+        "https://www.denzlingen.de/de/aktuelles/show.php?file=262&id=2029"
       ],
       "lastScreeningBlockers": [],
       "systematicReviewPending": true,
@@ -7764,7 +7775,7 @@
       "source": "https://www.reute.de/bauen-wohnen/baugebiete/bebauungsplaene",
       "notes": "2026-06-20 revalidiert: offizielle Buendelung aus Gewerbebauplaetzen, Bebauungsplaenen, FNP, Energiemonitor und Waermeplanung sichtbar; kein direkter RZ-Fund, aber plausibler Micro-DC-Suchpunkt im Denzlingen-Teningen-Korridor.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.reute.de/",
@@ -7799,7 +7810,7 @@
       "notes": "Datenkorrektur: vorherige Coverage-Quelle zeigte irrtümlich auf Häusern. Langacker II bleibt als kleine Gewerbeflächen-/Micro-DC-Potenzialfläche im Denzlingen-Reute-Vörstetten-Korridor relevant; Original-PDFs lokal gesichert.",
       "nextAction": "Bei konkreter Flächenverfügbarkeit Netzanschluss, Carrier-Redundanz, Schall, Löschwasser, Entwässerung und Wärmeabnehmer objektscharf prüfen.",
       "lastCheckedAt": "2026-07-22",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.voerstetten.de/",
@@ -7866,7 +7877,7 @@
       "source": "https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.emmendingen.de/",
@@ -7905,7 +7916,7 @@
       "source": "https://www.freiamt.de/buerger/de/startseite",
       "notes": "Gemeinde fuehrt Offenlagen, Bebauungsplaene, Mitteilungsblatt, Netzmonitor und Gewerbe; heute kein direkter RZ-Hinweis.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.freiamt.de/buerger/de/startseite",
         "https://www.freiamt.de/buerger/de/rathaus-service/gemeinderat/rats-und-buergerinformationssystem",
@@ -7918,7 +7929,7 @@
         "https://www.freiamt.de/rathaus-service/gemeinderat/mitglieder",
         "https://www.freiamt.de/rathaus-service/ortsrecht/bebauungsplaene",
         "https://www.freiamt.de/rathaus-service/aktuelles-presse/mitteilungsblatt",
-        "https://www.freiamt.de/fileadmin/Dateien/Webseite/Dateien/Mitteilungsblatt/2026/Mitteilungsblatt_48_26.pdf"
+        "https://www.freiamt.de/fileadmin/Dateien/Webseite/Dateien/Mitteilungsblatt/2026/Mitteilungsblatt_51_26.pdf"
       ],
       "lastScreeningNote": "Quellenpfade und ausgewählte Originaldokumente; vollständige Aktenprüfung und technische Grundstückseignung offen.",
       "lastScreeningStatus": "Teilprüfung; Aktenprüfung offen",
@@ -7934,7 +7945,7 @@
       "source": "https://www.malterdingen.de/",
       "notes": "Gemeindeseite fuehrt Oeffentliche Bekanntmachungen, Buergerinformationsportal, Energiemonitor Netze BW, aktuelle Offenlagen, Bebauungsplaene und Wirtschaftsfoerderung; heute kein direkter RZ-Fund.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.malterdingen.de/",
         "https://www.malterdingen.de/rathaus-service/gemeinderat/mitglieder",
@@ -7966,7 +7977,7 @@
       "source": "https://www.sexau.de/",
       "notes": "Falschen beziehungsweise ungeeigneten früheren Gemeindequellpfad korrigiert. Kein neuer bestätigter Rechenzentrumsstandort.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.sexau.de/",
@@ -7978,7 +7989,7 @@
         "https://www.sexau.de/rathaus-service/buergerservice/amtsblatt-sexauer-bote",
         "https://www.sexau.de/leben-wohnen/bauen/kommunale-waermeplanung",
         "https://www.sexau.de/freizeit-erlebnis/veranstaltungskalender/32/gemeinderatsitzung",
-        "https://www.sexau.de/rathaus-service/neuigkeiten/aktuelles/129/oeffentliche-bekanntmachung-der-tierseuchenkasse-bw",
+        "https://www.sexau.de/rathaus-service/neuigkeiten/oeffentliche-bekanntmachungen/seite-1/suche",
         "https://www.sexau.de/fileadmin/Website/Dateien/Bebauungspl%C3%A4ne/Am_Erlengraben_Feuerwehr/6_-_Umweltbericht__13.07.2026_.pdf",
         "https://www.sexau.de/fileadmin/Website/Dateien/Bebauungspl%C3%A4ne/Am_Erlengraben_Feuerwehr/6_-_26-09-24_Umweltbericht__26-09-24_.pdf"
       ],
@@ -7999,7 +8010,7 @@
       "source": "https://www.teningen.de/leben-und-wohnen/bauen/bauleitplanung",
       "notes": "2026-06-20 revalidiert: offizielle Waermeplanung mit Fachgutachten, Gewerbeflaechenpipeline und tiefer Bauleitplanpfad sichtbar; kein neuer direkter RZ-Fund, aber Kandidatur fuer Edge-/Container-RZ verstaerkt.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.teningen.de/",
@@ -8014,6 +8025,7 @@
         "http://www.ratsinfo-teningen.de/buergerinfo/infobi.php",
         "https://www.teningen.de/,(anker1535570)/rathaus-und-service/aktuelles/oeffentliche+bekanntmachungen",
         "https://www.teningen.de/auth/index.html?secure=true&url=%2Fleben-und-wohnen%2Fgewerbe%2Fgewerbegebiet",
+        "https://www.teningen.de/site/Teningen-2020/get/documents_E1215591022/teningen/Dateien/Amtsblatt/2026/KW51-16-12-2026.pdf",
         "https://www.teningen.de/site/Teningen-2020/get/documents_E455631729/teningen/Dateien/Amtsblatt/2026/KW49-02-12-2026.pdf",
         "https://www.teningen.de/site/Teningen-2020/get/documents_E532068858/teningen/Dateien/Amtsblatt/2026/KW50-09-12-2026.pdf"
       ],
@@ -8033,7 +8045,7 @@
       "source": "https://www.stadt-herbolzheim.de/startseite",
       "notes": "Offizielle Stadtseite im A5-Korridor erneut geoeffnet; wirtschaftlicher Standortpfad bleibt sichtbar, heute aber ohne direkten RZ-Fund.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.stadt-herbolzheim.de/startseite",
         "https://www.stadt-herbolzheim.de/verwaltung-buergerservice/gemeinderat-politik/gemeinderat",
@@ -8047,7 +8059,8 @@
         "https://www.stadt-herbolzheim.de/verwaltung-buergerservice/gemeinderat-politik/kommunalwahlen-2024",
         "https://www.stadt-herbolzheim.de/verwaltung-buergerservice/oeffentliche-bekanntmachungen",
         "https://www.stadt-herbolzheim.de/wirtschaft-handel/gewerbeflaechen",
-        "https://www.stadt-herbolzheim.de/fileadmin/Dateien/01Website_2020/Dateien/Verwaltung_Buergerservice/OEffentliche_Bekanntmachungen/%C3%96B_2026/1._%C3%84nderung_der_Polizeiverordnung_Herbolzheim2026_10_15_Original_-_06.10.2026-signed.pdf",
+        "https://www.stadt-herbolzheim.de/fileadmin/Dateien/01Website_2020/Dateien/Verwaltung_Buergerservice/OEffentliche_Bekanntmachungen/%C3%96B_2026/1._%C3%84nderung_der_Polizeiverordnung_Herbolzheim2026_10_15_Origina_Erg%C3%A4nzung_-_06.10.2026-signed.pdf",
+        "https://www.stadt-herbolzheim.de/fileadmin/Dateien/01Website_2020/Dateien/Verwaltung_Buergerservice/OEffentliche_Bekanntmachungen/%C3%96B_2026/%C3%96B_TO_Gemeinderat_20261217-signed.pdf",
         "https://www.stadt-herbolzheim.de/verwaltung-buergerservice/gemeinderat-politik/ratsinformationssystem"
       ],
       "lastScreeningNote": "Quellenpfade und ausgewählte Originaldokumente; vollständige Aktenprüfung und technische Grundstückseignung offen.",
@@ -8064,7 +8077,7 @@
       "source": "https://www.kenzingen.de/",
       "notes": "Offizieller Stadtpfad laut kommunalem Webauftritt heute als Einstieg in Bauen, Wirtschaft und Verwaltung geprueft; A5-/Elz-Korridor bleibt verkehrlich interessant, aber ohne direkten RZ-, Carrier- oder Sondergebiets-Fund auf dem Einstiegspfad.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.kenzingen.de/",
         "https://www.kenzingen.de/kenzingen/ratsmitglieder/",
@@ -8115,7 +8128,7 @@
       "sourceIdentityVerifiedAt": "2026-11-05",
       "sourceIdentityEvidence": "https://www.landkreis-emmendingen.de/landkreis-politik/der-landkreis-seine-gemeinden",
       "sourceDirectAccessStatus": "Amtliche Gemeindeseite direkt gesichert",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.rheinhausen.de/pb/131800.html",
         "https://www.rheinhausen.de/pb/131956.html",
@@ -8164,7 +8177,7 @@
       "sourceIdentityVerifiedAt": "2026-11-05",
       "sourceIdentityEvidence": "https://www.landkreis-emmendingen.de/landkreis-politik/der-landkreis-seine-gemeinden",
       "sourceDirectAccessStatus": "Amtliche Gemeindeseite direkt gesichert",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.weisweil.de/",
         "https://www.weisweil.de/sitzungsprotokolle/",
@@ -8194,7 +8207,7 @@
       "source": "https://www.bahlingen.de/startseite",
       "notes": "Gemeinde fuehrt Gewerbebauplaetze, Glasfaserbau im Gewerbegebiet, Bauleitplanung und Bekanntmachungen; heute kein direkter RZ-Fund.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.bahlingen.de/startseite",
         "https://www.bahlingen.de/rathaus-service/gemeinderat/gemeinderat",
@@ -8223,7 +8236,7 @@
       "source": "https://www.endingen.de/startseite",
       "notes": "Offizielle Stadtseite mit Bauen, BuergerGIS, Hochwasserschutz, Sanierung und Bekanntmachungen geprueft; kein direkter RZ-Hinweis.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.endingen.de/startseite",
         "https://endingen.ratsinfomanagement.net/startseite",
@@ -8269,7 +8282,7 @@
       "sourceIdentityVerifiedAt": "2026-11-05",
       "sourceIdentityEvidence": "https://www.landkreis-emmendingen.de/landkreis-politik/der-landkreis-seine-gemeinden",
       "sourceDirectAccessStatus": "403; Identität über amtliche Kreisübersicht belegt",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.forchheim-am-kaiserstuhl.de/de",
         "https://www.forchheim-am-kaiserstuhl.de/de/rathaus-und-b%C3%BCrgerservice/Gemeinderat-Forchheim",
@@ -8292,7 +8305,7 @@
       "source": "https://www.gemeinde-riegel.de/",
       "notes": "Riegel bleibt wegen A5, Bahnanschluss und bestehender Industrie-/Logistikspur interessant; auf dem heute geprueften Einstiegspfad jedoch kein direkter Rechenzentrums- oder Carrier-Fund.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.gemeinde-riegel.de/",
         "https://www.gemeinde-riegel.de/de/Rathaus-Service/Gemeinderat",
@@ -8321,7 +8334,7 @@
       "source": "https://www.gemeinde-sasbach.de/startseite",
       "notes": "Einstiegsquelle am 10.11.2026 aktualisiert, Vorfassung erhalten. Nicht mit Sasbach im Ortenaukreis gleichsetzen; GE Nord Entwurfsstand, kein freies Angebot.",
       "nextAction": "Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.gemeinde-sasbach.de/",
         "https://www.sasbach-am-kaiserstuhl.de/",
@@ -8338,7 +8351,7 @@
         "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen",
         "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/85/bebauungsplan-gewerbegebiet-nord",
         "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gemeindeblatt/Gemeindeblatt_2026/50_2026.pdf",
-        "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gemeinderatsitzungen/Bekanntmachung_-_GR_16.12.2026.pdf",
+        "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Gemeindeblatt/Gemeindeblatt_2026/49_2026.pdf",
         "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/Ver%C3%B6ffentlichung_GE_Nord_-_signiert.pdf",
         "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/09_GE_Nord_%C3%9Cbersichtsplan_M5000_2026-11-02_-_signiert.pdf",
         "https://www.gemeinde-sasbach.de/fileadmin/Website/Dateien/Bekanntmachungen/01_GE_Nord_Satzung.pdf",
@@ -8430,7 +8443,7 @@
       "sourceIdentityVerifiedAt": "2026-11-05",
       "sourceIdentityEvidence": "https://www.landkreis-emmendingen.de/landkreis-politik/der-landkreis-seine-gemeinden",
       "sourceDirectAccessStatus": "Amtliche Gemeindeseite direkt gesichert",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.wyhl.de/",
         "https://www.wyhl.de/seite/493022/gemeinderat.html",
@@ -8480,7 +8493,7 @@
       "source": "https://www.stadt-waldkirch.de/start/bauen%2B_%2Bmobilitaet/plaene.html ; https://www.wagner-it.de/waldkirch/bp/pdf/waldkirch/BPlan_Gewerbegebiet_Inried_Bebauungsvorschriften.pdf",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.stadt-waldkirch.de/",
@@ -8770,19 +8783,19 @@
       "source": "https://www.lahr.de/bebauungsplan-gewerbegebiet-rheinstrasse-sued-dritte-aenderung.247816.htm ; https://www.lahr.de/telekommunikation.11687.htm",
       "notes": "2026-06-20 revalidiert auf offiziellem Kommunalpfad; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningSources": [
         "https://www.lahr.de/",
         "https://www.lahr.de/uebersicht-ratsinfosystem.286283.htm",
         "https://lahr.ratsinfomanagement.net/gremien",
-        "https://www.lahr.de/oeffentlichkeitsbeteiligung-bebauungsplaene.229874.htm?target_language=id",
         "https://www.lahr.de/oeffentlichkeitsbeteiligung-bebauungsplaene.229874.htm?target_language=ar",
+        "https://www.lahr.de/oeffentlichkeitsbeteiligung-bebauungsplaene.229874.htm?target_language=bg",
         "https://www.lahr.de/oeffentliche-bekanntmachungen.221113.htm?target_language=ar",
         "https://www.lahr.de/oeffentlichkeitsbeteiligung-bebauungsplaene.229874.htm",
         "https://www.lahr.de/kommunale-waermeplanung.148751.htm?target_language=id",
         "https://www.lahr.de/oeffentliche-einrichtungen-wirtschaftsfoerderung.3415.htm",
         "https://lahr.ratsinfomanagement.net/fraktionen",
-        "https://www.lahr.de/oeffentlichkeitsbeteiligung-bebauungsplaene.229874.htm?target_language=bg",
+        "https://www.lahr.de/oeffentlichkeitsbeteiligung-bebauungsplaene.229874.htm?target_language=id",
         "https://www.lahr.de/oeffentliche-bekanntmachungen.221113.htm",
         "https://www.lahr.de/kommunale-waermeplanung.148751.htm"
       ],
@@ -8880,7 +8893,7 @@
       "source": "https://www.offenburg.de/",
       "notes": "Falschen beziehungsweise ungeeigneten früheren Gemeindequellpfad korrigiert. Kein neuer bestätigter Rechenzentrumsstandort.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.offenburg.de/",
@@ -8893,9 +8906,8 @@
         "https://offenburg.de/de/arbeit-und-wirtschaft/wirtschaft/daten-fakten/wirtschaftsstandort-offenburg/",
         "https://www.offenburg.de/de/arbeit-und-wirtschaft/wirtschaft/daten-fakten/wirtschaftsstandort-offenburg/",
         "https://ortenau2030.de/baufortschritte/",
-        "https://www.offenburg.de/de/gemeinderat-und-stadtverwaltung/bekanntmachungen/ergaenzende-bekanntmachungen-nach-dem-baugb/",
-        "https://www.offenburg.de/de/bauen-und-umwelt/planen/stadtplanung/flaechennutzungsplan/allgemeine-informationen-zum-flaechennutzungsplan/",
-        "https://www.offenburg.de/de/arbeit-und-wirtschaft/ausschreibungen-oeffentliche-bekanntmachungen-vermietungen/",
+        "https://offenburg.de/de/gemeinderat-und-stadtverwaltung/bekanntmachungen/",
+        "https://offenburg.de/de/bauen-und-umwelt/planen/stadtplanung/flaechennutzungsplan/allgemeine-informationen-zum-flaechennutzungsplan/",
         "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=7373&lang=de_de&readid=maincontent&url=http%3A%2F%2Foffenburg.de%2Fde%2Farbeit-und-wirtschaft%2Fwirtschaft%2Fdaten-fakten%2Fwirtschaftsstandort-offenburg%2F",
         "https://www.offenburg.de/media/download/integration/106834/2026-12-11_flurbereinigung_hohberg_schutterwald-db-.pdf",
         "http://www.offenburg.de/ratsinformation"
@@ -9052,7 +9064,7 @@
       "source": "https://www.appenweier.de/de/aktuelles/meldungen/2021/glasfaser.php ; https://appenweier.de/wMedia/docs/wirtschaft-bauen/bebauungsplaene/appenweier/Im-See-Sued/Begruendung.pdf",
       "notes": "2026-06-20 revalidiert: Wirtschaft & Bauen mit Bebauungsplaenen, FNP, RIS und Starkregenmanagement weiterhin offen; kein neuer direkter RZ-Fund.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Gemeindeseite, Ratsinformationssystem, BebauungsplÃ¤ne/FNP, GewerbeflÃ¤chen, Netzbetreiber und Glasfaser prÃ¼fen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.appenweier.de/",
@@ -9110,7 +9122,7 @@
       "source": "https://www.datacenters.com/exa-infrastructure-exa-edge-dc-kehl ; https://www.kehl.de/leben%2Bin%2Bkehl/stadtplanung/stadtentwicklungsprojekte/breitbandausbau",
       "notes": "2026-06-20 revalidiert: offizieller Stadtplanungs- und Wirtschaftspfad weiter offen; bestehender Edge-Standort bleibt der wichtigste direkte RZ-Anker im Ortenaukorridor.",
       "nextAction": "PrioritÃ¤t Raum Freiburg/BW: Detailquellen, Betreiberangaben, Strom-/Glasfaser- und Bauleitplanungsdaten vertiefen.",
-      "lastScreenedAt": "2026-12-16",
+      "lastScreenedAt": "2026-12-17",
       "lastScreeningScope": "Einstiegsscreening; Ratsvorlagen/Planakten nicht vollständig geprüft",
       "lastScreeningSources": [
         "https://www.kehl.de/",
@@ -9122,9 +9134,7 @@
         "https://www.kehl.de/auth/index.html?secure=true&url=%2Fservice-seiten%2Foeffentliche+bekanntmachungen",
         "https://www.kehl.de/art+week",
         "https://sessionnet.owl-it.de/kehl/bi/",
-        "https://www.kehl.de/leben+in+kehl/stadtplanung/aktuelle+bauleitplanung",
-        "https://www.kehl.de/site/Kehl/get/documents_E-1759852164/kehl/Dateien/Dokumente/Kehl/Amtliche%20Bekanntmachungen/%C3%96ffentliche%20Bekanntmachung%20der%20Verbandsversammlung%20des%20Zweckverbands%20Hochwasserschutz%20Hanauerland%20am%2004.12.2026.pdf",
-        "https://www.kehl.de/site/Kehl/get/documents_E546364925/kehl/Dateien/Dokumente/Kehl/Amtliche%20Bekanntmachungen/%C3%96ffentliche%20Bekanntmachung%20Auslage%20Jahresabschluss%20ZV%20ba.sic%202025.pdf"
+        "https://www.kehl.de/site/Kehl/get/documents_E-1759852164/kehl/Dateien/Dokumente/Kehl/Amtliche%20Bekanntmachungen/%C3%96ffentliche%20Bekanntmachung%20der%20Verbandsversammlung%20des%20Zweckverbands%20Hochwasserschutz%20Hanauerland%20am%2004.12.2026.pdf"
       ],
       "lastScreeningBlockers": [],
       "systematicReviewPending": true,
@@ -14205,7 +14215,7 @@
     "Hartheim",
     "Staufen"
   ],
-  "todayCheckedDate": "2026-12-16",
+  "todayCheckedDate": "2026-12-17",
   "priorityCorrections": [
     "BÃ¶tzingen",
     "VÃ¶rstetten"
