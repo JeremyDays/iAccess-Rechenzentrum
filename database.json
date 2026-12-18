@@ -171,15 +171,36 @@
     {
       "id": "id-0.9832216196828716",
       "created": "2026-06-02",
-      "updated": "2026-06-02",
-      "name": "Wasser und KÃ¼hlung",
+      "updated": "2026-12-18",
+      "name": "Wasser und Kühlung",
       "category": "Wasser",
-      "threshold": "stark abhÃ¤ngig von KÃ¼hlkonzept, PUE, AuÃŸentemperatur und Wiederverwendung",
+      "threshold": "Vorschlag für Standortvergleich: Jahres- und Monatsbedarf, Spitzenentnahme in m³/h, Wasserherkunft, Rückkühlverfahren, Versorgung bei Hitze und Trockenheit sowie notwendige Rechte gesondert bestätigen.",
       "importance": "hoch",
-      "notes": "Wasserbedarf entsteht besonders bei evaporativer KÃ¼hlung. Alternativen sind LuftkÃ¼hlung, indirekte freie KÃ¼hlung, FlÃ¼ssigkeitskÃ¼hlung und hybride Konzepte. Wasserrechte und kommunale Akzeptanz sind zu prÃ¼fen.",
-      "bwFit": "In wasserstresssensiblen Regionen ist wasserarme KÃ¼hlung ein Vorteil. Kommunale WasserverfÃ¼gbarkeit und GewÃ¤ssernÃ¤he mÃ¼ssen mit Umweltbelangen abgeglichen werden.",
-      "tags": "KÃ¼hlung, Wasserrecht, PUE",
-      "source": "Initiale Wissensbasis"
+      "notes": "Ein geschlossener Flüssigkeitskreislauf an der Informationstechnik beschreibt noch nicht die äußere Wärmeabgabe. Rückkühlung, Verdunstung und Nachspeisung getrennt bilanzieren. Wasserentnahme und tatsächlich verbrauchtes Wasser unterscheiden. Registermittelwerte und ausländische Modellwerte sind keine Vorgabe für einen konkreten Standort.",
+      "bwFit": "Eigene Bewertung: Für kleine modulare Rechenzentren Wasserverfügbarkeit, zulässige Entnahme, Sommer-Spitzen und Ausweichbetrieb mit dem konkreten Kühlkonzept prüfen. Trocken- und Hybridkonzepte anhand derselben Betriebsbedingungen vergleichen; kein Wasserbedarf ohne Eingangsgrößen geschätzt.",
+      "tags": "Vorschlag, Kühlung, Wasser, saisonale Spitzen, Wasserrecht, Modellgrenzen",
+      "source": "Öko-Institut Consult, 02.11.2026; Han et al., Vorabveröffentlichung 07.12.2026",
+      "revisionHistory": [
+        {
+          "date": "2026-12-18",
+          "reason": "Wasserbewertung anhand zweier Originalstudien präzisiert; eigene Standort-Prüfvorschläge von Studienergebnissen und verbindlichen Anforderungen getrennt.",
+          "previousRecord": {
+            "id": "id-0.9832216196828716",
+            "created": "2026-06-02",
+            "updated": "2026-06-02",
+            "name": "Wasser und KÃ¼hlung",
+            "category": "Wasser",
+            "threshold": "stark abhÃ¤ngig von KÃ¼hlkonzept, PUE, AuÃŸentemperatur und Wiederverwendung",
+            "importance": "hoch",
+            "notes": "Wasserbedarf entsteht besonders bei evaporativer KÃ¼hlung. Alternativen sind LuftkÃ¼hlung, indirekte freie KÃ¼hlung, FlÃ¼ssigkeitskÃ¼hlung und hybride Konzepte. Wasserrechte und kommunale Akzeptanz sind zu prÃ¼fen.",
+            "bwFit": "In wasserstresssensiblen Regionen ist wasserarme KÃ¼hlung ein Vorteil. Kommunale WasserverfÃ¼gbarkeit und GewÃ¤ssernÃ¤he mÃ¼ssen mit Umweltbelangen abgeglichen werden.",
+            "tags": "KÃ¼hlung, Wasserrecht, PUE",
+            "source": "Initiale Wissensbasis"
+          }
+        }
+      ],
+      "sourceUrl": "https://www.oeko.de/fileadmin/oekodoc/Kurzstudie_Wasserverbrauch-deutsche-Rechenzentren.pdf",
+      "additionalSourceUrl": "https://arxiv.org/pdf/2612.11647"
     },
     {
       "id": "id-0.6167552399113349",
@@ -7030,6 +7051,40 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/www.gemeinde-glottertal.de/dc240f76cc24a422.pdf",
       "tags": "Glottertal, Gschwandersäge, amtliches Original, Stand und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-18-pdf-01",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "municipality": "Deutschland / überregional",
+      "documentTitle": "Öko-Institut Consult: Wasserverbrauch von Rechenzentren in Deutschland, Stand 02.11.2026",
+      "documentType": "Kurzstudie / Modell- und Datenbewertung",
+      "pages": "8",
+      "keyFacts": "8 Dateiseiten textlich ausgelesen; Seiten 5 und 7 visuell geprüft. Technische Kurzstudie von Jens Gröger und Felix Behrens im Auftrag von Greenpeace. Methodik verwendet 139 nach Plausibilitätsbereinigung verbleibende Datensätze aus 319 veröffentlichten Registermeldungen und eine externe Strombedarfs-Hochrechnung.",
+      "technicalFacts": "Nationaler modellgestützter Hochrechnungsansatz, keine vollständige Messung aller deutschen Rechenzentren und keine Wasserzusage für Baden-Württemberg. Greenpeace-Forderungen im Vorspann nicht als geltende Genehmigungspflichten übernommen. Jahreskennzahlen und Szenarien nicht unmittelbar auf kleine Container-Rechenzentren übertragen.",
+      "planningFacts": "Eigene Bewertung: Standort- und kühlkonzeptspezifische Wasserbilanz mit saisonalen Spitzen prüfen. Wasserkreislauf innerhalb der Anlage, äußere Rückkühlung, Entnahme und Verbrauch getrennt erfassen. Keine neue freie Fläche, Wasserentnahmeerlaubnis oder fachliche Projektfreigabe.",
+      "sourceUrl": "https://www.oeko.de/fileadmin/oekodoc/Kurzstudie_Wasserverbrauch-deutsche-Rechenzentren.pdf",
+      "sourcePageUrl": "https://www.oeko.de/publikation/wasserverbrauch-von-rechenzentren-in-deutschland/",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.oeko.de/08bc204cfb87af3b.pdf",
+      "tags": "Wasser, Kühlung, Datenqualität, Modellgrenzen, keine Standortzusage"
+    },
+    {
+      "id": "id-2026-12-18-pdf-02",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "municipality": "USA / methodischer Kontext",
+      "documentTitle": "Every Liter Has a ZIP Code: räumliche und saisonale Wasseranalyse amerikanischer Rechenzentren, Vorabveröffentlichung 07.12.2026",
+      "documentType": "Wissenschaftliche Vorabveröffentlichung / Modellstudie",
+      "pages": "34",
+      "keyFacts": "34 Dateiseiten textlich ausgelesen; Seiten 1 und 22 visuell geprüft. Autoren Yuelin Han, Zhifeng Wu, Adam Wierman und Shaolei Ren. Modellierung für 1.451 Rechenzentren in den zusammenhängenden USA mit Bezugsjahr 2024; Wasserverbrauch am Standort und bei der Stromerzeugung getrennt.",
+      "technicalFacts": "Vorabveröffentlichung auf arXiv, kein in dieser Quelle nachgewiesener begutachteter Zeitschriftenbeitrag. Abschnitt Limitations nennt Datenlücken und vereinfachende Annahmen, unter anderem durchschnittlich 50 % Auslastung und Zuweisung jährlicher Werte auf Monate. Keine Messreihe jedes einzelnen Standorts und keine quantitative Übertragung auf Freiburg oder andere Standorte in Baden-Württemberg.",
+      "planningFacts": "Eigene Bewertung: Standort- und kühlkonzeptspezifische Wasserbilanz mit saisonalen Spitzen prüfen. Wasserkreislauf innerhalb der Anlage, äußere Rückkühlung, Entnahme und Verbrauch getrennt erfassen. Keine neue freie Fläche, Wasserentnahmeerlaubnis oder fachliche Projektfreigabe.",
+      "sourceUrl": "https://arxiv.org/pdf/2612.11647",
+      "sourcePageUrl": "https://arxiv.org/abs/2612.11647",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/arxiv.org/42601605f05fe7d6.pdf",
+      "tags": "Wasser, Kühlung, Datenqualität, Modellgrenzen, keine Standortzusage"
     }
   ],
   "media": [
@@ -9799,7 +9854,7 @@
       "publishedDate": "2026-07-28",
       "topic": "Kommunalrecherche Baden-Wuerttemberg",
       "publisher": "Kommunale Primaerquellen BW",
-      "sourceUrl": "https://www.bodelshausen.de/startseite; https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-945446277/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/Bekanntmachungstext_B-Plan_Solarpark-Bodelshausen%20%28002%29.pdf; https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-636830407/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/1_260520_Lageplan_BPlan_Solarpark-Bodelshausen_Entwurf.pdf; https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E1574663252/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/2_260520_Textteile_BPlan_Solarpark-Bodelshausen_Entwurf.pdf; https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-2051402251/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/3_260520_V-E-Plan_BPlan_Solarpark-Bodelshausen_Entwurf.pdf; https://www.moessingen.de/willkommen; https://www.ofterdingen.de/willkommen; https://www.hirrlingen.de/; https://www.rottenburg.de/; https://www.starzach.de/; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2019_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2020_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2021_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2022_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.dusslingen.de/; https://www.gomaringen.de/; https://www.nehren.de/de/startseite; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/Ubersichtsplan_Bebauungsplane_Nehren.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/1_Schriftlicher_Teil_BBP_BBP_1._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/2_Zeichnerische_Teil_BBP_1._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/3_Schriftliche_Teil_BBP_2._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.ammerbuch.de/startseite; https://www.dettenhausen.de/willkommen; https://www.kusterdingen.de/willkommen; https://www.albstadt.de/; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2026-06-06-abwasser-verband-zweckverband-oberes-eyachtal-veroeffentlichung-wirtschaftsplan-2026_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2026-02-28-amt-61-bebauungsplan-umfeld-riedschule-albstadt-onstmettingen-aufstellungsbeschluss-gem.-2-abs.-1-baugb_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2025-12-13-61-oeb-fnp-aenderung-an-der-orthalde-onstmettingen_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/08.11.2025-61-inkrafttreten-des-bebauungsplans-umspannwerke-ebingen_sig.pdf; https://www.bitz.de/; https://www.balingen.de/startseite; https://www.gemeinde-bisingen.de/; https://www.grosselfingen.de/startseite; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1457661389/24532989/BP-N%C3%B6rdlicher%20Ortseingang-%C3%B6ff%20Bekanntmachung-Satzung.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf; https://www.hechingen.de/willkommen; https://www.stadt-messstetten.de/; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://www.datacenter-insider.de/; https://www.cloudcomputing-insider.de/; https://www.datacenterdynamics.com/en/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/",
+      "sourceUrl": "https://www.bodelshausen.de/startseite; https://www.moessingen.de/willkommen; https://www.ofterdingen.de/willkommen; https://www.hirrlingen.de/; https://www.rottenburg.de/; https://www.starzach.de/; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2019_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2020_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2021_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2022_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.dusslingen.de/; https://www.gomaringen.de/; https://www.nehren.de/de/startseite; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/Ubersichtsplan_Bebauungsplane_Nehren.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/1_Schriftlicher_Teil_BBP_BBP_1._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/2_Zeichnerische_Teil_BBP_1._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/3_Schriftliche_Teil_BBP_2._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.ammerbuch.de/startseite; https://www.dettenhausen.de/willkommen; https://www.kusterdingen.de/willkommen; https://www.albstadt.de/; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2026-06-06-abwasser-verband-zweckverband-oberes-eyachtal-veroeffentlichung-wirtschaftsplan-2026_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2026-02-28-amt-61-bebauungsplan-umfeld-riedschule-albstadt-onstmettingen-aufstellungsbeschluss-gem.-2-abs.-1-baugb_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2025-12-13-61-oeb-fnp-aenderung-an-der-orthalde-onstmettingen_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/08.11.2025-61-inkrafttreten-des-bebauungsplans-umspannwerke-ebingen_sig.pdf; https://www.bitz.de/; https://www.balingen.de/startseite; https://www.gemeinde-bisingen.de/; https://www.grosselfingen.de/startseite; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1457661389/24532989/BP-N%C3%B6rdlicher%20Ortseingang-%C3%B6ff%20Bekanntmachung-Satzung.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf; https://www.hechingen.de/willkommen; https://www.stadt-messstetten.de/; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://www.datacenter-insider.de/; https://www.cloudcomputing-insider.de/; https://www.datacenterdynamics.com/en/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/",
       "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
       "summary": "Belastbar geprüft wurden Bodelshausen, Mössingen, Ofterdingen, Hirrlingen, Rottenburg am Neckar, Starzach, Dußlingen, Gomaringen, Nehren, Ammerbuch, Dettenhausen, Kusterdingen, Albstadt, Bitz, Balingen, Bisingen, Grosselfingen, Hechingen, Meßstetten ueber offizielle kommunale Startseiten und automatisch entdeckte Bau-/Gewerbe-/Breitband-/Rats-/Amtsblatt-/Energiepfade. Es ergab sich kein belastbarer neuer Treffer zu Rechenzentrum, Datacenter/Data Center oder Serverfarm. Jungingen wurde mehrfach versucht, blieb wegen HTTP 502 aber offen.",
       "relevance": "Mittlere Vorfilter bleiben nur bei konkretem Flaechen-/Netzanlass: Albstadt, Ammerbuch, Balingen, Bisingen, Bodelshausen, Dußlingen, Hechingen, Kusterdingen, Meßstetten, Mössingen, Rottenburg am Neckar. Der heutige Block zeigt einzelne Gewerbe-, Breitband- und Energieindikatoren, aber keinen harten iAccess-Kandidaten. Jungingen ist kein Negativfund, sondern ein technischer Retry.",
@@ -9814,7 +9869,68 @@
         "Glasfaser",
         "kein RZ-Fund"
       ],
-      "archiveNote": "Kommunale Quellen und gefundene planungs-/infrastrukturbezogene PDF-Hinweise wurden fuer lokale Archivierung und Linkpruefung in sourceUrl aufgenommen."
+      "archiveNote": "Kommunale Quellen und gefundene planungs-/infrastrukturbezogene PDF-Hinweise wurden fuer lokale Archivierung und Linkpruefung in sourceUrl aufgenommen.",
+      "inactiveSources": [
+        {
+          "url": "https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-2051402251/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/3_260520_V-E-Plan_BPlan_Solarpark-Bodelshausen_Entwurf.pdf",
+          "status": 404,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.bodelshausen.de/072828f97f121e5c.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        },
+        {
+          "url": "https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-636830407/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/1_260520_Lageplan_BPlan_Solarpark-Bodelshausen_Entwurf.pdf",
+          "status": 404,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.bodelshausen.de/d08283a3e85d984b.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        },
+        {
+          "url": "https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-945446277/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/Bekanntmachungstext_B-Plan_Solarpark-Bodelshausen%20%28002%29.pdf",
+          "status": 404,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.bodelshausen.de/84ae9a3d128e58a9.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        },
+        {
+          "url": "https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E1574663252/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/2_260520_Textteile_BPlan_Solarpark-Bodelshausen_Entwurf.pdf",
+          "status": 404,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.bodelshausen.de/642af81b9c273a45.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        }
+      ],
+      "updated": "2026-12-18",
+      "revisionHistory": [
+        {
+          "date": "2026-12-18",
+          "reason": "Nicht mehr erreichbare historische Nebenquellen aus aktiver Liste genommen; Daisendorfer Einstieg gegebenenfalls auf verifizierte Startseite korrigiert. Lokale Originale und vollständige Vorfassung erhalten.",
+          "previousRecord": {
+            "id": "id-2026-07-28-tuebingen-zollernalb-screening",
+            "date": "2026-07-28",
+            "publishedDate": "2026-07-28",
+            "topic": "Kommunalrecherche Baden-Wuerttemberg",
+            "publisher": "Kommunale Primaerquellen BW",
+            "sourceUrl": "https://www.bodelshausen.de/startseite; https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-945446277/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/Bekanntmachungstext_B-Plan_Solarpark-Bodelshausen%20%28002%29.pdf; https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-636830407/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/1_260520_Lageplan_BPlan_Solarpark-Bodelshausen_Entwurf.pdf; https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E1574663252/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/2_260520_Textteile_BPlan_Solarpark-Bodelshausen_Entwurf.pdf; https://www.bodelshausen.de/site/Bodelshausen-Internet-BFO/get/documents_E-2051402251/bodelshausen/Objekte_Bodelshausen/%C3%96ffentliche%20Bekanntmachungen/Bebauungsplan%20Solarpark/3_260520_V-E-Plan_BPlan_Solarpark-Bodelshausen_Entwurf.pdf; https://www.moessingen.de/willkommen; https://www.ofterdingen.de/willkommen; https://www.hirrlingen.de/; https://www.rottenburg.de/; https://www.starzach.de/; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2019_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2020_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2021_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2022_des_Abwasserzweckverbandes_B__rstingen.pdf; https://www.dusslingen.de/; https://www.gomaringen.de/; https://www.nehren.de/de/startseite; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/Ubersichtsplan_Bebauungsplane_Nehren.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/1_Schriftlicher_Teil_BBP_BBP_1._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/2_Zeichnerische_Teil_BBP_1._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.nehren.de/fileadmin/Dateien/Cross7/Root/de/Burger/Leben_%26_Wohnen/Bebauungsplane/3_Schriftliche_Teil_BBP_2._Anderung_Neufassung_Auchtert-%2CSchul-%2C_Luppach-%2C_Kappelstrasse-1693317388.pdf; https://www.ammerbuch.de/startseite; https://www.dettenhausen.de/willkommen; https://www.kusterdingen.de/willkommen; https://www.albstadt.de/; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2026-06-06-abwasser-verband-zweckverband-oberes-eyachtal-veroeffentlichung-wirtschaftsplan-2026_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2026-02-28-amt-61-bebauungsplan-umfeld-riedschule-albstadt-onstmettingen-aufstellungsbeschluss-gem.-2-abs.-1-baugb_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/2025-12-13-61-oeb-fnp-aenderung-an-der-orthalde-onstmettingen_sig.pdf; https://www.albstadt.de/uploads_new/Oeffentl_Bekanntmachungen/08.11.2025-61-inkrafttreten-des-bebauungsplans-umspannwerke-ebingen_sig.pdf; https://www.bitz.de/; https://www.balingen.de/startseite; https://www.gemeinde-bisingen.de/; https://www.grosselfingen.de/startseite; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1457661389/24532989/BP-N%C3%B6rdlicher%20Ortseingang-%C3%B6ff%20Bekanntmachung-Satzung.pdf; https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf; https://www.hechingen.de/willkommen; https://www.stadt-messstetten.de/; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://www.datacenter-insider.de/; https://www.cloudcomputing-insider.de/; https://www.datacenterdynamics.com/en/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.datacenterdynamics.com/en/news/plans-announced-for-hyperscale-data-center-in-philippsburg-germany/",
+            "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+            "summary": "Belastbar geprüft wurden Bodelshausen, Mössingen, Ofterdingen, Hirrlingen, Rottenburg am Neckar, Starzach, Dußlingen, Gomaringen, Nehren, Ammerbuch, Dettenhausen, Kusterdingen, Albstadt, Bitz, Balingen, Bisingen, Grosselfingen, Hechingen, Meßstetten ueber offizielle kommunale Startseiten und automatisch entdeckte Bau-/Gewerbe-/Breitband-/Rats-/Amtsblatt-/Energiepfade. Es ergab sich kein belastbarer neuer Treffer zu Rechenzentrum, Datacenter/Data Center oder Serverfarm. Jungingen wurde mehrfach versucht, blieb wegen HTTP 502 aber offen.",
+            "relevance": "Mittlere Vorfilter bleiben nur bei konkretem Flaechen-/Netzanlass: Albstadt, Ammerbuch, Balingen, Bisingen, Bodelshausen, Dußlingen, Hechingen, Kusterdingen, Meßstetten, Mössingen, Rottenburg am Neckar. Der heutige Block zeigt einzelne Gewerbe-, Breitband- und Energieindikatoren, aber keinen harten iAccess-Kandidaten. Jungingen ist kein Negativfund, sondern ein technischer Retry.",
+            "action": "Jungingen erneut prüfen; danach Coverage mit den nächsten offenen Zollernalb-/Ulm-Gemeinden fortsetzen. Größere Gewerbestandorte nur bei konkretem Flächen-, Netz- oder Carrier-Signal vertiefen.",
+            "status": "neu aufgenommen",
+            "tags": [
+              "Kommunalrecherche",
+              "Baden-Württemberg",
+              "Tübingen",
+              "Zollernalb",
+              "Gewerbe",
+              "Glasfaser",
+              "kein RZ-Fund"
+            ],
+            "archiveNote": "Kommunale Quellen und gefundene planungs-/infrastrukturbezogene PDF-Hinweise wurden fuer lokale Archivierung und Linkpruefung in sourceUrl aufgenommen."
+          }
+        }
+      ],
+      "sourceStatusNote": "Am 18.12.2026 technische Quellenbereinigung: ausgefallene Nebenquellen bleiben historisch und lokal dokumentiert. Kein neuer Planungsstand und kein heutiger vollständiger sachlicher Negativbefund daraus abgeleitet."
     },
     {
       "id": "id-2026-07-28-news-monitoring",
@@ -10266,7 +10382,7 @@
       "publishedDate": "2026-08-03",
       "topic": "Kommunalrecherche Baden-Wuerttemberg",
       "publisher": "Kommunale Primaerquellen BW",
-      "sourceUrl": "https://www.schemmerhofen.de/; https://www.kressbronn.de/; https://www.kressbronn.de/fileadmin/benutzerdaten/kressbronn-de/Bilder_und_PDF/1._Aktuelles/Baupl%C3%A4tze/Ziele_der_Gemeinde_f%C3%BCr_ein_Gewerbegebiet.pdf; https://www.friedrichshafen.de/; https://www.immenstaad.de/startseite; https://www.bermatingen.de/de/startseite; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Infoblatt_Digitaler_Bautantrag_GVV_Markdorf.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Erlaeuterungen_zum_Einreichen_von_Antraegen_ueber_das_Virtuelle_Bauamt.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Anforderungen_an_die_elektronischen_Antragsunterlagen.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Anwendungsfall_Antragstellung.pdf; https://www.deggenhausertal.de/de/startseite; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/00_-_BBP_Mennwangen_Sud_-_Abwagungsvorschlag_3%282%29_4%282%29_%2815-06-2.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/01_-_BBP_Mennwangen_Sud_-_Abgrenzungsplan_%2815-06-2026%29_A4-M2.000.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/02a_-_BBP_Mennwangen_Sud_-_Planteil_%2816-06-2026%29_A1-M500.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/02b_-_BBP_Mennwangen_Sud_-_Planteil_%2816-06-2026%29_A3-M1.000.pdf; https://www.markdorf.de/; https://www.daisendorf.de/de/startseite; https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/Downloads/Grund_und_Gewerbesteuer.pdf_signed.pdf; https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/SatzungenVerordnungen/2025_03_11_Satzung_ueber_die_Erhebung_der_Grundsteuer_und_der_Gewerbesteuer_signiert.pdf; https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/SatzungenVerordnungen/2025_01_23_Satzung_ueber_die_Erhebung_der_Grundsteuer_und_der_Gewerbesteuer.pdf; https://www.daisendorf.de/fileadmin/Dateien/Bilder/Buergerservice/2024_12_02_Daisendorf_fruehzeitige_OEffentlichkeitsbeteiligung_Alter_Ortskern.pdf; https://www.hagnau.de/; https://www.meersburg.de/willkommen; https://www.gemeinde-stetten.de/startseite; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/Ver%C3%B6ffentlichung_Mai_2026/260402_Entwurf_10_Teilaenderung_FNP.pdf; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/251106_VE_10_T%C3%84_FNP_2025.pdf; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/B_251029_10._FNP_%C3%84nderung_Ver%C3%B6ffentlichung_im_Mitteilungsblatt_SIG.pdf; https://www.uhldingen-muehlhofen.de/willkommen; https://www.frickingen.de/de/startseite; https://www.heiligenberg.de/de/vorseite; https://www.salem-baden.de/de/startseite; https://www.neukirch-gemeinde.de/; https://www.tettnang.de/de/; https://www.owingen.de/startseite; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/2025-05-19_SRRM_Owingen.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_SEL_V_GemOwingen_01.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_SEL_V_GemOwingen_02.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_AUS_V_GemOwingen_01.pdf; https://www.meckenbeuren.de/de/; https://www.altshausen.de/de/startseite; https://www.altshausen.de/fileadmin/Dateien/Dateien/Die_Gemeinde/2026-07_Verfuegbare_Plaetze.pdf; https://www.altshausen.de/fileadmin/Dateien/Dateien/Standort_und_Wirtschaft/01_BPLAN_WestlichMaxPlanckStrasseErweiterung_Plan.pdf; https://www.altshausen.de/fileadmin/Dateien/Dateien/Standort_und_Wirtschaft/02_BPLAN_WestlichMaxPlanckStrasseErweiterung_Text.pdf; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenterdynamics.com/en/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
+      "sourceUrl": "https://www.schemmerhofen.de/; https://www.kressbronn.de/; https://www.kressbronn.de/fileadmin/benutzerdaten/kressbronn-de/Bilder_und_PDF/1._Aktuelles/Baupl%C3%A4tze/Ziele_der_Gemeinde_f%C3%BCr_ein_Gewerbegebiet.pdf; https://www.friedrichshafen.de/; https://www.immenstaad.de/startseite; https://www.bermatingen.de/de/startseite; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Infoblatt_Digitaler_Bautantrag_GVV_Markdorf.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Erlaeuterungen_zum_Einreichen_von_Antraegen_ueber_das_Virtuelle_Bauamt.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Anforderungen_an_die_elektronischen_Antragsunterlagen.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Anwendungsfall_Antragstellung.pdf; https://www.deggenhausertal.de/de/startseite; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/00_-_BBP_Mennwangen_Sud_-_Abwagungsvorschlag_3%282%29_4%282%29_%2815-06-2.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/01_-_BBP_Mennwangen_Sud_-_Abgrenzungsplan_%2815-06-2026%29_A4-M2.000.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/02a_-_BBP_Mennwangen_Sud_-_Planteil_%2816-06-2026%29_A1-M500.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/02b_-_BBP_Mennwangen_Sud_-_Planteil_%2816-06-2026%29_A3-M1.000.pdf; https://www.markdorf.de/; https://www.daisendorf.de/; https://www.hagnau.de/; https://www.meersburg.de/willkommen; https://www.gemeinde-stetten.de/startseite; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/Ver%C3%B6ffentlichung_Mai_2026/260402_Entwurf_10_Teilaenderung_FNP.pdf; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/251106_VE_10_T%C3%84_FNP_2025.pdf; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/B_251029_10._FNP_%C3%84nderung_Ver%C3%B6ffentlichung_im_Mitteilungsblatt_SIG.pdf; https://www.uhldingen-muehlhofen.de/willkommen; https://www.frickingen.de/de/startseite; https://www.heiligenberg.de/de/vorseite; https://www.salem-baden.de/de/startseite; https://www.neukirch-gemeinde.de/; https://www.tettnang.de/de/; https://www.owingen.de/startseite; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/2025-05-19_SRRM_Owingen.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_SEL_V_GemOwingen_01.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_SEL_V_GemOwingen_02.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_AUS_V_GemOwingen_01.pdf; https://www.meckenbeuren.de/de/; https://www.altshausen.de/de/startseite; https://www.altshausen.de/fileadmin/Dateien/Dateien/Die_Gemeinde/2026-07_Verfuegbare_Plaetze.pdf; https://www.altshausen.de/fileadmin/Dateien/Dateien/Standort_und_Wirtschaft/01_BPLAN_WestlichMaxPlanckStrasseErweiterung_Plan.pdf; https://www.altshausen.de/fileadmin/Dateien/Dateien/Standort_und_Wirtschaft/02_BPLAN_WestlichMaxPlanckStrasseErweiterung_Text.pdf; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenterdynamics.com/en/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
       "title": "Schemmerhofen/Bodenseekreis/Altshausen: 19 Gemeinden geprüft, 1 technisch offen",
       "summary": "Geprueft wurden Schemmerhofen, Kressbronn am Bodensee, Friedrichshafen, Immenstaad am Bodensee, Bermatingen, Deggenhausertal, Markdorf, Daisendorf, Hagnau am Bodensee, Meersburg, Stetten, Uhldingen-Mühlhofen, Frickingen, Heiligenberg, Salem, Neukirch, Tettnang, Owingen, Meckenbeuren, Altshausen ueber offizielle kommunale Startseiten und automatisch entdeckte Bau-/Gewerbe-/Breitband-/Rats-/Amtsblatt-/Energiepfade. Es ergab sich kein belastbarer neuer Treffer zu Rechenzentrum, Datacenter/Data Center oder Serverfarm.",
       "relevance": "Mittlere Vorfilter bleiben nur bei konkretem Flaechen-/Netzanlass: Altshausen, Friedrichshafen, Immenstaad am Bodensee, Markdorf, Meckenbeuren, Salem, Schemmerhofen, Tettnang. Der heutige Block zeigt einzelne Gewerbe-, Breitband- und Energieindikatoren, aber keinen harten iAccess-Kandidaten.",
@@ -10282,7 +10398,69 @@
         "Glasfaser",
         "kein RZ-Fund"
       ],
-      "archiveNote": "Kommunale Quellen und gefundene planungs-/infrastrukturbezogene PDF-Hinweise wurden fuer lokale Archivierung und Linkpruefung in sourceUrl aufgenommen."
+      "archiveNote": "Kommunale Quellen und gefundene planungs-/infrastrukturbezogene PDF-Hinweise wurden fuer lokale Archivierung und Linkpruefung in sourceUrl aufgenommen.",
+      "inactiveSources": [
+        {
+          "url": "https://www.daisendorf.de/fileadmin/Dateien/Bilder/Buergerservice/2024_12_02_Daisendorf_fruehzeitige_OEffentlichkeitsbeteiligung_Alter_Ortskern.pdf",
+          "status": 404,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.daisendorf.de/986a3f3c515da17b.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        },
+        {
+          "url": "https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/Downloads/Grund_und_Gewerbesteuer.pdf_signed.pdf",
+          "status": 404,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.daisendorf.de/9997121bb69e0f39.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        },
+        {
+          "url": "https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/SatzungenVerordnungen/2025_01_23_Satzung_ueber_die_Erhebung_der_Grundsteuer_und_der_Gewerbesteuer.pdf",
+          "status": 404,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.daisendorf.de/90f0cfbf9c9efd4f.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        },
+        {
+          "url": "https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/SatzungenVerordnungen/2025_03_11_Satzung_ueber_die_Erhebung_der_Grundsteuer_und_der_Gewerbesteuer_signiert.pdf",
+          "status": 404,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.daisendorf.de/b5ec71bca0a1fd37.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        }
+      ],
+      "updated": "2026-12-18",
+      "revisionHistory": [
+        {
+          "date": "2026-12-18",
+          "reason": "Nicht mehr erreichbare historische Nebenquellen aus aktiver Liste genommen; Daisendorfer Einstieg gegebenenfalls auf verifizierte Startseite korrigiert. Lokale Originale und vollständige Vorfassung erhalten.",
+          "previousRecord": {
+            "id": "id-2026-08-03-bodensee-screening",
+            "date": "2026-08-03",
+            "publishedDate": "2026-08-03",
+            "topic": "Kommunalrecherche Baden-Wuerttemberg",
+            "publisher": "Kommunale Primaerquellen BW",
+            "sourceUrl": "https://www.schemmerhofen.de/; https://www.kressbronn.de/; https://www.kressbronn.de/fileadmin/benutzerdaten/kressbronn-de/Bilder_und_PDF/1._Aktuelles/Baupl%C3%A4tze/Ziele_der_Gemeinde_f%C3%BCr_ein_Gewerbegebiet.pdf; https://www.friedrichshafen.de/; https://www.immenstaad.de/startseite; https://www.bermatingen.de/de/startseite; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Infoblatt_Digitaler_Bautantrag_GVV_Markdorf.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Erlaeuterungen_zum_Einreichen_von_Antraegen_ueber_das_Virtuelle_Bauamt.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Anforderungen_an_die_elektronischen_Antragsunterlagen.pdf; https://www.bermatingen.de/fileadmin/Dateien/Dateien/Bebauungsplan/Anwendungsfall_Antragstellung.pdf; https://www.deggenhausertal.de/de/startseite; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/00_-_BBP_Mennwangen_Sud_-_Abwagungsvorschlag_3%282%29_4%282%29_%2815-06-2.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/01_-_BBP_Mennwangen_Sud_-_Abgrenzungsplan_%2815-06-2026%29_A4-M2.000.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/02a_-_BBP_Mennwangen_Sud_-_Planteil_%2816-06-2026%29_A1-M500.pdf; https://www.deggenhausertal.de/fileadmin/Dateien/Cross7/Root/de/Leben_%26_Wohnen/Bauen_%26_Wohnen/Bebauungsplane/02b_-_BBP_Mennwangen_Sud_-_Planteil_%2816-06-2026%29_A3-M1.000.pdf; https://www.markdorf.de/; https://www.daisendorf.de/de/startseite; https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/Downloads/Grund_und_Gewerbesteuer.pdf_signed.pdf; https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/SatzungenVerordnungen/2025_03_11_Satzung_ueber_die_Erhebung_der_Grundsteuer_und_der_Gewerbesteuer_signiert.pdf; https://www.daisendorf.de/fileadmin/Dateien/Dateien/Buergerservice/SatzungenVerordnungen/2025_01_23_Satzung_ueber_die_Erhebung_der_Grundsteuer_und_der_Gewerbesteuer.pdf; https://www.daisendorf.de/fileadmin/Dateien/Bilder/Buergerservice/2024_12_02_Daisendorf_fruehzeitige_OEffentlichkeitsbeteiligung_Alter_Ortskern.pdf; https://www.hagnau.de/; https://www.meersburg.de/willkommen; https://www.gemeinde-stetten.de/startseite; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/Ver%C3%B6ffentlichung_Mai_2026/260402_Entwurf_10_Teilaenderung_FNP.pdf; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/251106_VE_10_T%C3%84_FNP_2025.pdf; https://www.gemeinde-stetten.de/fileadmin/Dateien/Webseite/Bilder/Rathaus/GVV_Unterlagen/10._Teil%C3%A4nderung_Klosterwald/B_251029_10._FNP_%C3%84nderung_Ver%C3%B6ffentlichung_im_Mitteilungsblatt_SIG.pdf; https://www.uhldingen-muehlhofen.de/willkommen; https://www.frickingen.de/de/startseite; https://www.heiligenberg.de/de/vorseite; https://www.salem-baden.de/de/startseite; https://www.neukirch-gemeinde.de/; https://www.tettnang.de/de/; https://www.owingen.de/startseite; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/2025-05-19_SRRM_Owingen.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_SEL_V_GemOwingen_01.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_SEL_V_GemOwingen_02.pdf; https://www.owingen.de/fileadmin/Dateien/Website/Dateien/Wirtschaft_Umwelt_Katastrophenschutz/Starkregenrisikomanagement/8435047_Uebersicht_UT_AUS_V_GemOwingen_01.pdf; https://www.meckenbeuren.de/de/; https://www.altshausen.de/de/startseite; https://www.altshausen.de/fileadmin/Dateien/Dateien/Die_Gemeinde/2026-07_Verfuegbare_Plaetze.pdf; https://www.altshausen.de/fileadmin/Dateien/Dateien/Standort_und_Wirtschaft/01_BPLAN_WestlichMaxPlanckStrasseErweiterung_Plan.pdf; https://www.altshausen.de/fileadmin/Dateien/Dateien/Standort_und_Wirtschaft/02_BPLAN_WestlichMaxPlanckStrasseErweiterung_Text.pdf; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenterdynamics.com/en/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene",
+            "title": "Schemmerhofen/Bodenseekreis/Altshausen: 19 Gemeinden geprüft, 1 technisch offen",
+            "summary": "Geprueft wurden Schemmerhofen, Kressbronn am Bodensee, Friedrichshafen, Immenstaad am Bodensee, Bermatingen, Deggenhausertal, Markdorf, Daisendorf, Hagnau am Bodensee, Meersburg, Stetten, Uhldingen-Mühlhofen, Frickingen, Heiligenberg, Salem, Neukirch, Tettnang, Owingen, Meckenbeuren, Altshausen ueber offizielle kommunale Startseiten und automatisch entdeckte Bau-/Gewerbe-/Breitband-/Rats-/Amtsblatt-/Energiepfade. Es ergab sich kein belastbarer neuer Treffer zu Rechenzentrum, Datacenter/Data Center oder Serverfarm.",
+            "relevance": "Mittlere Vorfilter bleiben nur bei konkretem Flaechen-/Netzanlass: Altshausen, Friedrichshafen, Immenstaad am Bodensee, Markdorf, Meckenbeuren, Salem, Schemmerhofen, Tettnang. Der heutige Block zeigt einzelne Gewerbe-, Breitband- und Energieindikatoren, aber keinen harten iAccess-Kandidaten.",
+            "action": "Technisch offene Gemeinden erneut prüfen; danach Coverage ab Boms im Landkreis Ravensburg fortsetzen.",
+            "status": "neu aufgenommen",
+            "tags": [
+              "Kommunalrecherche",
+              "Baden-Württemberg",
+              "Biberach",
+              "Bodenseekreis",
+              "Ravensburg",
+              "Gewerbe",
+              "Glasfaser",
+              "kein RZ-Fund"
+            ],
+            "archiveNote": "Kommunale Quellen und gefundene planungs-/infrastrukturbezogene PDF-Hinweise wurden fuer lokale Archivierung und Linkpruefung in sourceUrl aufgenommen."
+          }
+        }
+      ],
+      "sourceStatusNote": "Am 18.12.2026 technische Quellenbereinigung: ausgefallene Nebenquellen bleiben historisch und lokal dokumentiert. Kein neuer Planungsstand und kein heutiger vollständiger sachlicher Negativbefund daraus abgeleitet."
     },
     {
       "id": "id-2026-08-03-news-monitoring",
@@ -10601,7 +10779,7 @@
       "publishedDate": "2026-08-06",
       "topic": "Kommunalrecherche Baden-Wuerttemberg",
       "publisher": "Kommunale Primaerquellen BW",
-      "sourceUrl": "https://www.sauldorf.de/startseite; https://www.herdwangen-schoenach.de/; https://www.illmensee.de/; https://www.pfullendorf.de/; https://www.wald-hohenzollern.de/startseite; https://www.wald-hohenzollern.de/fileadmin/Dateien/Bilder/Sonstiges/Unterlagen_Windenergie_-_Infoveranstaltung_22.06.2026.pdf; https://www.wald-hohenzollern.de/fileadmin/Dateien/Dateien/Bebauungsplaene/Oeffentliche_Bekanntmachung_Einbeziehungssatzung_Mussnauenweg.pdf_signed.pdf; https://www.bad-saulgau.de/de/index.php; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/fahrplaene-bus/Fahrplan-Linie-420.pdf; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/tub_05766m_j20_.pdf; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/Parken/Parkplatzkonzept-mit-Luftbild.pdf; https://www.herbertingen.de/willkommen; https://www.herbertingen.de/ceasy/resource/?id=2505&download=1; https://www.herbertingen.de/ceasy/resource/?id=2449&download=1; https://www.herbertingen.de/ceasy/resource/?id=2415&download=1; https://www.beuron.de/startseite; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/2.Korr._20260331_1_%C3%84nd_Bpl_Unter%C3%B6schle_Ver%C3%B6ffentl.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20260318_BPL_%C3%84nd_Unter%C3%B6schle.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20260318_Begr%C3%BCnd_Unter%C3%B6schle_1%C3%84nd_unterschr.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20230711_Satzung_Bebauungsplanaenderung_Oberoeschle_West_zur_Aufs_Endfassung.pdf; https://www.bingen-hohenzollern.de/; https://www.krauchenwies.de/; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-d051680e591b485b.pdf; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-a64a7f30b1f5254a.pdf; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-60902038b99a0cb9.pdf; https://www.sigmaringen.de/; https://www.sigmaringendorf.de/de/startseite; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Dokument3.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Offentliche_Bekanntmachung_Inkrafttreten_B-Plan_Versorgung_Ortsmitte-signed-1774951425.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Amtliche_Bekanntmachung_S_3-Bebauungsplan_Versorgung_Orstmitte-signed.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/260206_Entwurf_Satzungen_BPlan_und_ortliche_Bauvorschriften.pdf; https://www.stetten-akm.de/startseite; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/BBPL_Reboul_II.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/Bebauungsplan_Reboul_gafischer_Teil.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/GEW_In_der_Breite.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/BBPL_Im_Bruehl.pdf; https://www.ostrach.de/startseite; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.datacenterdynamics.com/en/; https://www.heise.de/thema/Rechenzentrum; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20221216_BPlan_Beuron_I_zusammfass_Erklaerung.pdf",
+      "sourceUrl": "https://www.sauldorf.de/startseite; https://www.herdwangen-schoenach.de/; https://www.illmensee.de/; https://www.pfullendorf.de/; https://www.wald-hohenzollern.de/startseite; https://www.wald-hohenzollern.de/fileadmin/Dateien/Bilder/Sonstiges/Unterlagen_Windenergie_-_Infoveranstaltung_22.06.2026.pdf; https://www.wald-hohenzollern.de/fileadmin/Dateien/Dateien/Bebauungsplaene/Oeffentliche_Bekanntmachung_Einbeziehungssatzung_Mussnauenweg.pdf_signed.pdf; https://www.bad-saulgau.de/de/index.php; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/fahrplaene-bus/Fahrplan-Linie-420.pdf; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/tub_05766m_j20_.pdf; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/Parken/Parkplatzkonzept-mit-Luftbild.pdf; https://www.herbertingen.de/willkommen; https://www.beuron.de/startseite; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/2.Korr._20260331_1_%C3%84nd_Bpl_Unter%C3%B6schle_Ver%C3%B6ffentl.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20260318_BPL_%C3%84nd_Unter%C3%B6schle.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20260318_Begr%C3%BCnd_Unter%C3%B6schle_1%C3%84nd_unterschr.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20230711_Satzung_Bebauungsplanaenderung_Oberoeschle_West_zur_Aufs_Endfassung.pdf; https://www.bingen-hohenzollern.de/; https://www.krauchenwies.de/; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-d051680e591b485b.pdf; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-a64a7f30b1f5254a.pdf; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-60902038b99a0cb9.pdf; https://www.sigmaringen.de/; https://www.sigmaringendorf.de/de/startseite; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Dokument3.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Offentliche_Bekanntmachung_Inkrafttreten_B-Plan_Versorgung_Ortsmitte-signed-1774951425.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Amtliche_Bekanntmachung_S_3-Bebauungsplan_Versorgung_Orstmitte-signed.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/260206_Entwurf_Satzungen_BPlan_und_ortliche_Bauvorschriften.pdf; https://www.stetten-akm.de/startseite; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/BBPL_Reboul_II.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/Bebauungsplan_Reboul_gafischer_Teil.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/GEW_In_der_Breite.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/BBPL_Im_Bruehl.pdf; https://www.ostrach.de/startseite; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.datacenterdynamics.com/en/; https://www.heise.de/thema/Rechenzentrum; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20221216_BPlan_Beuron_I_zusammfass_Erklaerung.pdf",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
       "summary": "Die letzten 14 offenen Coverage-Gemeinden im Landkreis Sigmaringen wurden ueber kommunale Bau-, Gewerbe-, Breitband-, Rats-, Energie- und Infrastrukturpfade gesichtet. Kein belastbarer neuer direkter RZ-Standortfund.",
       "relevance": "Pfullendorf, Bad Saulgau, Herbertingen, Krauchenwies, Sigmaringen und Ostrach bleiben nur bei konkretem Flaechen-/Netzsignal mittlere Vorfilter.",
@@ -10640,7 +10818,85 @@
           "replacement": "https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-a64a7f30b1f5254a.pdf",
           "date": "2026-10-17"
         }
-      ]
+      ],
+      "inactiveSources": [
+        {
+          "url": "https://www.herbertingen.de/ceasy/resource/?id=2415&download=1",
+          "status": 410,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.herbertingen.de/1258a7e37a5cd510.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        },
+        {
+          "url": "https://www.herbertingen.de/ceasy/resource/?id=2449&download=1",
+          "status": 410,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.herbertingen.de/dc832af9aebd65ae.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        },
+        {
+          "url": "https://www.herbertingen.de/ceasy/resource/?id=2505&download=1",
+          "status": 410,
+          "checkedOn": "2026-12-18",
+          "localArchiveFile": "assets/source-archive/www.herbertingen.de/da9628ec10600642.pdf",
+          "note": "Historische Nebenquelle, kein tragender Nachweis einer konkreten Rechenzentrumsfläche; lokales Original und Vorfassung erhalten."
+        }
+      ],
+      "updated": "2026-12-18",
+      "revisionHistory": [
+        {
+          "date": "2026-12-18",
+          "reason": "Nicht mehr erreichbare historische Nebenquellen aus aktiver Liste genommen; Daisendorfer Einstieg gegebenenfalls auf verifizierte Startseite korrigiert. Lokale Originale und vollständige Vorfassung erhalten.",
+          "previousRecord": {
+            "id": "id-2026-08-06-sigmaringen-finish",
+            "date": "2026-08-06",
+            "publishedDate": "2026-08-06",
+            "topic": "Kommunalrecherche Baden-Wuerttemberg",
+            "publisher": "Kommunale Primaerquellen BW",
+            "sourceUrl": "https://www.sauldorf.de/startseite; https://www.herdwangen-schoenach.de/; https://www.illmensee.de/; https://www.pfullendorf.de/; https://www.wald-hohenzollern.de/startseite; https://www.wald-hohenzollern.de/fileadmin/Dateien/Bilder/Sonstiges/Unterlagen_Windenergie_-_Infoveranstaltung_22.06.2026.pdf; https://www.wald-hohenzollern.de/fileadmin/Dateien/Dateien/Bebauungsplaene/Oeffentliche_Bekanntmachung_Einbeziehungssatzung_Mussnauenweg.pdf_signed.pdf; https://www.bad-saulgau.de/de/index.php; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/fahrplaene-bus/Fahrplan-Linie-420.pdf; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/tub_05766m_j20_.pdf; https://www.bad-saulgau.de/de-wAssets/docs/Bauen-Wohnen-Umwelt-Verkehr/Mobilitaet-Anfahrt-Verkehr/Parken/Parkplatzkonzept-mit-Luftbild.pdf; https://www.herbertingen.de/willkommen; https://www.herbertingen.de/ceasy/resource/?id=2505&download=1; https://www.herbertingen.de/ceasy/resource/?id=2449&download=1; https://www.herbertingen.de/ceasy/resource/?id=2415&download=1; https://www.beuron.de/startseite; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/2.Korr._20260331_1_%C3%84nd_Bpl_Unter%C3%B6schle_Ver%C3%B6ffentl.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20260318_BPL_%C3%84nd_Unter%C3%B6schle.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20260318_Begr%C3%BCnd_Unter%C3%B6schle_1%C3%84nd_unterschr.pdf; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20230711_Satzung_Bebauungsplanaenderung_Oberoeschle_West_zur_Aufs_Endfassung.pdf; https://www.bingen-hohenzollern.de/; https://www.krauchenwies.de/; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-d051680e591b485b.pdf; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-a64a7f30b1f5254a.pdf; https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-60902038b99a0cb9.pdf; https://www.sigmaringen.de/; https://www.sigmaringendorf.de/de/startseite; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Dokument3.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Offentliche_Bekanntmachung_Inkrafttreten_B-Plan_Versorgung_Ortsmitte-signed-1774951425.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Amtliche_Bekanntmachung_S_3-Bebauungsplan_Versorgung_Orstmitte-signed.pdf; https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/260206_Entwurf_Satzungen_BPlan_und_ortliche_Bauvorschriften.pdf; https://www.stetten-akm.de/startseite; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/BBPL_Reboul_II.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/Bebauungsplan_Reboul_gafischer_Teil.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/GEW_In_der_Breite.pdf; https://www.stetten-akm.de/fileadmin/Website/Dateien/Gewerbegebiete/Bebauungspl%C3%A4ne/BBPL_Im_Bruehl.pdf; https://www.ostrach.de/startseite; https://www.netze-bw.de/unsernetz/netzausbau/hochspannung/denzlingen; https://www.denzlingen.de/p/wirtschaftsstandort-denzlingen; https://rpf.baden-wuerttemberg.de/abt2/ref24/planfeststellung/leitung-ersatzneubau-denzlingen/; https://www.freiburg.de/pb/%2CLde/205243.html; https://www.freiburg.de/pb/%2CLde_DE/1075533.html; https://www.emmendingen.de/bauen-wirtschaft/stadtplanung/flaechennutzungsplan; https://netz.swe-emmendingen.de/veroeffentlichungen/strom-netz/netzdaten-verteilnetz/; https://news.google.com/rss/search?q=Rechenzentrum+Baden-Wuerttemberg&hl=de&gl=DE&ceid=DE:de; https://news.google.com/rss/search?q=Rechenzentrum+Freiburg+OR+Denzlingen+OR+Emmendingen&hl=de&gl=DE&ceid=DE:de; https://www.datacenter-insider.de/; https://www.datacenter-insider.de/richtfest-in-lahr-ein-weiterer-standort-fuer-die-baden-cloud-a-8ad462b0ea5977cc9fedd71182e2b8d6/; https://www.datacenterdynamics.com/en/; https://www.heise.de/thema/Rechenzentrum; https://www.transnetbw.de/de/netzentwicklung/projekte/netzverstaerkung-badische-rheinschiene; https://www.beuron.de/fileadmin/Website/Dateien/Leben_Wohnen/Baurecht/20221216_BPlan_Beuron_I_zusammfass_Erklaerung.pdf",
+            "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
+            "summary": "Die letzten 14 offenen Coverage-Gemeinden im Landkreis Sigmaringen wurden ueber kommunale Bau-, Gewerbe-, Breitband-, Rats-, Energie- und Infrastrukturpfade gesichtet. Kein belastbarer neuer direkter RZ-Standortfund.",
+            "relevance": "Pfullendorf, Bad Saulgau, Herbertingen, Krauchenwies, Sigmaringen und Ostrach bleiben nur bei konkretem Flaechen-/Netzsignal mittlere Vorfilter.",
+            "action": "Technisch offene Restgemeinden erneut versuchen; danach landesweite Coverage pflegen und konkrete GE/GI-, Netz- und Carrier-Signale im Freiburger Prioritaetsraum vertiefen.",
+            "status": "neu aufgenommen",
+            "tags": [
+              "Kommunalrecherche",
+              "Baden-Wuerttemberg",
+              "Sigmaringen",
+              "Coverage",
+              "kein RZ-Fund"
+            ],
+            "archiveNote": "Kommunale Quellen und gefundene planungs-/infrastrukturbezogene PDF-Hinweise wurden fuer lokale Archivierung und Linkpruefung in sourceUrl aufgenommen.",
+            "sourceLinkHistory": [
+              {
+                "field": "sourceUrl",
+                "original": "https://www.krauchenwies.de/,Lde/14336492.html",
+                "replacement": "https://www.krauchenwies.de/",
+                "date": "2026-10-17"
+              },
+              {
+                "field": "sourceUrl",
+                "original": "https://www.krauchenwies.de/site/Krauchenwies-2017/get/documents_E-136494796/Krauchenwies/Datenquelle_Krauchenwies/Baugebiete/Neu%202016-11-15%20B-PLan%20%C3%84nderung%20Oberer%20Kirchberg.pdf",
+                "replacement": "https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-60902038b99a0cb9.pdf",
+                "date": "2026-10-17"
+              },
+              {
+                "field": "sourceUrl",
+                "original": "https://www.krauchenwies.de/site/Krauchenwies-2017/get/documents_E-743300310/Krauchenwies/Datenquelle_Krauchenwies/Baugebiete/Auf%20den%20Rainen/405Rainen_Rechtsplan.pdf",
+                "replacement": "https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-d051680e591b485b.pdf",
+                "date": "2026-10-17"
+              },
+              {
+                "field": "sourceUrl",
+                "original": "https://www.krauchenwies.de/site/Krauchenwies-2017/get/documents_E-892697403/Krauchenwies/Datenquelle_Krauchenwies/Baugebiete/G%C3%B6gginger%20B%C3%BChl%20Ablach/BP%20G%C3%B6gginger%20B%C3%BChl%20West_PLAN_endg.pdf",
+                "replacement": "https://jeremydays.github.io/iAccess-Rechenzentrum/pdfs/2026-10-17-fallback-a64a7f30b1f5254a.pdf",
+                "date": "2026-10-17"
+              }
+            ]
+          }
+        }
+      ],
+      "sourceStatusNote": "Am 18.12.2026 technische Quellenbereinigung: ausgefallene Nebenquellen bleiben historisch und lokal dokumentiert. Kein neuer Planungsstand und kein heutiger vollständiger sachlicher Negativbefund daraus abgeleitet."
     },
     {
       "id": "id-2026-08-06-news-monitoring",
@@ -13254,6 +13510,19 @@
       "confidence": "Originale textlich ausgelesen, 36 Scanseiten lokal per Windows-Texterkennung erschlossen; ausgewählte Plan-, Boden-, Löschwasser- und Schallseiten visuell geprüft. Keine unabhängige rechtliche oder technische Gutachtenprüfung. Historische Altlastenuntersuchung von 2012 betrifft nur südlichen Teil; aktuelle Festsetzungen führen Altlastenthemen fort.",
       "action": "Eigene Bewertung: Technischer Prüfkontext, vorerst nachrangig gegenüber tatsächlich verfügbaren Flächen. Verfügbarkeit und Netzanschluss fehlen. Geplanter Löschwasserspeicher kein Vollzugsnachweis; Entwässerungskonzept keine Kühlwasserzusage. Zulässigkeit eines 24-h-Rechenzentrums mit Kühlung und Notstrom gesondert untersuchen. Keine Kontaktaufnahme.",
       "tags": "Glottertal, Gschwandersäge, Satzung, Altlasten, Löschwasser, Nachtbetrieb, Verfügbarkeit offen"
+    },
+    {
+      "id": "id-2026-12-18-wasser-standort-und-saison",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "title": "Wasserbewertung: Standort, Kühltechnik und Jahreszeit getrennt prüfen",
+      "topic": "Standortanforderungen / Kühlung / Quellenkritik",
+      "sourceUrl": "https://www.oeko.de/fileadmin/oekodoc/Kurzstudie_Wasserverbrauch-deutsche-Rechenzentren.pdf",
+      "additionalSourceUrl": "https://arxiv.org/pdf/2612.11647",
+      "summary": "Eine deutsche Kurzstudie mit Registerdaten und externer Hochrechnung sowie eine amerikanische Modellstudie zeigen unterschiedliche räumliche und methodische Betrachtungen des Wasserverbrauchs. Die Studien beschreiben keine gesicherte Wasserverfügbarkeit für einen konkreten Standort. Niedrige elektrische Infrastrukturverluste allein belegen keinen bestimmten Wasserbedarf.",
+      "confidence": "Beide Originaldateien mit insgesamt 42 Seiten lokal gesichert und textlich ausgelesen; ausgewählte Methoden- und Ergebnispassagen visuell geprüft. Deutsche Auswertung im Auftrag von Greenpeace mit 139 bereinigten Datensätzen. Amerikanische Vorabveröffentlichung mit Bezugsjahr 2024 und ausdrücklich genannten Modellannahmen; keine eigene unabhängige Begutachtung.",
+      "action": "Eigene Bewertung: Für jeden aussichtsreichen Standort Jahres- und Monatsprofil, Spitzenentnahme, Wasserherkunft, Wasserrecht und Rückkühlung gemeinsam konkretisieren. Geschlossener innerer Kreislauf und äußere Wärmeabgabe sind verschiedene Teile des Kühlkonzepts. Keine quantitative Übertragung nationaler oder amerikanischer Modellwerte auf ein Micro-Rechenzentrum und keine pauschale Pflicht aus Verbandsforderungen abgeleitet.",
+      "tags": "Wasser, Kühlung, saisonal, Datenqualität, eigene Bewertung, keine freie Fläche"
     }
   ],
   "gridChecks": [
@@ -14154,7 +14423,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-17",
+    "lastRun": "2026-12-18",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -14182,8 +14451,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-17",
-    "lastResearchSummary": "51 kommunale Teilprüfungen; Denzlinger Vermarktungsankündigung quellenkritisch erfasst und Glottertaler Satzungspaket mit 14 Originaldokumenten ausgewertet. Keine neue gesicherte freie Rechenzentrumsfläche.",
+    "lastResearchRun": "2026-12-18",
+    "lastResearchSummary": "51 kommunale Teilprüfungen; 2 Wasserstudien mit 42 Seiten ergänzt und Standort-Prüfkriterien präzisiert. Vollständige Ersatzdatei für Emmendinger Amtsblatt gefunden. Keine neue gesicherte freie Rechenzentrumsfläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."

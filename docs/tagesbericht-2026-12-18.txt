@@ -1,0 +1,68 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 18.12.2026
+Auslöser: 18.12.2026, 07:26:05 Europe/Berlin; Bearbeitung im bestehenden Lauf.
+
+Ergebnis und Änderungen
+51 offene Gemeinden teilweise geprüft. 2 Originalstudien mit insgesamt 42 Seiten und 1 neuer Befund zur Wasserbewertung ergänzt. 1 bestehende Anforderung präzisiert und 3 historische Sammelbefunde technisch bereinigt; vollständige Vorfassungen erhalten. Vollständige Ersatzdatei für das Emmendinger Amtsblatt gefunden. Keine neue gesicherte freie Rechenzentrumsfläche; keine neuen Partnervereinbarungen, Fotos oder technischen Zeichnungen.
+
+Neue Quellen – Wasser und Kühlung
+Eine neue Fachmeldung vom 17.12.2026 wurde auf die verlinkten Originalstudien zurückgeführt. Beide Dateien lokal gesichert und textlich ausgelesen; die Medienmeldung nicht als unabhängige Bestätigung ihrer Originalquellen gezählt.
+Die deutsche Kurzstudie von Jens Gröger und Felix Behrens, Öko-Institut Consult, wurde im Auftrag von Greenpeace erstellt. Tatsächlicher Dokumentstand 02.11.2026, heute neu in die Datenbank übernommen. Die Datei enthält 8 Seiten einschließlich Vorspann; Seiten 5 und 7 visuell geprüft. Methodik: 139 nach Plausibilitätsbereinigung verbleibende Datensätze aus 319 veröffentlichten Registermeldungen, verbunden mit einer externen Strombedarfs-Hochrechnung. Nationale Modell- und Hochrechnungswerte sind keine Messung aller Anlagen und kein Wasserbedarf eines bestimmten kleinen Rechenzentrums. Forderungen von Greenpeace im Vorspann nicht als geltende Genehmigungspflichten übernommen.
+Die amerikanische Vorabveröffentlichung von Yuelin Han, Zhifeng Wu, Adam Wierman und Shaolei Ren wurde am 07.12.2026 auf arXiv eingereicht. 34 Seiten ausgelesen, Seiten 1 und 22 visuell geprüft. Modellierung für 1.451 Rechenzentren mit Bezugsjahr 2024; Wasserverbrauch am Standort und bei der Stromerzeugung getrennt. Die Autoren nennen Datenlücken und Annahmen, unter anderem durchschnittlich 50 % Auslastung und die Zuordnung jährlicher Werte auf Monate. Keine Messreihe jedes einzelnen Standorts und kein in dieser Quelle nachgewiesener begutachteter Zeitschriftenbeitrag. Keine quantitative Übertragung auf Freiburg oder andere Standorte in Baden-Württemberg.
+Eigene Bewertung: Für jeden aussichtsreichen Standort Jahres- und Monatsbedarf, Spitzenentnahme, Wasserherkunft, Rückkühlung, Versorgung bei Hitze und Trockenheit sowie notwendige Rechte konkretisieren. Ein geschlossener Flüssigkeitskreislauf an der Informationstechnik beschreibt noch nicht die äußere Wärmeabgabe. Wasserentnahme und tatsächlich verbrauchtes Wasser getrennt betrachten. Ohne konkrete Eingangsgrößen keine eigene Verbrauchsschätzung vorgenommen.
+Original Deutschland: https://www.oeko.de/fileadmin/oekodoc/Kurzstudie_Wasserverbrauch-deutsche-Rechenzentren.pdf
+Veröffentlichungsseite: https://www.oeko.de/publikation/wasserverbrauch-von-rechenzentren-in-deutschland/
+Original USA: https://arxiv.org/pdf/2612.11647
+Metadaten und Versionsstand: https://arxiv.org/abs/2612.11647
+Fachmeldung: https://www.datacenter-insider.de/sind-ki-rechenzentren-wassersaeufer-a-11983f1219063864291270c35b1f3636/
+
+Emmendingen – bekannte Quellenlücke geschlossen
+Die städtische Amtsblattseite verlinkt nun eine vollständige alternative Datei zur Ausgabe vom 16.12.2026. 24 Seiten maschinell ausgelesen; alle Seiten liefern Text. Damit sind die bisher fehlenden 8 Seiten maschinell erschlossen. Der alte Pfad EMA_16.12..pdf liefert weiterhin die beschädigte Fassung. Beide Originale getrennt erhalten; die kommunale Quellenmatrix und Coverage enthalten den Hinweis auf die vollständige Alternative. Keine vollständige inhaltliche Aktenprüfung oder neue gesicherte Rechenzentrumsfläche daraus behauptet. Keine zusätzliche Dokumentauswertung für diese allgemeine Amtsblattausgabe angelegt.
+Vollständiges Original: https://www.emmendingen.de/fileadmin/Dateien/Dateien/Amtsblatt/Amtsblatt_2026/wzn_ema_hp_16.12.2026_4.pdf
+
+Priorisierter Suchraum und bestehende Befunde
+Denzlingen: Aktuelle Gemeindeseite und Baupilot erneut gelesen. Weiterhin kein konkret angebotenes kommunales Gewerbegrundstück; Interessentenliste vorhanden. Die gestern dokumentierte Presseankündigung für die Vorstellung der Vermarktungsgrundlagen am 17.02.2027 bleibt von veröffentlichten Vergabekriterien, einer freien Parzelle und einer Netzleistung zu unterscheiden. Keine Registrierung oder Kontaktaufnahme.
+Glottertal: Das gestern erfasste Satzungspaket Areal Gschwandersäge erneut anhand der Originale revalidiert. Kein neues Paket oder erneute 362 Seiten als neue Dokumente gezählt. Frühere Texterkennung bei identischem Datei-Hash wiederverwendet; heute keine neue vollständige Texterkennung behauptet. Verfügbarkeit, Altlasten, geplanter Löschwasserspeicher und Eignung für Nachtbetrieb bleiben projektbezogene Prüfpunkte.
+Freiburg: Vorhandene Originalentscheidung zu Umspannwerksflächen revalidiert. Verkaufszustimmung ersetzt keinen Vollzug, keine Rechenzentrumsgenehmigung und keine gesicherte freie Netzleistung. Sasbach: bekannte 10 Entwurfsdokumente unverändert; Quellenkorrektur erhalten. Appenweier: vorhandener Breitbandbeschluss nicht als bereits fertiggestellte Leitung oder Carrier-Redundanz ausgegeben.
+Keine neue gesicherte freie Fläche aus den übrigen heute ausgewerteten kommunalen Unterlagen. Gebühren-, Hauptsatzungs- und Unterkunftsdokumente nicht automatisch als neue Rechenzentrumsquellen kuratiert.
+
+Energieeffizienzreform
+Die amtliche Tagesordnung nennt für die heutige 1071. Bundesratssitzung ab 09:30 Uhr den Tagesordnungspunkt 56 zur Drucksache 733/26. Zum morgendlichen Abruf lag kein in den geprüften Originalquellen belegtes Beratungsergebnis vor. Gesetzesbeschluss des Bundestages, Ausschussempfehlung, Bundesratsentscheidung, Verkündung und Inkrafttreten bleiben getrennt. Keine Entscheidung vorweggenommen und keine zusätzliche Zeitsteuerung angelegt.
+Tagesordnung: https://bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html
+Geltender abgerufener Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+
+Nachrichtensuche
+Breite Suche und Direktabrufe unter anderem bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern und Netzbetreibern. Relevante Meldungen anhand zugänglicher Originalquellen eingeordnet; Suchtreffer allein nicht als Bestätigung verwendet. Bereits erfasste Bitkom-Studie und nachgelagerte Medienberichte nicht doppelt als unabhängige Erkenntnisse gezählt. Gesperrte Oberflächen nicht als vollständig geprüft ausgegeben.
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen
+51 Teilprüfungen, keine vollständigen Aktenprüfungen. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien, Zugriffssperren und fehlerhafte Seiten in der lokalen Detailmatrix vermerkt; Gemeinden bleiben für systematische Aktenprüfung offen.
+Mit bereits belegten Rechenzentrums- beziehungsweise technischen Infrastrukturbezügen unter anderem Denzlingen, Freiburg, Sasbach und Appenweier. Glottertal liefert den gestern erfassten Planungs- und Prüfkontext. Diese Bezüge sind keine neuen freien Flächen. In den übrigen ausgewerteten Teilprüfungen heute kein neuer gesicherter Standort; nicht gefunden ist weder widerlegt noch vollständig ausgeschlossen.
+
+Lokale Sicherung, PDFs und Gutachten
+834 Abrufpositionen; 809 erfolgreich lokal archiviert. 20 gegenüber dem Vorlauf neu archivierte Quellenadressen. 154 unterschiedliche PDF-Dateien mit insgesamt 2442 Seiten in den ausgewerteten Abrufen; 12 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 11 PDF-Dateien mit unvollständiger Texterschließung. Heute 0 neue Seiten per Texterkennung bearbeitet; vorhandene Auszüge unveränderter Scans wiederverwendet.
+Neu in die Datenbank übernommen: 2 Studien mit 42 Seiten. Keine neuen standortspezifischen Gutachten. Neu erzeugte Dateien und geänderte Datei-Hashes nicht automatisch als neue Sachbefunde gezählt. Bekannte Originale und frühere Textauszüge bei identischem Datei-Hash wiederverwendet; keine heutige vollständige Sichtprüfung aller archivierten Seiten behauptet.
+Die Statistik unvollständiger Texterschließung zählt einzelne Dateien, darunter die weiterhin beschädigte alte Emmendinger Datei. Die zusätzlich gefundene vollständige Alternative schließt die bisherige Lücke dieser Amtsblattausgabe. Originalgutachten unverändert erhalten; keine eigene unabhängige fachliche Freigabe. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht. Keine neuen Bilder oder technischen Zeichnungen aufgenommen.
+
+PDF-Verfügbarkeit und Linkprüfung
+12 ausgefallene Verweise in 3 historischen kommunalen Sammelbefunden bereinigt: Daisendorfer Einstieg auf verifizierte Startseite umgestellt; 11 nicht mehr erreichbare historische Nebenquellen aus der aktiven Liste genommen. Bisherige Quellenlisten und lokale Originaldateien vollständig erhalten. Keine erforderlichen Nachweise einer konkreten Rechenzentrumsfläche entfernt und kein neuer Planungsstand aus dem Ausfall abgeleitet. Zusätzliche Einstiegsabrufe für die Reparatur nicht als weitere vollständige Gemeindeprüfungen gezählt.
+252 erfasste Dokumentquellen geprüft: 252 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1765 unterschiedliche öffentliche Links geprüft: 1738 erreichbar, 27 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 7 × HTTP 403; 2 × Zertifikatsprüfung fehlgeschlagen; 1 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe, keine Uploads verarbeitet. Deshalb kein Fragen-PDF erstellt; Versand nur des normalen Tagesberichts.
+
+Statistik
+Befunde 273 → 274; Dokumentauswertungen 250 → 252. 1 bestehende Anforderung und 3 historische Sammelbefunde mit vollständigen Vorfassungen aktualisiert. Unverändert: 34 Standorte, 24 Unternehmen, 16 Anforderungen, 40 Bebauungsplaneinträge, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Neue Partner 0, neue gesicherte freie Flächen 0.
+
+Laufkontrolle, Veröffentlichung und Versand
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 17.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 18.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-18.txt
+Tatsächliche Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.
+
+Nächste Schritte
+Kommunale Vermarktungsunterlagen Denzlingens weiterverfolgen. Für konkret verfügbare Flächen Netzanschluss, Bauzulässigkeit, Kühl- und Wasserprofil, Brandschutz und Carrier standortbezogen bestätigen. Tatsächlichen Fortgang der Energieeffizienzreform im nächsten bestehenden Recherchelauf prüfen.
