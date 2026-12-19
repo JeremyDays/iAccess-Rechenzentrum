@@ -23,7 +23,7 @@ def check_url(url):
             # Confirm a HEAD redirect loop with the actual document request.
             response = requests.get(url, headers=headers, timeout=30, allow_redirects=True, stream=True)
         # Some document APIs reject HEAD with 404 while GET serves the original.
-        if response.status_code in {403, 404, 405, 406, 429} or response.status_code >= 500:
+        if response.status_code in {400, 403, 404, 405, 406, 429} or response.status_code >= 500:
             response = requests.get(url, headers=headers, timeout=30, allow_redirects=True, stream=True)
         return {
             "ok": 200 <= response.status_code < 400,

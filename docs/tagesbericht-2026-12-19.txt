@@ -1,0 +1,74 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 19.12.2026
+Auslöser: 19.12.2026, 07:34:29 Europe/Berlin; Bearbeitung im bestehenden Lauf.
+
+Ergebnis und Änderungen
+51 offene Gemeinden teilweise geprüft. 11 Originaldokumente mit insgesamt 37 Seiten und 1 neuer Freiburger Befund ergänzt. 2 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Tatsächlicher Bundesratsbeschluss zur Energieeffizienzreform nachgeführt. Keine neue gesicherte freie Rechenzentrumsfläche; keine neuen Partnervereinbarungen, Fotos oder technischen Zeichnungen in der Galerie.
+
+Energieeffizienzreform – tatsächlicher Beschluss vom 18.12.2026
+Belegt: Der Bundesrat hat am 18.12.2026 beschlossen, keinen Antrag auf Einberufung des Vermittlungsausschusses nach Artikel 77 Absatz 2 des Grundgesetzes zu stellen. Zusätzlich fasste er eine Entschließung zu finanziellen und administrativen Lasten für Länder und Kommunen. Damit wurde die frühere Empfehlung des Wirtschaftsausschusses zur Vermittlung nicht zum Beschlusstenor. Frühere Ausschussempfehlung und tatsächlicher Plenarbeschluss bleiben getrennt dokumentiert.
+Beschlussdrucksache 733/26 (Beschluss), 2 Seiten, heruntergeladen und ausgelesen; Seite 1 visuell geprüft. Amtliche Tagesordnung führt denselben Tenor, ist keine unabhängige zweite Ursprungsinformation. Verkündung und Inkrafttreten werden durch den Bundesratsbeschluss allein nicht nachgewiesen. Der abgerufene konsolidierte § 11 zeigt weiterhin die bisherige Fassung; eine verkündete Änderung wurde in den gezielt geprüften Quellen noch nicht nachgewiesen. Dies ist keine abschließende Rechtsberatung.
+Eigene Bewertung: Tatsächliche Verkündung und Inkrafttreten nachführen, bevor vorgesehene Lockerungen als anwendbare Standortanforderungen übernommen werden. Bestehende Anforderung und früherer Regulierungsbefund mit vollständiger Vorfassung aktualisiert.
+Originalbeschluss: https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1
+Amtlicher Verfahrensstand: https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html
+Abgerufener Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+
+Freiburg – Cerdia-Areal / Areal Nord
+Die regionale Meldung wurde anhand der amtlichen Informationsvorlage G-26/162 vom 18.11.2026, ihrer 8 Anlagen und der tatsächlichen Ergebnisunterlage zur Gemeinderatssitzung am 08.12.2026 geprüft. Zusammen 10 Originaldokumente mit 35 Seiten heruntergeladen und maschinell ausgelesen. Vorlage Seite 3, Ergebnisunterlage Seite 1 und Anlage 2 Seite 2 visuell geprüft. Plananlagen nur im Rahmen der maschinellen Beschriftungsauslesung und ausgewählter Quellenbewertung untersucht; keine vollständige kartografische oder fachtechnische Prüfung behauptet.
+Die Vorlage beschreibt ein rund 21 ha großes Entwicklungsareal. Rund 85 % sind laut dort wiedergegebener Eigenauskunft der Entwicklerin vermarktet oder reserviert. Daraus keine freien Quadratmeter berechnet. Genannt werden verschiedene Unternehmensansiedlungen sowie ein geplantes lokales Umspannwerk beziehungsweise Schalthaus mit rund 3.600 m². Dies ist eine Flächenangabe und keine Angabe freier elektrischer Leistung. Die Amazon-Ansiedlung ist als Paketverteilzentrum beschrieben.
+Der Gemeinderat hat das abgestimmte Vorgehen einschließlich Nutzungs-, Vermarktungs-, Erschließungs- und Freiraumkonzept zur Kenntnis genommen. Diese Kenntnisnahme ist keine Grundstücksvergabe, keine Bau- oder Rechenzentrumsgenehmigung und keine Netzreservierung.
+Die in der Vorlage genannten restlichen rund 4 ha städtischer Gewerbeflächen in Haid-Süd beziehen sich auf den damaligen Berichtstand. Kein aktuelles parzellenscharfes Angebot oder freie Rechenzentrumsleistung daraus abgeleitet. Bei konkreter Fläche bleiben unter anderem immissionsschutzrechtliche Anforderungen wegen der Störfallnachbarschaft, Artenschutz, Baugrund, Erschließung und Carrier zu klären. Die Vorlage nennt Erschließungstermine bis voraussichtlich Ende 2027 beziehungsweise 2028/2029; keine Umsetzung aus diesen Planterminen abgeleitet.
+Die in der Vorlage genannte Projektwebsite und deren Projektunterseite wurden zusätzlich gelesen und lokal gesichert. Eine dort datierte Meldung vom 30.01.2026 nennt rund 80 % vergebene Flächen; die Vorlage vom 18.11.2026 nennt rund 85 % vermarktet oder reserviert. Unterschiedliche Zeitstände und Begriffe nicht als identisches Angebot behandelt. Die Website beschreibt gemeinschaftliche Infrastruktur, Prozesswärme und mehrgeschossige Gebäudekonzepte, bestätigt aber in den gezielt geprüften Seiten kein konkretes aktuell freies Grundstück mit zugesicherter Leistung für ein Rechenzentrum.
+Eigene Bewertung: Regionaler Infrastruktur- und Flächenkonkurrenzkontext; erst bei konkret angebotenem Grundstück vertiefen. Keine neue gesicherte freie Fläche und keine Geschäftsbeziehung. Keine Anfrage, Registrierung oder Kontaktaufnahme vorgenommen.
+Amtliche Akte: https://ris.freiburg.de/meeting?id=ni_2026-GR-304
+Projektseite: https://www.areal-nord.de/das-projekt/
+Die Originaladressen der Vorlage, aller 8 Anlagen und der Ergebnisunterlage sind in den einzelnen Dokumentauswertungen der Website verlinkt.
+
+Neue PDFs und Gutachten
+Bundesratsbeschluss: 2 Seiten. Freiburger Paket: Informationsvorlage 8 Seiten; Klima-/Artenschutzcheck 8; Vermarktungsübersicht 2; Konzept Green Industry Park 2022/2024 2; Freiraumkonzept 1; Übersicht Natur-/Artenschutzflächen und Maßnahmen 7; Erschließungskonzept 1; Qualitätsmerkmale und Maßnahmen 4; betroffene städtische Grundstücke 1; Ergebnisunterlage 1. Zusammen 37 Dateiseiten.
+Heute neu in die Datenbank aufgenommen bedeutet nicht heute neu verfasst. Historische Konzeptstände, Planungsziele und tatsächliche Umsetzung getrennt. Keine neuen standortspezifischen Baugrund-, Wasser- oder Schallgutachten. Originaldateien unverändert lokal erhalten. Heute keine neue Texterkennung; frühere Auszüge unveränderter Scans bei Bedarf wiederverwendet.
+
+Priorisierter Suchraum und bestehende Befunde
+Denzlingen: Gemeindeseite und Baupilot erneut gelesen. Weiterhin kein konkret angebotenes kommunales Gewerbegrundstück; Interessentenliste vorhanden. Presseankündigung für die Vorstellung der Vermarktungsgrundlagen am 17.02.2027 bleibt von einer veröffentlichten Vergabeunterlage, einer freien Parzelle und Netzleistung zu unterscheiden.
+Glottertal: Bekanntes Satzungspaket Areal Gschwandersäge revalidiert, keine doppelte Erfassung der 14 Dokumente. Verfügbarkeit, Altlasten, geplanter Löschwasserspeicher und Eignung für Nachtbetrieb bleiben projektbezogene Prüfpunkte.
+Emmendingen: Vollständige Ersatzdatei zur Amtsblattausgabe vom 16.12.2026 bleibt verfügbar; alte beschädigte Fassung getrennt erhalten. Keine bereits gelöste Quellenlücke erneut als neuer Fund gezählt.
+Sasbach: bekannte Entwurfsdokumente und korrigierter Quellenpfad erhalten. Appenweier: vorhandener Breitbandbeschluss nicht als fertiggestellte Leitung oder Carrier-Redundanz ausgegeben. Vorhandene Freiburger Umspannwerksentscheidung nicht als neue Anschlussleistung gezählt.
+Kein neuer gesicherter freier Standort aus den übrigen heute ausgewerteten kommunalen Unterlagen. Neue Amtsblattdateien und themenfremde Satzungen nicht automatisch als Rechenzentrumsbefunde kuratiert.
+
+Nachrichtensuche
+Breite Suche und Direktabrufe unter anderem bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern und Netzbetreibern. Relevante Meldungen auf zugängliche Originalquellen zurückgeführt. Suchtreffer allein nicht als Bestätigung verwendet. Bereits erfasste Studien und nachgelagerte Medienberichte nicht doppelt als unabhängige Erkenntnisse gezählt. Gesperrte Oberflächen nicht als vollständig geprüft ausgegeben.
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen
+51 Teilprüfungen, keine vollständigen Aktenprüfungen. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien, Zugriffssperren und fehlerhafte Seiten in der lokalen Detailmatrix vermerkt; Gemeinden bleiben für systematische Aktenprüfung offen.
+Mit bereits belegten Rechenzentrums- beziehungsweise technischen Infrastrukturbezügen unter anderem Denzlingen, Freiburg, Sasbach und Appenweier. Neu vertieft wurde der Freiburger Cerdia-Kontext. Diese Bezüge sind keine neuen freien Flächen. In den übrigen ausgewerteten Teilprüfungen kein neuer gesicherter Standort; nicht gefunden ist weder widerlegt noch vollständig ausgeschlossen.
+
+Lokale Sicherung
+842 Abrufpositionen; 817 erfolgreich lokal archiviert. 20 gegenüber dem Vorlauf neu archivierte Quellenadressen. 165 unterschiedliche PDF-Dateien mit insgesamt 2471 Seiten in den ausgewerteten Abrufen; 17 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 13 PDF-Dateien mit unvollständiger Texterschließung.
+Neue Dateiinhalte und geänderte Datei-Hashes nicht automatisch als neue Sachbefunde gezählt. Historische und neue Quellenstände getrennt gesichert. Bei bild- oder kartenbasierten Originalen kann die maschinelle Texterschließung unvollständig sein; keine vollständige fachliche Aktenprüfung aller archivierten Seiten behauptet. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht. Luftbild des Industrieareals nicht als Rechenzentrumsfoto übernommen. Originalpläne nur als Quellen-PDF erfasst; keine erfundenen technischen Zeichnungen.
+
+PDF-Verfügbarkeit und Linkprüfung
+263 erfasste Dokumentquellen geprüft: 263 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1778 unterschiedliche öffentliche Links geprüft: 1750 erreichbar, 28 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 7 × HTTP 403; 18 × HTTP 429; 2 × Zertifikatsprüfung fehlgeschlagen; 1 × Verbindung abgebrochen oder nicht aufgebaut. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe, keine Uploads verarbeitet. Deshalb kein Fragen-PDF erstellt; Versand nur des normalen Tagesberichts.
+
+Statistik
+Befunde 274 → 275; Dokumentauswertungen 252 → 263. 2 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Unverändert: 34 Standorte, 24 Unternehmen, 16 Anforderungen, 40 Bebauungsplaneinträge, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Neue Partner 0, neue gesicherte freie Flächen 0.
+
+Laufkontrolle, Veröffentlichung und Versand
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 18.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 19.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-19.txt
+Tatsächliche Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.
+
+Nächste Schritte
+Verkündung und Inkrafttreten der Energieeffizienzreform nachführen. Kommunale Vermarktungsunterlagen Denzlingens weiterverfolgen. Für konkret verfügbare Flächen Netzanschluss, Bauzulässigkeit, Kühl- und Wasserprofil, Brandschutz und Carrier standortbezogen bestätigen. Freiburger Reservehinweise erst nach aktueller parzellenscharfer Angebotsbestätigung vertiefen.
+
+Linkkorrektur: 2 Bundesratsadressen mit HTTP 400 durch erfolgreich abgerufene amtliche Direktadressen ersetzt; frühere Datensatzfassungen erhalten.
+
+Prüfprogramme korrigiert: Klammern in Originaladressen bleiben erhalten; bei HTTP 400 einer Metadatenabfrage wird der tatsächliche Abruf geprüft. Fehlerstatus nach vollständigem Abruf weiterhin unverändert als Fehler bewertet. 3 gezielte Fälle zur Adresserkennung geprüft.

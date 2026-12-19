@@ -283,12 +283,12 @@
     {
       "id": "id-0.6906705740551728",
       "created": "2026-06-02",
-      "updated": "2026-12-16",
+      "updated": "2026-12-19",
       "name": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
       "category": "Energie",
-      "threshold": "Stand 16.12.2026 laut § 11: bilanziell 50 % erneuerbarer Strom ab 01.01.2024, 100 % ab 01.01.2027. Für ab 01.07.2026 in Betrieb genommene Rechenzentren PUE höchstens 1,2; Anforderungen im Jahresdurchschnitt spätestens 2 Jahre nach Inbetriebnahme dauerhaft erreichen.",
+      "threshold": "Am 19.12.2026 abgerufener konsolidierter § 11: bilanziell 50 % erneuerbarer Strom ab 01.01.2024, 100 % ab 01.01.2027. Für ab 01.07.2026 in Betrieb genommene Rechenzentren PUE höchstens 1,2; Anforderungen im Jahresdurchschnitt spätestens 2 Jahre nach Inbetriebnahme dauerhaft erreichen.",
       "importance": "kritisch",
-      "notes": "Anwendungsbereich im Einzelfall anhand § 3 Nummer 24 prüfen; geltende Definition verwendet nicht redundante elektrische Nennanschlussleistung ab 300 kW. Abwärme- und weitere Pflichten einschließlich Ausnahmen gesondert beachten. Bundestagsbeschluss 10.12.2026 zur Reform ist nicht als bereits geltende Änderung übernommen; Bundesrats-Wirtschaftsausschuss empfiehlt Vermittlungsverfahren für 18.12.2026.",
+      "notes": "Anwendungsbereich und Abwärmepflichten einschließlich Ausnahmen projektbezogen anhand der aktuell geltenden Fassung prüfen. Bundesrat hat am 18.12.2026 keinen Antrag auf Einberufung des Vermittlungsausschusses gestellt. Verkündung und Inkrafttreten der Reform sind in dieser Recherche noch nicht nachgewiesen; vorgesehene Änderungen nicht als bereits anwendbar übernommen.",
       "bwFit": "Eigene Bewertung: Effiziente Kühlung, belastbarer Strombezug und Wärmesenke weiterhin in der Standortbewertung berücksichtigen. Keine vorzeitige Auslegung auf angekündigte Lockerungen.",
       "tags": "Energieeffizienzgesetz, geltendes Recht, Reformstand offen, PUE, Abwärme",
       "source": "Standortauswahl fÃ¼r ein KI-Rechenzentrum in Baden-WÃ¼rttemberg.pdf",
@@ -309,11 +309,128 @@
             "tags": "EnEfG, PUE, Erneuerbare, RZReg",
             "source": "Standortauswahl fÃ¼r ein KI-Rechenzentrum in Baden-WÃ¼rttemberg.pdf"
           }
+        },
+        {
+          "date": "2026-12-19",
+          "reason": "Verfahrensstand nach Bundesratsbeschluss aktualisiert; abgerufenen konsolidierten Normtext und offene Verkündung getrennt dokumentiert.",
+          "previousRecord": {
+            "id": "id-0.6906705740551728",
+            "created": "2026-06-02",
+            "updated": "2026-12-16",
+            "name": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
+            "category": "Energie",
+            "threshold": "Stand 16.12.2026 laut § 11: bilanziell 50 % erneuerbarer Strom ab 01.01.2024, 100 % ab 01.01.2027. Für ab 01.07.2026 in Betrieb genommene Rechenzentren PUE höchstens 1,2; Anforderungen im Jahresdurchschnitt spätestens 2 Jahre nach Inbetriebnahme dauerhaft erreichen.",
+            "importance": "kritisch",
+            "notes": "Anwendungsbereich im Einzelfall anhand § 3 Nummer 24 prüfen; geltende Definition verwendet nicht redundante elektrische Nennanschlussleistung ab 300 kW. Abwärme- und weitere Pflichten einschließlich Ausnahmen gesondert beachten. Bundestagsbeschluss 10.12.2026 zur Reform ist nicht als bereits geltende Änderung übernommen; Bundesrats-Wirtschaftsausschuss empfiehlt Vermittlungsverfahren für 18.12.2026.",
+            "bwFit": "Eigene Bewertung: Effiziente Kühlung, belastbarer Strombezug und Wärmesenke weiterhin in der Standortbewertung berücksichtigen. Keine vorzeitige Auslegung auf angekündigte Lockerungen.",
+            "tags": "Energieeffizienzgesetz, geltendes Recht, Reformstand offen, PUE, Abwärme",
+            "source": "Standortauswahl fÃ¼r ein KI-Rechenzentrum in Baden-WÃ¼rttemberg.pdf",
+            "revisionHistory": [
+              {
+                "date": "2026-12-16",
+                "reason": "Geltenden Normtext aktuell belegt und laufendes Änderungsgesetz getrennt dokumentiert; frühere Fassung erhalten.",
+                "previousRecord": {
+                  "id": "id-0.6906705740551728",
+                  "created": "2026-06-02",
+                  "updated": "2026-06-02",
+                  "name": "EnEfG, PUE und erneuerbarer Strom",
+                  "category": "Energie",
+                  "threshold": "ab 2024 50% EE bilanziell, ab 2027 100%; Neubau nach 01.07.2026 PUE-Ziel max. 1,2",
+                  "importance": "kritisch",
+                  "notes": "Das Energieeffizienzgesetz macht Strommix, effiziente KÃ¼hlung, AbwÃ¤rme und Meldepflichten zu Standortthemen. Bestandsrechenzentren haben schrittweise PUE-Pfade, z.B. 1,5 ab 2027 und 1,3 ab 2030.",
+                  "bwFit": "FlÃ¤chen mit EE-Erzeugung, Speicher, Netzanschluss und WÃ¤rmesenke bekommen strategische PrioritÃ¤t.",
+                  "tags": "EnEfG, PUE, Erneuerbare, RZReg",
+                  "source": "Standortauswahl fÃ¼r ein KI-Rechenzentrum in Baden-WÃ¼rttemberg.pdf"
+                }
+              }
+            ],
+            "sourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html",
+            "additionalSourceUrl": "https://www.gesetze-im-internet.de/enefg/__3.html",
+            "contextSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf"
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "reason": "HTTP 400 bei Kurzlink beziehungsweise TOP-Parameter; erfolgreich abgerufene amtliche Direktadressen verwendet.",
+          "previousRecord": {
+            "id": "id-0.6906705740551728",
+            "created": "2026-06-02",
+            "updated": "2026-12-19",
+            "name": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
+            "category": "Energie",
+            "threshold": "Am 19.12.2026 abgerufener konsolidierter § 11: bilanziell 50 % erneuerbarer Strom ab 01.01.2024, 100 % ab 01.01.2027. Für ab 01.07.2026 in Betrieb genommene Rechenzentren PUE höchstens 1,2; Anforderungen im Jahresdurchschnitt spätestens 2 Jahre nach Inbetriebnahme dauerhaft erreichen.",
+            "importance": "kritisch",
+            "notes": "Anwendungsbereich und Abwärmepflichten einschließlich Ausnahmen projektbezogen anhand der aktuell geltenden Fassung prüfen. Bundesrat hat am 18.12.2026 keinen Antrag auf Einberufung des Vermittlungsausschusses gestellt. Verkündung und Inkrafttreten der Reform sind in dieser Recherche noch nicht nachgewiesen; vorgesehene Änderungen nicht als bereits anwendbar übernommen.",
+            "bwFit": "Eigene Bewertung: Effiziente Kühlung, belastbarer Strombezug und Wärmesenke weiterhin in der Standortbewertung berücksichtigen. Keine vorzeitige Auslegung auf angekündigte Lockerungen.",
+            "tags": "Energieeffizienzgesetz, geltendes Recht, Reformstand offen, PUE, Abwärme",
+            "source": "Standortauswahl fÃ¼r ein KI-Rechenzentrum in Baden-WÃ¼rttemberg.pdf",
+            "revisionHistory": [
+              {
+                "date": "2026-12-16",
+                "reason": "Geltenden Normtext aktuell belegt und laufendes Änderungsgesetz getrennt dokumentiert; frühere Fassung erhalten.",
+                "previousRecord": {
+                  "id": "id-0.6906705740551728",
+                  "created": "2026-06-02",
+                  "updated": "2026-06-02",
+                  "name": "EnEfG, PUE und erneuerbarer Strom",
+                  "category": "Energie",
+                  "threshold": "ab 2024 50% EE bilanziell, ab 2027 100%; Neubau nach 01.07.2026 PUE-Ziel max. 1,2",
+                  "importance": "kritisch",
+                  "notes": "Das Energieeffizienzgesetz macht Strommix, effiziente KÃ¼hlung, AbwÃ¤rme und Meldepflichten zu Standortthemen. Bestandsrechenzentren haben schrittweise PUE-Pfade, z.B. 1,5 ab 2027 und 1,3 ab 2030.",
+                  "bwFit": "FlÃ¤chen mit EE-Erzeugung, Speicher, Netzanschluss und WÃ¤rmesenke bekommen strategische PrioritÃ¤t.",
+                  "tags": "EnEfG, PUE, Erneuerbare, RZReg",
+                  "source": "Standortauswahl fÃ¼r ein KI-Rechenzentrum in Baden-WÃ¼rttemberg.pdf"
+                }
+              },
+              {
+                "date": "2026-12-19",
+                "reason": "Verfahrensstand nach Bundesratsbeschluss aktualisiert; abgerufenen konsolidierten Normtext und offene Verkündung getrennt dokumentiert.",
+                "previousRecord": {
+                  "id": "id-0.6906705740551728",
+                  "created": "2026-06-02",
+                  "updated": "2026-12-16",
+                  "name": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
+                  "category": "Energie",
+                  "threshold": "Stand 16.12.2026 laut § 11: bilanziell 50 % erneuerbarer Strom ab 01.01.2024, 100 % ab 01.01.2027. Für ab 01.07.2026 in Betrieb genommene Rechenzentren PUE höchstens 1,2; Anforderungen im Jahresdurchschnitt spätestens 2 Jahre nach Inbetriebnahme dauerhaft erreichen.",
+                  "importance": "kritisch",
+                  "notes": "Anwendungsbereich im Einzelfall anhand § 3 Nummer 24 prüfen; geltende Definition verwendet nicht redundante elektrische Nennanschlussleistung ab 300 kW. Abwärme- und weitere Pflichten einschließlich Ausnahmen gesondert beachten. Bundestagsbeschluss 10.12.2026 zur Reform ist nicht als bereits geltende Änderung übernommen; Bundesrats-Wirtschaftsausschuss empfiehlt Vermittlungsverfahren für 18.12.2026.",
+                  "bwFit": "Eigene Bewertung: Effiziente Kühlung, belastbarer Strombezug und Wärmesenke weiterhin in der Standortbewertung berücksichtigen. Keine vorzeitige Auslegung auf angekündigte Lockerungen.",
+                  "tags": "Energieeffizienzgesetz, geltendes Recht, Reformstand offen, PUE, Abwärme",
+                  "source": "Standortauswahl fÃ¼r ein KI-Rechenzentrum in Baden-WÃ¼rttemberg.pdf",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-16",
+                      "reason": "Geltenden Normtext aktuell belegt und laufendes Änderungsgesetz getrennt dokumentiert; frühere Fassung erhalten.",
+                      "previousRecord": {
+                        "id": "id-0.6906705740551728",
+                        "created": "2026-06-02",
+                        "updated": "2026-06-02",
+                        "name": "EnEfG, PUE und erneuerbarer Strom",
+                        "category": "Energie",
+                        "threshold": "ab 2024 50% EE bilanziell, ab 2027 100%; Neubau nach 01.07.2026 PUE-Ziel max. 1,2",
+                        "importance": "kritisch",
+                        "notes": "Das Energieeffizienzgesetz macht Strommix, effiziente KÃ¼hlung, AbwÃ¤rme und Meldepflichten zu Standortthemen. Bestandsrechenzentren haben schrittweise PUE-Pfade, z.B. 1,5 ab 2027 und 1,3 ab 2030.",
+                        "bwFit": "FlÃ¤chen mit EE-Erzeugung, Speicher, Netzanschluss und WÃ¤rmesenke bekommen strategische PrioritÃ¤t.",
+                        "tags": "EnEfG, PUE, Erneuerbare, RZReg",
+                        "source": "Standortauswahl fÃ¼r ein KI-Rechenzentrum in Baden-WÃ¼rttemberg.pdf"
+                      }
+                    }
+                  ],
+                  "sourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html",
+                  "additionalSourceUrl": "https://www.gesetze-im-internet.de/enefg/__3.html",
+                  "contextSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf"
+                }
+              }
+            ],
+            "sourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html",
+            "additionalSourceUrl": "https://www.gesetze-im-internet.de/enefg/__3.html",
+            "contextSourceUrl": "https://www.bundesrat.de/drs.html?id=733-26%28B%29"
+          }
         }
       ],
       "sourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html",
       "additionalSourceUrl": "https://www.gesetze-im-internet.de/enefg/__3.html",
-      "contextSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf"
+      "contextSourceUrl": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1"
     },
     {
       "id": "id-0.5137035625594778",
@@ -7085,6 +7202,216 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/arxiv.org/42601605f05fe7d6.pdf",
       "tags": "Wasser, Kühlung, Datenqualität, Modellgrenzen, keine Standortzusage"
+    },
+    {
+      "id": "id-2026-12-19-pdf-01",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Deutschland / überregional",
+      "documentTitle": "Energieeffizienzreform: Bundesratsbeschluss 733/26 (Beschluss) vom 18.12.2026",
+      "documentType": "Amtliche Beschlussdrucksache",
+      "pages": "2",
+      "keyFacts": "2 Seiten textlich ausgelesen; Seite 1 visuell geprüft. Kein Antrag auf Einberufung des Vermittlungsausschusses nach Artikel 77 Absatz 2 des Grundgesetzes. Zusätzlich Entschließung zu finanziellen und administrativen Lasten für Länder und Kommunen.",
+      "technicalFacts": "Beschluss ist kein Nachweis der Verkündung oder des Inkrafttretens. Frühere Ausschussempfehlung bleibt als frühere Verfahrensstufe erhalten.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
+      "sourcePageUrl": "https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.bundesrat.de/6ce6eee17c108181.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt",
+      "revisionHistory": [
+        {
+          "date": "2026-12-19",
+          "reason": "HTTP 400 bei Kurzlink beziehungsweise TOP-Parameter; erfolgreich abgerufene amtliche Direktadressen verwendet.",
+          "previousRecord": {
+            "id": "id-2026-12-19-pdf-01",
+            "created": "2026-12-19",
+            "updated": "2026-12-19",
+            "municipality": "Deutschland / überregional",
+            "documentTitle": "Energieeffizienzreform: Bundesratsbeschluss 733/26 (Beschluss) vom 18.12.2026",
+            "documentType": "Amtliche Beschlussdrucksache",
+            "pages": "2",
+            "keyFacts": "2 Seiten textlich ausgelesen; Seite 1 visuell geprüft. Kein Antrag auf Einberufung des Vermittlungsausschusses nach Artikel 77 Absatz 2 des Grundgesetzes. Zusätzlich Entschließung zu finanziellen und administrativen Lasten für Länder und Kommunen.",
+            "technicalFacts": "Beschluss ist kein Nachweis der Verkündung oder des Inkrafttretens. Frühere Ausschussempfehlung bleibt als frühere Verfahrensstufe erhalten.",
+            "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+            "sourceUrl": "https://www.bundesrat.de/drs.html?id=733-26%28B%29",
+            "sourcePageUrl": "https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html?topNr=56",
+            "localFile": "",
+            "localArchiveFile": "assets/source-archive/www.bundesrat.de/6ce6eee17c108181.pdf",
+            "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "id-2026-12-19-pdf-02",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: Informationsvorlage G-26/162 vom 18.11.2026",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "8",
+      "keyFacts": "8 Seiten ausgelesen; Seite 3 visuell geprüft. Rund 21 ha Entwicklungsareal; laut in der Vorlage wiedergegebener Eigenauskunft der Entwicklerin rund 85 % vermarktet beziehungsweise reserviert. Lokales Umspannwerk/Schalthaus mit rund 3.600 m² geplant. Amazon wird als Paketverteilzentrum beschrieben.",
+      "technicalFacts": "Historischer Berichtstand 18.11.2026, keine aktuelle parzellenscharfe Verfügbarkeits- oder Kundenanschlussbestätigung. Keine freien Restflächen aus Prozentangaben berechnet. Geplante Erschließungstermine sind keine Vollzugsnachweise.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942508100162&submission_id=5942508100162&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/c1d3a715498a1d44.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-03",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: 1. KLAR-Scheck (Prüfung der Klima- und Artenschutzrelevanz)",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "8",
+      "keyFacts": "8 Dateiseiten maschinell ausgelesen. Originalanlage zur Informationsvorlage G-26/162. Konzeptioneller beziehungsweise planerischer Kontext; keine vollständige kartografische oder fachtechnische Prüfung behauptet.",
+      "technicalFacts": "Originalunterlage zum berichteten Planungsstand. Konzepte, Bau- und Ausgleichsmaßnahmen sowie Flächenumrisse nicht als aktuelle Verfügbarkeit, Umsetzung oder gesicherte Rechenzentrumseignung ausgegeben.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942508100162%7C20261116084310-7.pdf%7C&submission_attachment_id=5942508100162%7C20261116084310-7.pdf%7C&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/d3649444ddb8dd92.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-04",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: 2. Vermarktungsflächen der Freiburg-S-Wirtschaftimmobilien GmbH & Co. KG (FWI)",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "2",
+      "keyFacts": "2 Dateiseiten maschinell ausgelesen. Originalanlage zur Informationsvorlage G-26/162. Vermarktungsübersicht einschließlich Luftbild, Seite 2 visuell geprüft; kein parzellenscharfes Angebot bestätigt.",
+      "technicalFacts": "Originalunterlage zum berichteten Planungsstand. Konzepte, Bau- und Ausgleichsmaßnahmen sowie Flächenumrisse nicht als aktuelle Verfügbarkeit, Umsetzung oder gesicherte Rechenzentrumseignung ausgegeben.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942508100162%7C20261116084310-6.pdf%7C&submission_attachment_id=5942508100162%7C20261116084310-6.pdf%7C&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/fc8f12575fa5554f.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-05",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: 3. Konzept \"Green Industry-Park\" 2022/2024",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "2",
+      "keyFacts": "2 Dateiseiten maschinell ausgelesen. Originalanlage zur Informationsvorlage G-26/162. Konzeptioneller beziehungsweise planerischer Kontext; keine vollständige kartografische oder fachtechnische Prüfung behauptet.",
+      "technicalFacts": "Originalunterlage zum berichteten Planungsstand. Konzepte, Bau- und Ausgleichsmaßnahmen sowie Flächenumrisse nicht als aktuelle Verfügbarkeit, Umsetzung oder gesicherte Rechenzentrumseignung ausgegeben.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942508100162%7C20261116084310-5.pdf%7C&submission_attachment_id=5942508100162%7C20261116084310-5.pdf%7C&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/895cb9b77cb0c4a7.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-06",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: 4. Freiraumkonzept",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "1",
+      "keyFacts": "1 Dateiseiten maschinell ausgelesen. Originalanlage zur Informationsvorlage G-26/162. Konzeptioneller beziehungsweise planerischer Kontext; keine vollständige kartografische oder fachtechnische Prüfung behauptet.",
+      "technicalFacts": "Originalunterlage zum berichteten Planungsstand. Konzepte, Bau- und Ausgleichsmaßnahmen sowie Flächenumrisse nicht als aktuelle Verfügbarkeit, Umsetzung oder gesicherte Rechenzentrumseignung ausgegeben.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942508100162%7C20261116084310-4.pdf%7C&submission_attachment_id=5942508100162%7C20261116084310-4.pdf%7C&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/ff2bd1ad7608406c.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-07",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: 5. Übersicht der Flächen und Maßnahmen für Natur-/Artenschutz",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "7",
+      "keyFacts": "7 Dateiseiten maschinell ausgelesen. Originalanlage zur Informationsvorlage G-26/162. Konzeptioneller beziehungsweise planerischer Kontext; keine vollständige kartografische oder fachtechnische Prüfung behauptet.",
+      "technicalFacts": "Originalunterlage zum berichteten Planungsstand. Konzepte, Bau- und Ausgleichsmaßnahmen sowie Flächenumrisse nicht als aktuelle Verfügbarkeit, Umsetzung oder gesicherte Rechenzentrumseignung ausgegeben.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942508100162%7C20261116084308-3.pdf%7C&submission_attachment_id=5942508100162%7C20261116084308-3.pdf%7C&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/94b2d9a4afb204b2.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-08",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: 6. Erschließungskonzept",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "1",
+      "keyFacts": "1 Dateiseiten maschinell ausgelesen. Originalanlage zur Informationsvorlage G-26/162. Konzeptioneller beziehungsweise planerischer Kontext; keine vollständige kartografische oder fachtechnische Prüfung behauptet.",
+      "technicalFacts": "Originalunterlage zum berichteten Planungsstand. Konzepte, Bau- und Ausgleichsmaßnahmen sowie Flächenumrisse nicht als aktuelle Verfügbarkeit, Umsetzung oder gesicherte Rechenzentrumseignung ausgegeben.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942508100162%7C20261116084308-2.pdf%7C&submission_attachment_id=5942508100162%7C20261116084308-2.pdf%7C&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/7867020904ae159c.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-09",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: 7. Qualitätsmerkmale und Maßnahmen zum Natur- und Artenschutz",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "4",
+      "keyFacts": "4 Dateiseiten maschinell ausgelesen. Originalanlage zur Informationsvorlage G-26/162. Konzeptioneller beziehungsweise planerischer Kontext; keine vollständige kartografische oder fachtechnische Prüfung behauptet.",
+      "technicalFacts": "Originalunterlage zum berichteten Planungsstand. Konzepte, Bau- und Ausgleichsmaßnahmen sowie Flächenumrisse nicht als aktuelle Verfügbarkeit, Umsetzung oder gesicherte Rechenzentrumseignung ausgegeben.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942508100162%7C20261116084308-1.pdf%7C&submission_attachment_id=5942508100162%7C20261116084308-1.pdf%7C&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/7bafde38d60f412d.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-10",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: 8. Von der Maßnahme betroffene städtische Grundstücke",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "1",
+      "keyFacts": "1 Dateiseiten maschinell ausgelesen. Originalanlage zur Informationsvorlage G-26/162. Konzeptioneller beziehungsweise planerischer Kontext; keine vollständige kartografische oder fachtechnische Prüfung behauptet.",
+      "technicalFacts": "Originalunterlage zum berichteten Planungsstand. Konzepte, Bau- und Ausgleichsmaßnahmen sowie Flächenumrisse nicht als aktuelle Verfügbarkeit, Umsetzung oder gesicherte Rechenzentrumseignung ausgegeben.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=13&document_relation_id=5942508100162%7C20261116084308-0.pdf%7C&submission_attachment_id=5942508100162%7C20261116084308-0.pdf%7C&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/0d048f646bea8f29.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-19-pdf-11",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "municipality": "Freiburg im Breisgau",
+      "documentTitle": "Freiburg Cerdia-Areal: Ergebnis zu Tagesordnungspunkt 17 am 08.12.2026",
+      "documentType": "Amtliche Ratsunterlage / Originalanlage",
+      "pages": "1",
+      "keyFacts": "1 Seite textlich und visuell geprüft. Gemeinderat nimmt abgestimmtes Vorgehen einschließlich Nutzungs-, Vermarktungs-, Erschließungs- und Freiraumkonzept zur Kenntnis.",
+      "technicalFacts": "Kenntnisnahme ist keine Grundstücksvergabe, Baugenehmigung, Rechenzentrumsgenehmigung oder Bestätigung freier Netzleistung.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung, keine unabhängige rechtliche oder technische Projektprüfung. Keine neue gesicherte freie Rechenzentrumsfläche daraus abgeleitet.",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=5&document_relation_id=ni_2026-GR-304%7C5942508100162%7C1&agenda_item_id=ni_2026-GR-304%7C5942508100162%7C1&id=69&json=1&platform=ris&system=ris",
+      "sourcePageUrl": "https://ris.freiburg.de/meeting?id=ni_2026-GR-304",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ris.freiburg.de/aba6391973fdfc95.pdf",
+      "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
     }
   ],
   "media": [
@@ -8191,17 +8518,17 @@
     {
       "id": "id-2026-06-30-enefg-lockerung-rechenzentren",
       "created": "2026-06-30",
-      "updated": "2026-12-16",
-      "title": "Energieeffizienzreform: Bundestagsbeschluss liegt vor, Ausschuss empfiehlt Vermittlung",
+      "updated": "2026-12-19",
+      "title": "Energieeffizienzreform: Bundesrat ruft Vermittlungsausschuss nicht an; Verkündung gesondert prüfen",
       "topic": "Regulatorik",
-      "publishedDate": "2026-12-11",
-      "publisher": "Deutscher Bundestag / Bundesrat",
-      "sourceUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
-      "summary": "Bundestagsbeschluss vom 10.12.2026 liegt als Bundesratsdrucksache 733/26 vom 11.12.2026 vor. Die separate Ausschussempfehlung 733/1/26 sieht für TOP 56 am 18.12.2026 die Anrufung des Vermittlungsausschusses vor. Das ist eine Ausschussempfehlung und noch kein Beschluss des Bundesrates. Verkündung und Inkrafttreten der Reform aus diesen Unterlagen nicht belegt.",
-      "action": "Eigene Bewertung: Vorgesehene Lockerungen nicht als geltendes Planungsrecht verwenden. Tatsächlichen Bundesratsbeschluss, etwaiges Vermittlungsverfahren, Verkündung und Inkrafttreten in den nächsten bestehenden Rechercheläufen prüfen.",
-      "source": "Amtliche Drucksachen und aktuell abgerufener Normtext",
-      "confidence": "32-seitiger Gesetzesbeschluss und 3-seitige Ausschussempfehlung textlich ausgelesen; Beschlussseite 1 und 11 sowie Empfehlungsseite 1 am 16.12.2026 visuell geprüft. § 11 und § 3 des geltenden Gesetzestextes gesondert abgerufen. Keine abschließende Rechtsberatung.",
-      "tags": "Energieeffizienzgesetz, Bundestagsbeschluss, Bundesrat, Vermittlung empfohlen, geltendes Recht getrennt",
+      "publishedDate": "2026-12-18",
+      "publisher": "Bundesrat / amtliche Beschlussdrucksache",
+      "sourceUrl": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
+      "summary": "Bundesrat beschloss am 18.12.2026 zu dem am 10.12.2026 vom Bundestag verabschiedeten Gesetz, keinen Antrag auf Einberufung des Vermittlungsausschusses zu stellen. Zusätzlich fasste er eine Entschließung zu Finanzierung und Aufgabenlasten der Länder und Kommunen. Die vorherige Empfehlung des Wirtschaftsausschusses zur Vermittlung wurde damit nicht zum Beschlusstenor. Verkündung und Inkrafttreten sind aus dieser Beschlussdrucksache nicht belegt.",
+      "action": "Eigene Bewertung: Tatsächlichen Nachweis von Verkündung und Inkrafttreten nachführen, bevor vorgesehene Lockerungen als anwendbare Standortanforderungen übernommen werden. Keine unabhängige Rechtsberatung.",
+      "source": "Bundesratsbeschluss 733/26 (Beschluss)",
+      "confidence": "Original 2 Seiten textlich ausgelesen; Seite 1 visuell geprüft. Amtliche Tagesordnung führt denselben Beschlusstenor und ist keine unabhängige zweite Ursprungsinformation. Abgerufener konsolidierter § 11 zeigt weiterhin die bisherige Fassung; keine verkündete Änderung in den gezielt geprüften Quellen nachgewiesen.",
+      "tags": "Energieeffizienzgesetz, Bundesrat, keine Vermittlungsanrufung, Entschließung, Verkündung offen",
       "revisionHistory": [
         {
           "date": "2026-12-16",
@@ -8221,10 +8548,138 @@
             "confidence": "hoch",
             "tags": "EnEfG, Energieeffizienzgesetz, Rechenzentren, Abwaerme, Regulatorik, Deutschland"
           }
+        },
+        {
+          "date": "2026-12-19",
+          "reason": "Tatsächlichen Bundesratsbeschluss nachgeführt; frühere Ausschussempfehlung und damaliger Prüfstand vollständig erhalten.",
+          "previousRecord": {
+            "id": "id-2026-06-30-enefg-lockerung-rechenzentren",
+            "created": "2026-06-30",
+            "updated": "2026-12-16",
+            "title": "Energieeffizienzreform: Bundestagsbeschluss liegt vor, Ausschuss empfiehlt Vermittlung",
+            "topic": "Regulatorik",
+            "publishedDate": "2026-12-11",
+            "publisher": "Deutscher Bundestag / Bundesrat",
+            "sourceUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+            "summary": "Bundestagsbeschluss vom 10.12.2026 liegt als Bundesratsdrucksache 733/26 vom 11.12.2026 vor. Die separate Ausschussempfehlung 733/1/26 sieht für TOP 56 am 18.12.2026 die Anrufung des Vermittlungsausschusses vor. Das ist eine Ausschussempfehlung und noch kein Beschluss des Bundesrates. Verkündung und Inkrafttreten der Reform aus diesen Unterlagen nicht belegt.",
+            "action": "Eigene Bewertung: Vorgesehene Lockerungen nicht als geltendes Planungsrecht verwenden. Tatsächlichen Bundesratsbeschluss, etwaiges Vermittlungsverfahren, Verkündung und Inkrafttreten in den nächsten bestehenden Rechercheläufen prüfen.",
+            "source": "Amtliche Drucksachen und aktuell abgerufener Normtext",
+            "confidence": "32-seitiger Gesetzesbeschluss und 3-seitige Ausschussempfehlung textlich ausgelesen; Beschlussseite 1 und 11 sowie Empfehlungsseite 1 am 16.12.2026 visuell geprüft. § 11 und § 3 des geltenden Gesetzestextes gesondert abgerufen. Keine abschließende Rechtsberatung.",
+            "tags": "Energieeffizienzgesetz, Bundestagsbeschluss, Bundesrat, Vermittlung empfohlen, geltendes Recht getrennt",
+            "revisionHistory": [
+              {
+                "date": "2026-12-16",
+                "reason": "Amtlichen Gesetzesbeschluss und Ausschussempfehlung statt allein früherer Medienmeldung nachgeführt.",
+                "previousRecord": {
+                  "id": "id-2026-06-30-enefg-lockerung-rechenzentren",
+                  "created": "2026-06-30",
+                  "updated": "2026-06-30",
+                  "title": "EnEfG-Novelle k?nnte Rechenzentrumsauflagen lockern",
+                  "topic": "Regulatorik",
+                  "publishedDate": "2026-06-23",
+                  "publisher": "heise online",
+                  "sourceUrl": "https://www.heise.de/news/Energieeffizienz-Bundesregierung-will-Vorgaben-fuer-Rechenzentren-lockern-11342120.html",
+                  "summary": "Heise berichtet, dass die geplante Novelle des Energieeffizienzgesetzes beim Stromverbrauch von IT-Infrastruktur weniger streng ausfallen soll. Fuer die Flaechensuche ist das relevant, weil Abwaerme-, Effizienz- und Neubauanforderungen weiter regulatorisch in Bewegung sind; selbst kleine modulare Rechenzentren sollten daher weiterhin mit belastbarem PUE-/Abwaerme-/Messkonzept vorbereitet werden.",
+                  "action": "Regulatorik-Monitoring fortsetzen; bei Standortbewertung weiterhin Abwaermeabnehmer, Waermenetze und Messkonzept dokumentieren, statt auf kuenftige Lockerungen zu setzen.",
+                  "source": "heise online",
+                  "confidence": "hoch",
+                  "tags": "EnEfG, Energieeffizienzgesetz, Rechenzentren, Abwaerme, Regulatorik, Deutschland"
+                }
+              }
+            ],
+            "additionalSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-1-26.pdf",
+            "contextSourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html"
+          }
+        },
+        {
+          "date": "2026-12-19",
+          "reason": "HTTP 400 bei Kurzlink beziehungsweise TOP-Parameter; erfolgreich abgerufene amtliche Direktadressen verwendet.",
+          "previousRecord": {
+            "id": "id-2026-06-30-enefg-lockerung-rechenzentren",
+            "created": "2026-06-30",
+            "updated": "2026-12-19",
+            "title": "Energieeffizienzreform: Bundesrat ruft Vermittlungsausschuss nicht an; Verkündung gesondert prüfen",
+            "topic": "Regulatorik",
+            "publishedDate": "2026-12-18",
+            "publisher": "Bundesrat / amtliche Beschlussdrucksache",
+            "sourceUrl": "https://www.bundesrat.de/drs.html?id=733-26%28B%29",
+            "summary": "Bundesrat beschloss am 18.12.2026 zu dem am 10.12.2026 vom Bundestag verabschiedeten Gesetz, keinen Antrag auf Einberufung des Vermittlungsausschusses zu stellen. Zusätzlich fasste er eine Entschließung zu Finanzierung und Aufgabenlasten der Länder und Kommunen. Die vorherige Empfehlung des Wirtschaftsausschusses zur Vermittlung wurde damit nicht zum Beschlusstenor. Verkündung und Inkrafttreten sind aus dieser Beschlussdrucksache nicht belegt.",
+            "action": "Eigene Bewertung: Tatsächlichen Nachweis von Verkündung und Inkrafttreten nachführen, bevor vorgesehene Lockerungen als anwendbare Standortanforderungen übernommen werden. Keine unabhängige Rechtsberatung.",
+            "source": "Bundesratsbeschluss 733/26 (Beschluss)",
+            "confidence": "Original 2 Seiten textlich ausgelesen; Seite 1 visuell geprüft. Amtliche Tagesordnung führt denselben Beschlusstenor und ist keine unabhängige zweite Ursprungsinformation. Abgerufener konsolidierter § 11 zeigt weiterhin die bisherige Fassung; keine verkündete Änderung in den gezielt geprüften Quellen nachgewiesen.",
+            "tags": "Energieeffizienzgesetz, Bundesrat, keine Vermittlungsanrufung, Entschließung, Verkündung offen",
+            "revisionHistory": [
+              {
+                "date": "2026-12-16",
+                "reason": "Amtlichen Gesetzesbeschluss und Ausschussempfehlung statt allein früherer Medienmeldung nachgeführt.",
+                "previousRecord": {
+                  "id": "id-2026-06-30-enefg-lockerung-rechenzentren",
+                  "created": "2026-06-30",
+                  "updated": "2026-06-30",
+                  "title": "EnEfG-Novelle k?nnte Rechenzentrumsauflagen lockern",
+                  "topic": "Regulatorik",
+                  "publishedDate": "2026-06-23",
+                  "publisher": "heise online",
+                  "sourceUrl": "https://www.heise.de/news/Energieeffizienz-Bundesregierung-will-Vorgaben-fuer-Rechenzentren-lockern-11342120.html",
+                  "summary": "Heise berichtet, dass die geplante Novelle des Energieeffizienzgesetzes beim Stromverbrauch von IT-Infrastruktur weniger streng ausfallen soll. Fuer die Flaechensuche ist das relevant, weil Abwaerme-, Effizienz- und Neubauanforderungen weiter regulatorisch in Bewegung sind; selbst kleine modulare Rechenzentren sollten daher weiterhin mit belastbarem PUE-/Abwaerme-/Messkonzept vorbereitet werden.",
+                  "action": "Regulatorik-Monitoring fortsetzen; bei Standortbewertung weiterhin Abwaermeabnehmer, Waermenetze und Messkonzept dokumentieren, statt auf kuenftige Lockerungen zu setzen.",
+                  "source": "heise online",
+                  "confidence": "hoch",
+                  "tags": "EnEfG, Energieeffizienzgesetz, Rechenzentren, Abwaerme, Regulatorik, Deutschland"
+                }
+              },
+              {
+                "date": "2026-12-19",
+                "reason": "Tatsächlichen Bundesratsbeschluss nachgeführt; frühere Ausschussempfehlung und damaliger Prüfstand vollständig erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-06-30-enefg-lockerung-rechenzentren",
+                  "created": "2026-06-30",
+                  "updated": "2026-12-16",
+                  "title": "Energieeffizienzreform: Bundestagsbeschluss liegt vor, Ausschuss empfiehlt Vermittlung",
+                  "topic": "Regulatorik",
+                  "publishedDate": "2026-12-11",
+                  "publisher": "Deutscher Bundestag / Bundesrat",
+                  "sourceUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+                  "summary": "Bundestagsbeschluss vom 10.12.2026 liegt als Bundesratsdrucksache 733/26 vom 11.12.2026 vor. Die separate Ausschussempfehlung 733/1/26 sieht für TOP 56 am 18.12.2026 die Anrufung des Vermittlungsausschusses vor. Das ist eine Ausschussempfehlung und noch kein Beschluss des Bundesrates. Verkündung und Inkrafttreten der Reform aus diesen Unterlagen nicht belegt.",
+                  "action": "Eigene Bewertung: Vorgesehene Lockerungen nicht als geltendes Planungsrecht verwenden. Tatsächlichen Bundesratsbeschluss, etwaiges Vermittlungsverfahren, Verkündung und Inkrafttreten in den nächsten bestehenden Rechercheläufen prüfen.",
+                  "source": "Amtliche Drucksachen und aktuell abgerufener Normtext",
+                  "confidence": "32-seitiger Gesetzesbeschluss und 3-seitige Ausschussempfehlung textlich ausgelesen; Beschlussseite 1 und 11 sowie Empfehlungsseite 1 am 16.12.2026 visuell geprüft. § 11 und § 3 des geltenden Gesetzestextes gesondert abgerufen. Keine abschließende Rechtsberatung.",
+                  "tags": "Energieeffizienzgesetz, Bundestagsbeschluss, Bundesrat, Vermittlung empfohlen, geltendes Recht getrennt",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-16",
+                      "reason": "Amtlichen Gesetzesbeschluss und Ausschussempfehlung statt allein früherer Medienmeldung nachgeführt.",
+                      "previousRecord": {
+                        "id": "id-2026-06-30-enefg-lockerung-rechenzentren",
+                        "created": "2026-06-30",
+                        "updated": "2026-06-30",
+                        "title": "EnEfG-Novelle k?nnte Rechenzentrumsauflagen lockern",
+                        "topic": "Regulatorik",
+                        "publishedDate": "2026-06-23",
+                        "publisher": "heise online",
+                        "sourceUrl": "https://www.heise.de/news/Energieeffizienz-Bundesregierung-will-Vorgaben-fuer-Rechenzentren-lockern-11342120.html",
+                        "summary": "Heise berichtet, dass die geplante Novelle des Energieeffizienzgesetzes beim Stromverbrauch von IT-Infrastruktur weniger streng ausfallen soll. Fuer die Flaechensuche ist das relevant, weil Abwaerme-, Effizienz- und Neubauanforderungen weiter regulatorisch in Bewegung sind; selbst kleine modulare Rechenzentren sollten daher weiterhin mit belastbarem PUE-/Abwaerme-/Messkonzept vorbereitet werden.",
+                        "action": "Regulatorik-Monitoring fortsetzen; bei Standortbewertung weiterhin Abwaermeabnehmer, Waermenetze und Messkonzept dokumentieren, statt auf kuenftige Lockerungen zu setzen.",
+                        "source": "heise online",
+                        "confidence": "hoch",
+                        "tags": "EnEfG, Energieeffizienzgesetz, Rechenzentren, Abwaerme, Regulatorik, Deutschland"
+                      }
+                    }
+                  ],
+                  "additionalSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-1-26.pdf",
+                  "contextSourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html"
+                }
+              }
+            ],
+            "additionalSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+            "contextSourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html",
+            "committeeSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-1-26.pdf"
+          }
         }
       ],
-      "additionalSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-1-26.pdf",
-      "contextSourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html"
+      "additionalSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-26.pdf",
+      "contextSourceUrl": "https://www.gesetze-im-internet.de/enefg/__11.html",
+      "committeeSourceUrl": "https://dserver.bundestag.de/brd/2026/0733-1-26.pdf"
     },
     {
       "id": "id-2026-06-30-nlighten-ready-cabinet",
@@ -13523,6 +13978,20 @@
       "confidence": "Beide Originaldateien mit insgesamt 42 Seiten lokal gesichert und textlich ausgelesen; ausgewählte Methoden- und Ergebnispassagen visuell geprüft. Deutsche Auswertung im Auftrag von Greenpeace mit 139 bereinigten Datensätzen. Amerikanische Vorabveröffentlichung mit Bezugsjahr 2024 und ausdrücklich genannten Modellannahmen; keine eigene unabhängige Begutachtung.",
       "action": "Eigene Bewertung: Für jeden aussichtsreichen Standort Jahres- und Monatsprofil, Spitzenentnahme, Wasserherkunft, Wasserrecht und Rückkühlung gemeinsam konkretisieren. Geschlossener innerer Kreislauf und äußere Wärmeabgabe sind verschiedene Teile des Kühlkonzepts. Keine quantitative Übertragung nationaler oder amerikanischer Modellwerte auf ein Micro-Rechenzentrum und keine pauschale Pflicht aus Verbandsforderungen abgeleitet.",
       "tags": "Wasser, Kühlung, saisonal, Datenqualität, eigene Bewertung, keine freie Fläche"
+    },
+    {
+      "id": "id-2026-12-19-freiburg-cerdia-areal",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "title": "Freiburg Cerdia-Areal: weit fortgeschrittene Vermarktung und geplante Infrastruktur, keine gesicherte freie Fläche",
+      "topic": "Standortsuche / Gewerbeflächen / Netzinfrastruktur / Beschlussstand",
+      "sourceUrl": "https://ris.freiburg.de/api.php?document_type_id=4&document_relation_id=5942508100162&submission_id=5942508100162&id=69&json=1&platform=ris&system=ris",
+      "additionalSourceUrl": "https://ris.freiburg.de/api.php?document_type_id=5&document_relation_id=ni_2026-GR-304%7C5942508100162%7C1&agenda_item_id=ni_2026-GR-304%7C5942508100162%7C1&id=69&json=1&platform=ris&system=ris",
+      "contextSourceUrl": "https://www.areal-nord.de/das-projekt/",
+      "summary": "Amtliche Vorlage vom 18.11.2026 beschreibt ein rund 21 ha großes Entwicklungsareal. Rund 85 % sind laut dort wiedergegebener Eigenauskunft der Entwicklerin vermarktet oder reserviert. Genannt werden verschiedene Unternehmensansiedlungen und ein geplantes lokales Umspannwerk/Schalthaus mit rund 3.600 m². Der Gemeinderat nahm das Entwicklungskonzept am 08.12.2026 zur Kenntnis.",
+      "confidence": "Vorlage, 8 Anlagen und tatsächliche Ergebnisunterlage mit zusammen 35 Seiten lokal gesichert und maschinell ausgelesen; ausgewählte Aussagen visuell geprüft. Projektwebsite ergänzend gelesen. Prozentangaben sind zeitbezogene Anbieterangaben, keine eigenständig geprüfte Liste verfügbarer Parzellen. Keine vollständige Karten-, Baugrund- oder Anschlussprüfung.",
+      "action": "Eigene Bewertung: Regionaler Infrastruktur- und Flächenkonkurrenzkontext; erst bei konkret angebotenem Grundstück vertiefen. Keine freien Quadratmeter aus verbleibenden Prozenten berechnen. Geplante Umspannwerksfläche ist keine Angabe freier elektrischer Leistung. Störfallnachbarschaft, Artenschutz, Erschließung, Carrier und Bauzulässigkeit objektspezifisch prüfen. Keine Registrierung, Anfrage oder Kontaktaufnahme.",
+      "tags": "Freiburg, Cerdia, Areal Nord, Vermarktung, Infrastruktur, Kenntnisnahme, Verfügbarkeit offen"
     }
   ],
   "gridChecks": [
@@ -14423,7 +14892,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-18",
+    "lastRun": "2026-12-19",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -14451,8 +14920,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-18",
-    "lastResearchSummary": "51 kommunale Teilprüfungen; 2 Wasserstudien mit 42 Seiten ergänzt und Standort-Prüfkriterien präzisiert. Vollständige Ersatzdatei für Emmendinger Amtsblatt gefunden. Keine neue gesicherte freie Rechenzentrumsfläche.",
+    "lastResearchRun": "2026-12-19",
+    "lastResearchSummary": "51 kommunale Teilprüfungen; tatsächlichen Bundesratsbeschluss nachgeführt und Freiburger Cerdia-Unterlagen mit 35 Seiten ausgewertet. 11 Originaldokumente ergänzt; keine neue gesicherte freie Rechenzentrumsfläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."

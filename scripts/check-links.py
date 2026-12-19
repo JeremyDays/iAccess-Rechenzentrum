@@ -9,7 +9,15 @@ import requests
 
 
 ROOT = Path(__file__).resolve().parents[1]
-URL_RE = re.compile(r'''https?://[^\s"'<>);]+''')
+URL_RE = re.compile(r'''https?://[^\s"'<>;]+''')
+
+
+def clean_url(value):
+    value = value.rstrip(".,;")
+    # Preserve balanced parentheses in filenames, trim prose delimiters only.
+    while value.endswith(")") and value.count(")") > value.count("("):
+        value = value[:-1]
+    return value
 TRANSIENT_ERROR_MARKERS = (
     "ConnectionResetError",
     "RemoteDisconnected",
@@ -43,7 +51,7 @@ def collect_urls():
                             "index": index,
                             "field": field,
                             "title": title,
-                            "url": match.group(0).rstrip(".,;"),
+                            "url": clean_url(match.group(0)),
                         }
                     )
     unique = {}
@@ -64,7 +72,7 @@ def check(row):
             # A failed GET still follows the normal error classification below.
             response = requests.get(url, headers=headers, timeout=45, allow_redirects=True, stream=True)
         # Confirm HEAD-only 404 responses with the request used by a browser.
-        if response.status_code in {403, 404, 405, 406, 429} or response.status_code >= 500:
+        if response.status_code in {400, 403, 404, 405, 406, 429} or response.status_code >= 500:
             response = requests.get(url, headers=headers, timeout=45, allow_redirects=True, stream=True)
         result["status"] = response.status_code
         result["finalUrl"] = response.url
