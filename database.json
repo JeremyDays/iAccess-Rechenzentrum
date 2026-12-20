@@ -798,17 +798,17 @@
       "city": "Philippsburg",
       "region": "Landkreis Karlsruhe, Baden-Wuerttemberg",
       "country": "Deutschland",
-      "status": "Planung / Investor offen (2026-07-14 revalidiert)",
+      "status": "Planung; Vorentwurf laut Stadtbericht nur zur Kenntnis, Beteiligung zurückgestellt",
       "operator": "Projektentwickler nicht genannt",
       "type": "Konversions-/Energiepark-Standortbenchmark",
       "powerMw": "bis 700 MW Anschlussleistung laut Bericht",
-      "area": "rund 26 ha frueheres Goodyear-Umfeld / AKW-Infrastruktur",
-      "heatReuse": "Abwaerme-/Waermenutzung nicht belegt; als Pruefpunkt offen",
+      "area": "rund 25,8 ha Geltungsbereich laut amtlicher Aufstellungsbekanntmachung; keine frei verfügbare Fläche bestätigt",
+      "heatReuse": "Regionales Wärmekonzept ist Planungsziel; kein vollzogener Wärmevertrag nachgewiesen",
       "grid": "Ultranet-Konverter, mehrere Stromleitungen und EnBW-Grossbatterie als Standortumfeld berichtet",
       "connectivity": "Carrier-/Glasfaserlage standortgenau offen",
-      "source": "DataCenter-Insider 2026-06-18; kommunale Coverage 2026-07-14 revalidiert",
-      "sourceUrl": "https://www.datacenter-insider.de/700-mw-anschlussleistung-aus-akw-standort-soll-rechenzentrum-werden-a-05f79cc4ffc9272e4ac4292f365ba183/",
-      "notes": "Nicht als iAccess-Micro-Standort verstanden, sondern als Baden-Wuerttemberg-Benchmark fuer Konversionsflaechen mit aussergewoehnlicher Netznaehe. Weiter zu beobachten: Investor, B-Plan/FNP, Wasser/Kuehlung, Abwaerme, Schall, Brandschutz, Loeschwasser und Verkehr.",
+      "source": "Stadt Philippsburg, Bericht 18.12.2026; Vorlage 230/2026/GR und Anlagen",
+      "sourceUrl": "https://www.philippsburg.de/aktuelles-lesen/klares-ja-zum-projekt-dec-daten-energie-city.html",
+      "notes": "Gemeinderat hat laut Stadtbericht den Verwaltungsvorschlag nicht gebilligt. Gutachten und Planunterlagen zu vervollständigen. Beschlussauszug in geprüfter Ratsakte nicht gefunden. Bestehende Medienangabe bis 700 MW ist keine eingesehene Netzanschlusszusage. Grundwasserentnahme wegen Altlasten eingeschränkt; Löschwasser noch objektspezifisch zu bemessen. Keine freie Kleinfläche oder Anschlussleistung für iAccess bestätigt.",
       "tags": [
         "Baden-Wuerttemberg",
         "Philippsburg",
@@ -820,7 +820,45 @@
         "Hyperscale",
         "Benchmark"
       ],
-      "updatedAt": "2026-07-14"
+      "updatedAt": "2026-12-20",
+      "revisionHistory": [
+        {
+          "date": "2026-12-20",
+          "reason": "Veralteten Planungsstatus anhand aktueller kommunaler Ergebnisberichterstattung und Originalvorlage aktualisiert.",
+          "previousRecord": {
+            "id": "id-2026-07-03-philippsburg-energypark-700mw",
+            "name": "Philippsburg Energiepark / Rechenzentrumscampus in Pruefung",
+            "city": "Philippsburg",
+            "region": "Landkreis Karlsruhe, Baden-Wuerttemberg",
+            "country": "Deutschland",
+            "status": "Planung / Investor offen (2026-07-14 revalidiert)",
+            "operator": "Projektentwickler nicht genannt",
+            "type": "Konversions-/Energiepark-Standortbenchmark",
+            "powerMw": "bis 700 MW Anschlussleistung laut Bericht",
+            "area": "rund 26 ha frueheres Goodyear-Umfeld / AKW-Infrastruktur",
+            "heatReuse": "Abwaerme-/Waermenutzung nicht belegt; als Pruefpunkt offen",
+            "grid": "Ultranet-Konverter, mehrere Stromleitungen und EnBW-Grossbatterie als Standortumfeld berichtet",
+            "connectivity": "Carrier-/Glasfaserlage standortgenau offen",
+            "source": "DataCenter-Insider 2026-06-18; kommunale Coverage 2026-07-14 revalidiert",
+            "sourceUrl": "https://www.datacenter-insider.de/700-mw-anschlussleistung-aus-akw-standort-soll-rechenzentrum-werden-a-05f79cc4ffc9272e4ac4292f365ba183/",
+            "notes": "Nicht als iAccess-Micro-Standort verstanden, sondern als Baden-Wuerttemberg-Benchmark fuer Konversionsflaechen mit aussergewoehnlicher Netznaehe. Weiter zu beobachten: Investor, B-Plan/FNP, Wasser/Kuehlung, Abwaerme, Schall, Brandschutz, Loeschwasser und Verkehr.",
+            "tags": [
+              "Baden-Wuerttemberg",
+              "Philippsburg",
+              "Konversion",
+              "700 MW",
+              "Ultranet",
+              "Batteriespeicher",
+              "Netzanschluss",
+              "Hyperscale",
+              "Benchmark"
+            ],
+            "updatedAt": "2026-07-14"
+          }
+        }
+      ],
+      "updated": "2026-12-20",
+      "additionalSourceUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798"
     },
     {
       "id": "id-2026-07-26-site-baden-cloud-lahr",
@@ -1482,6 +1520,21 @@
       "notes": "Partnerkandidat aus eigener Herstellerreferenz; keine iAccess-Partnerschaft, kein Angebot und keine unabhängige Eignungsprüfung. Keine Kontaktaufnahme.",
       "source": "https://www.rittal.com/at-de_AT/Loesungen/Referenzen/KuenzDataCenter",
       "tags": "Container, Racks, Kühlung, Partnerkandidat"
+    },
+    {
+      "id": "id-2026-12-20-continum-freiburg",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "name": "Continum AG",
+      "role": "Regionaler Cloud- und Rechenzentrumsbetreiber; potenzieller Markt- und Kooperationskontakt",
+      "region": "Freiburg, Karlsruhe, Stutensee laut Anbieter",
+      "contact": "https://www.continum.net/",
+      "references": "Anbieter nennt 3 eigene Rechenzentren, redundante Internetanbindung mit DE-CIX sowie Wasser-Luft-Wärmetauscher und Freikühler. Hauptsitz laut Impressum: Freiburg.",
+      "notes": "Betreiberangaben, keine unabhängige Zertifikats-, Messwert- oder Anschlussprüfung. Beworbener Jahres-PUE unter 1,19 ohne hier geprüfte Messgrenze und standortscharfe Messreihe nicht als Projektannahme übernommen. Büroanschrift nicht als freie Rechenzentrumsparzelle behandelt. Freie Kapazität, Carriertrassen, Anschlussleistung und Flächenangebot nicht bestätigt. Keine Kontaktaufnahme oder Geschäftsbeziehung.",
+      "tags": "Freiburg, Betreiber, Cloud, Marktakteur, Verfügbarkeit offen",
+      "source": "Continum / Rechenzentrumsseite und Impressum, abgerufen 20.12.2026",
+      "sourceUrl": "https://www.continum.net/rechenzentren/",
+      "contextSourceUrl": "https://www.continum.net/impressum/"
     }
   ],
   "planning": [
@@ -2476,6 +2529,21 @@
       "notes": "Laut Begründung rund 20.092 m² Geltungsbereich und 15.292 m² GE. Bestehende Betriebsnutzung; Altlasten, Nachtgeräusche, Löschwasser und Entwässerung projektbezogen prüfen. Keine gesicherte Bezugsleistung, Kauf-/Pachtverfügbarkeit oder Rechenzentrumsgenehmigung.",
       "source": "Gemeinde Glottertal / Originalplanunterlagen",
       "sourceUrl": "https://www.gemeinde-glottertal.de/p/bauleitplanung"
+    },
+    {
+      "id": "id-2026-12-20-philippsburg-dec-plan",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "municipality": "Philippsburg",
+      "state": "Baden-Württemberg",
+      "planName": "DEC Daten.Energie.City",
+      "status": "Aufstellung 16.06.2026; Vorentwurf laut Stadtbericht 18.12.2026 nur zur Kenntnis, Beteiligung zurückgestellt",
+      "dataCenter": "Rechenzentrumsprojekt als Planungsziel; keine rechtskräftige neue Zulassung oder freie Kleinfläche belegt",
+      "documents": "7 Originaldokumente, 120 Seiten: Aufstellungsbekanntmachung, Vorlage und 5 Anlagen. Siehe Dokumentauswertungen.",
+      "notes": "Ursprünglicher Beschlussvorschlag ist kein Ergebnis. Planungsunterlagen Stand November 2026 mit offenen Textfestsetzungen und Gutachten. Immissionsschutz, Grundwasser, Altlasten, Artenschutz und objektspezifische Löschwasserversorgung offen. Separater Ergebnis-Auszug nicht gefunden; kommunaler Sitzungsbericht als Ergebnisquelle gekennzeichnet.",
+      "source": "Stadt Philippsburg / öffentliche Ratsakte",
+      "sourceUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "contextSourceUrl": "https://www.philippsburg.de/aktuelles-lesen/klares-ja-zum-projekt-dec-daten-energie-city.html"
     }
   ],
   "pdfExtracts": [
@@ -7412,6 +7480,125 @@
       "localFile": "",
       "localArchiveFile": "assets/source-archive/ris.freiburg.de/aba6391973fdfc95.pdf",
       "tags": "Amtliche Originalquelle, Verfahrensstand, Planung und Vollzug getrennt"
+    },
+    {
+      "id": "id-2026-12-20-pdf-01",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "municipality": "Philippsburg",
+      "documentTitle": "Philippsburg DEC: Aufstellungsbekanntmachung vom 17.06.2026",
+      "documentType": "Amtliche Originalunterlage / Planungsstand",
+      "pages": "1",
+      "keyFacts": "1 Seite ausgelesen. Aufstellungsbeschluss vom 16.06.2026; Geltungsbereich rund 25,8 ha. Historischer Verfahrensbeginn, keine heutige Zulassung.",
+      "technicalFacts": "Ursprüngliche Vorlage und tatsächlicher Verfahrensstand getrennt: Stadtbericht 18.12.2026 nennt nur Kenntnisnahme und Zurückstellung der Beteiligung. Kein separater Beschluss- oder Niederschriftsauszug in der gezielt geöffneten Ratsakte verfügbar.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung nach Gutachten-Skill; keine unabhängige fachtechnische Prüfung. Keine freie Kleinfläche oder Netzzusage für iAccess abgeleitet.",
+      "sourceUrl": "https://www.philippsburg.de/files/philippsburg/Oeffentliche%20Bekanntgaben/2026/Bekanntmachung%20Aufstellungsbeschluss%20-%20Entwurf%20-%20fuer%20Stadtanzei%281%29.pdf",
+      "sourcePageUrl": "https://www.philippsburg.de/index.php/oeffentliche-bekanntmachungen-nachrichtenleser/bekanntmachung-ueber-die-aufstellung-des-bebauungsplans-dec-daten-energie-city-in-philippsburg-vom-17-06-2026.html",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.philippsburg.de/87a20174afdd097c.pdf",
+      "tags": "Philippsburg, DEC, Originalquelle, Entwurf, Beschlussvorschlag und Ergebnis getrennt"
+    },
+    {
+      "id": "id-2026-12-20-pdf-02",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "municipality": "Philippsburg",
+      "documentTitle": "Philippsburg DEC: Sitzungsvorlage 230/2026/GR vom 08.12.2026",
+      "documentType": "Amtliche Originalunterlage / Planungsstand",
+      "pages": "2",
+      "keyFacts": "2 Seiten ausgelesen; Seite 1 visuell geprüft. Ursprünglicher Verwaltungsvorschlag zur Billigung und frühen Beteiligung; Abstimmungsfelder leer. Laut späterer Stadtmeldung vom 18.12.2026 durch geänderten Beschluss ersetzt: nur Kenntnisnahme, Beteiligung zurückgestellt.",
+      "technicalFacts": "Ursprüngliche Vorlage und tatsächlicher Verfahrensstand getrennt: Stadtbericht 18.12.2026 nennt nur Kenntnisnahme und Zurückstellung der Beteiligung. Kein separater Beschluss- oder Niederschriftsauszug in der gezielt geöffneten Ratsakte verfügbar.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung nach Gutachten-Skill; keine unabhängige fachtechnische Prüfung. Keine freie Kleinfläche oder Netzzusage für iAccess abgeleitet.",
+      "sourceUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021402",
+      "sourcePageUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/philippsburg.ris-portal.de-443/ba3bfda15821458a.pdf",
+      "tags": "Philippsburg, DEC, Originalquelle, Entwurf, Beschlussvorschlag und Ergebnis getrennt"
+    },
+    {
+      "id": "id-2026-12-20-pdf-03",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "municipality": "Philippsburg",
+      "documentTitle": "Philippsburg DEC: Anlage 1: zeichnerische Planfestsetzungen, Entwurf",
+      "documentType": "Amtliche Originalunterlage / Planungsstand",
+      "pages": "1",
+      "keyFacts": "1 Planseite maschinell ausgelesen; keine vollständige kartografische Prüfung. GRZ 0,8 und absolute Oberkanten 130 beziehungsweise 138 m über NHN laut Planbeschriftung; nicht mit Bauhöhen über Gelände gleichsetzen. Datumsfelder zu Satzung und Inkrafttreten offen.",
+      "technicalFacts": "Ursprüngliche Vorlage und tatsächlicher Verfahrensstand getrennt: Stadtbericht 18.12.2026 nennt nur Kenntnisnahme und Zurückstellung der Beteiligung. Kein separater Beschluss- oder Niederschriftsauszug in der gezielt geöffneten Ratsakte verfügbar.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung nach Gutachten-Skill; keine unabhängige fachtechnische Prüfung. Keine freie Kleinfläche oder Netzzusage für iAccess abgeleitet.",
+      "sourceUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021403",
+      "sourcePageUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/philippsburg.ris-portal.de-443/193cc62d69b34ba2.pdf",
+      "tags": "Philippsburg, DEC, Originalquelle, Entwurf, Beschlussvorschlag und Ergebnis getrennt"
+    },
+    {
+      "id": "id-2026-12-20-pdf-04",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "municipality": "Philippsburg",
+      "documentTitle": "Philippsburg DEC: Anlage 2: Umweltbericht – Bestandsanalyse, 27.11.2026",
+      "documentType": "Amtliche Originalunterlage / Planungsstand",
+      "pages": "38",
+      "keyFacts": "38 Seiten maschinell ausgelesen; Seite 10 visuell geprüft. Früher Bearbeitungsstand: Schallbeitrag erst zur Offenlage, Faunauntersuchungen nicht abgeschlossen, keine flurstücksbezogenen Bodenbewertungen. Bestandsanalyse ersetzt keine vollständige Auswirkungsprognose oder Objektgenehmigung.",
+      "technicalFacts": "Ursprüngliche Vorlage und tatsächlicher Verfahrensstand getrennt: Stadtbericht 18.12.2026 nennt nur Kenntnisnahme und Zurückstellung der Beteiligung. Kein separater Beschluss- oder Niederschriftsauszug in der gezielt geöffneten Ratsakte verfügbar.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung nach Gutachten-Skill; keine unabhängige fachtechnische Prüfung. Keine freie Kleinfläche oder Netzzusage für iAccess abgeleitet.",
+      "sourceUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021404",
+      "sourcePageUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/philippsburg.ris-portal.de-443/9eddbc2221a72039.pdf",
+      "tags": "Philippsburg, DEC, Originalquelle, Entwurf, Beschlussvorschlag und Ergebnis getrennt"
+    },
+    {
+      "id": "id-2026-12-20-pdf-05",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "municipality": "Philippsburg",
+      "documentTitle": "Philippsburg DEC: Anlage 3: Übersichtsplan Geltungsbereich",
+      "documentType": "Amtliche Originalunterlage / Planungsstand",
+      "pages": "1",
+      "keyFacts": "1 Planseite maschinell ausgelesen; keine vollständige kartografische Prüfung oder parzellenscharfe Verfügbarkeitsbewertung. Originalplan unverändert als Quelle gesichert.",
+      "technicalFacts": "Ursprüngliche Vorlage und tatsächlicher Verfahrensstand getrennt: Stadtbericht 18.12.2026 nennt nur Kenntnisnahme und Zurückstellung der Beteiligung. Kein separater Beschluss- oder Niederschriftsauszug in der gezielt geöffneten Ratsakte verfügbar.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung nach Gutachten-Skill; keine unabhängige fachtechnische Prüfung. Keine freie Kleinfläche oder Netzzusage für iAccess abgeleitet.",
+      "sourceUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021405",
+      "sourcePageUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/philippsburg.ris-portal.de-443/de4d689f77f3f65a.pdf",
+      "tags": "Philippsburg, DEC, Originalquelle, Entwurf, Beschlussvorschlag und Ergebnis getrennt"
+    },
+    {
+      "id": "id-2026-12-20-pdf-06",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "municipality": "Philippsburg",
+      "documentTitle": "Philippsburg DEC: Anlage 4: Fachbeitrag Verkehr, 27.11.2026",
+      "documentType": "Amtliche Originalunterlage / Planungsstand",
+      "pages": "31",
+      "keyFacts": "31 Seiten ausgelesen. Zusammenfassung Seite 19: Prognose unter Annahme von bis zu 700 Arbeitsplätzen; Knotenpunkt Goodyearstraße/L 555 erreicht rechnerisch Qualitätsstufe B. Modellbewertung unter Studienannahmen, kein Ist-Nachweis einer realisierten Rechenzentrumsnutzung und nicht auf Micro-Standorte übertragen.",
+      "technicalFacts": "Ursprüngliche Vorlage und tatsächlicher Verfahrensstand getrennt: Stadtbericht 18.12.2026 nennt nur Kenntnisnahme und Zurückstellung der Beteiligung. Kein separater Beschluss- oder Niederschriftsauszug in der gezielt geöffneten Ratsakte verfügbar.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung nach Gutachten-Skill; keine unabhängige fachtechnische Prüfung. Keine freie Kleinfläche oder Netzzusage für iAccess abgeleitet.",
+      "sourceUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021406",
+      "sourcePageUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/philippsburg.ris-portal.de-443/80725fff5e880d18.pdf",
+      "tags": "Philippsburg, DEC, Originalquelle, Entwurf, Beschlussvorschlag und Ergebnis getrennt"
+    },
+    {
+      "id": "id-2026-12-20-pdf-07",
+      "created": "2026-12-20",
+      "updated": "2026-12-20",
+      "municipality": "Philippsburg",
+      "documentTitle": "Philippsburg DEC: Anlage 5: Bebauungsplanfassung zur frühzeitigen Beteiligung, 27.11.2026",
+      "documentType": "Amtliche Originalunterlage / Planungsstand",
+      "pages": "46",
+      "keyFacts": "46 Seiten ausgelesen; Seite 29 visuell geprüft. Begründung nennt eingeschränkte Grundwasserentnahme wegen Altlasten, wasserrechtliche Erlaubnis für Kühlung und noch konkret zu bemessende Löschwasserversorgung. Schallbeitrag erst zur Offenlage vorgesehen. Planungsrechtlicher Textteil enthält noch weitgehend Abschnittsüberschriften; keine rechtskräftigen neuen Festsetzungen.",
+      "technicalFacts": "Ursprüngliche Vorlage und tatsächlicher Verfahrensstand getrennt: Stadtbericht 18.12.2026 nennt nur Kenntnisnahme und Zurückstellung der Beteiligung. Kein separater Beschluss- oder Niederschriftsauszug in der gezielt geöffneten Ratsakte verfügbar.",
+      "planningFacts": "Original unverändert lokal gesichert. Eigene Quellenbewertung nach Gutachten-Skill; keine unabhängige fachtechnische Prüfung. Keine freie Kleinfläche oder Netzzusage für iAccess abgeleitet.",
+      "sourceUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021407",
+      "sourcePageUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/philippsburg.ris-portal.de-443/c85342cc57d59088.pdf",
+      "tags": "Philippsburg, DEC, Originalquelle, Entwurf, Beschlussvorschlag und Ergebnis getrennt"
     }
   ],
   "media": [
@@ -8699,15 +8886,15 @@
     {
       "id": "id-2026-07-03-philippsburg-700mw-konversion",
       "date": "2026-07-03",
-      "publishedDate": "2026-06-18",
+      "publishedDate": "2026-12-18",
       "topic": "Standortbenchmark Baden-Wuerttemberg",
-      "publisher": "DataCenter-Insider",
-      "sourceUrl": "https://www.datacenter-insider.de/700-mw-anschlussleistung-aus-akw-standort-soll-rechenzentrum-werden-a-05f79cc4ffc9272e4ac4292f365ba183/",
-      "title": "Philippsburg: 700-MW-Anschlussleistung als Konversions- und Netznaehe-Benchmark",
-      "summary": "Ein Projektentwickler prueft in Philippsburg einen Rechenzentrumscampus mit bis zu 700 MW Anschlussleistung auf rund 26 ha im frueheren Goodyear-/AKW-Umfeld. Berichtet werden Ultranet-Konverter, mehrere Stromleitungen und ein geplanter EnBW-Batteriespeicher mit 800 MWh als Standortumfeld.",
+      "publisher": "Stadt Philippsburg / öffentlicher Ratszugang",
+      "sourceUrl": "https://www.philippsburg.de/aktuelles-lesen/klares-ja-zum-projekt-dec-daten-energie-city.html",
+      "title": "Philippsburg DEC: Vorentwurf nur zur Kenntnis genommen; frühe Beteiligung zurückgestellt",
+      "summary": "Die Stadtmeldung vom 18.12.2026 berichtet, dass der Gemeinderat den Verwaltungsvorschlag durch einen geänderten Beschluss ersetzte: nur Kenntnisnahme, keine Billigung des Vorentwurfs; frühzeitige Beteiligung bis zur Vervollständigung der Unterlagen zurückgestellt. Vorzulegen sind unter anderem textliche Festsetzungen, Kenndatenblatt und Untersuchungsrahmen; eine Einwohnerversammlung ist vorgesehen. Unabhängige Gutachten sollen von der Stadt beauftragt und vom Vorhabenträger bezahlt werden.",
       "relevance": "Nicht Zielgroesse fuer iAccess, aber sehr wichtig als BW-Referenz: starke RZ-Standorte entstehen dort, wo Brownfield-/Konversionsflaechen, Hoechstspannungsnaehe, Energieinfrastruktur und planungsrechtliche Perspektive zusammenfallen.",
-      "action": "Philippsburg gezielt auf Bauleitplanung, Investorentscheidung, Netz-/Wasser-/Laerm-/Abwaermeunterlagen und technische Gutachten beobachten; fuer iAccess als Benchmark, nicht als Kleinstandort behandeln.",
-      "status": "2026-07-14 revalidiert",
+      "action": "Eigene Bewertung: Vollständige Unterlagen und späteren tatsächlichen Beteiligungsbeschluss nachführen. Entwurfswerte nicht als bereits geltende Rechenzentrumszulassung übernehmen. Altlasten, Grundwasser, Kühlung, Schall und Löschwasser bleiben objektbezogen offen. BW-Planungsbenchmark, keine bestätigte iAccess-Fläche.",
+      "status": "Laut kommunalem Sitzungsbericht: Billigung und frühe Beteiligung zurückgestellt",
       "tags": [
         "Philippsburg",
         "Baden-Wuerttemberg",
@@ -8716,7 +8903,38 @@
         "Ultranet",
         "Batteriespeicher",
         "Hyperscale"
-      ]
+      ],
+      "revisionHistory": [
+        {
+          "date": "2026-12-20",
+          "reason": "Kommunale Originalunterlagen und späteren berichteten Beschluss nachgeführt; früheren Medienstand erhalten.",
+          "previousRecord": {
+            "id": "id-2026-07-03-philippsburg-700mw-konversion",
+            "date": "2026-07-03",
+            "publishedDate": "2026-06-18",
+            "topic": "Standortbenchmark Baden-Wuerttemberg",
+            "publisher": "DataCenter-Insider",
+            "sourceUrl": "https://www.datacenter-insider.de/700-mw-anschlussleistung-aus-akw-standort-soll-rechenzentrum-werden-a-05f79cc4ffc9272e4ac4292f365ba183/",
+            "title": "Philippsburg: 700-MW-Anschlussleistung als Konversions- und Netznaehe-Benchmark",
+            "summary": "Ein Projektentwickler prueft in Philippsburg einen Rechenzentrumscampus mit bis zu 700 MW Anschlussleistung auf rund 26 ha im frueheren Goodyear-/AKW-Umfeld. Berichtet werden Ultranet-Konverter, mehrere Stromleitungen und ein geplanter EnBW-Batteriespeicher mit 800 MWh als Standortumfeld.",
+            "relevance": "Nicht Zielgroesse fuer iAccess, aber sehr wichtig als BW-Referenz: starke RZ-Standorte entstehen dort, wo Brownfield-/Konversionsflaechen, Hoechstspannungsnaehe, Energieinfrastruktur und planungsrechtliche Perspektive zusammenfallen.",
+            "action": "Philippsburg gezielt auf Bauleitplanung, Investorentscheidung, Netz-/Wasser-/Laerm-/Abwaermeunterlagen und technische Gutachten beobachten; fuer iAccess als Benchmark, nicht als Kleinstandort behandeln.",
+            "status": "2026-07-14 revalidiert",
+            "tags": [
+              "Philippsburg",
+              "Baden-Wuerttemberg",
+              "Konversion",
+              "Netzanschluss",
+              "Ultranet",
+              "Batteriespeicher",
+              "Hyperscale"
+            ]
+          }
+        }
+      ],
+      "updated": "2026-12-20",
+      "additionalSourceUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "confidence": "7 Originaldateien mit 120 Seiten gelesen. Die Verwaltungsvorlage 230/2026/GR enthält nur einen Beschlussvorschlag mit leeren Abstimmungsfeldern. Spätere kommunale Berichterstattung ist Ergebnisquelle; kein separater Beschluss-/Niederschriftsauszug in der gezielt geprüften Ratsakte gefunden. Keine erfundene Stimmenzahl."
     },
     {
       "id": "id-2026-07-03-microsoft-grevenbroich-zoning",
@@ -14892,7 +15110,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-19",
+    "lastRun": "2026-12-20",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -14920,8 +15138,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-19",
-    "lastResearchSummary": "51 kommunale Teilprüfungen; tatsächlichen Bundesratsbeschluss nachgeführt und Freiburger Cerdia-Unterlagen mit 35 Seiten ausgewertet. 11 Originaldokumente ergänzt; keine neue gesicherte freie Rechenzentrumsfläche.",
+    "lastResearchRun": "2026-12-20",
+    "lastResearchSummary": "52 kommunale Teilprüfungen; Philippsburger Verfahrensstand korrigiert, 7 Originaldokumente mit 120 Seiten und 1 regionalen Betreiber ergänzt. Keine neue gesicherte freie Fläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."

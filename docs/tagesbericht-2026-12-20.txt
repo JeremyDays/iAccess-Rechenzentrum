@@ -1,0 +1,67 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 20.12.2026
+Auslöser: 20.12.2026, 07:30:21 Europe/Berlin; Bearbeitung im bestehenden Lauf.
+
+Ergebnis und Änderungen
+52 kommunale Teilprüfungen. Zum bekannten Philippsburger Rechenzentrumsprojekt den bisherigen Standort und Befund mit vollständiger Vorfassung aktualisiert. 7 Originaldokumente mit 120 Dateiseiten und 1 Bauleitplaneintrag ergänzt. Continum AG als 1 regionalen Betreiber neu erfasst; keine vereinbarte Partnerschaft. Keine neue gesicherte freie Rechenzentrumsfläche.
+
+Philippsburg: Verwaltungsvorschlag und berichtetes Ergebnis unterscheiden
+Belegt durch spätere kommunale Berichterstattung vom 18.12.2026: Der Gemeinderat nahm den Vorentwurf nur zur Kenntnis. Die Billigung und frühe Beteiligung wurden bis zur Vervollständigung zurückgestellt. Textliche Festsetzungen, Kenndatenblatt und Untersuchungsrahmen sind nachzureichen; eine Einwohnerversammlung ist vorgesehen. Unabhängige Gutachten sollen durch die Stadt beauftragt und vom Vorhabenträger bezahlt werden. Die Unterstützung des Projekts ersetzt diese Verfahrensschritte nicht.
+Die Originalvorlage 230/2026/GR zur Sitzung am 08.12.2026 enthält den ursprünglichen Vorschlag zur Billigung und Beteiligung. Ihre Abstimmungsfelder sind leer. In der gezielt geöffneten Sitzung und Detailakte zu Tagesordnungspunkt 6 wurde kein separater Beschluss- oder Niederschriftsauszug gefunden. Ergebnisquelle ist deshalb ausdrücklich der spätere Stadtbericht; keine persönlich geprüfte Niederschrift und keine erfundene Stimmenzahl.
+Der ebenfalls am 18.12.2026 ausgewertete private Ausschreibungsaggregator beschreibt weiterhin den Vorschlag als anstehende Entscheidung. Diese Darstellung wurde nicht als tatsächliches Ergebnis übernommen. Quellen widersprechen sich beim Verfahrensstand; spätere kommunale Ergebnisberichterstattung und ursprüngliche Vorlage bleiben getrennt dokumentiert.
+Stadtbericht: https://www.philippsburg.de/aktuelles-lesen/klares-ja-zum-projekt-dec-daten-energie-city.html
+Ratsakte: https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798
+Vergleichsquelle mit offenem Ergebnis: https://tendigo.de/geplante-ausschreibungen/landkreis-karlsruhe/lkka-daten-energie-city-philippsburg
+
+Originaldokumente und fachliche Prüfgrenzen
+7 Dateien, 120 Seiten: Aufstellungsbekanntmachung 1; Vorlage 230/2026/GR 2; zeichnerische Planfestsetzungen 1; Umweltbericht als Bestandsanalyse 38; Übersichtsplan 1; Fachbeitrag Verkehr 31; Bebauungsplanfassung zur frühzeitigen Beteiligung 46. Alle Originaldateien heruntergeladen und maschinell ausgelesen. Vorlage Seite 1, Umweltbericht Seite 10 und Planbegründung Seite 29 visuell geprüft. Weitere Inhalte gezielt textlich bewertet; keine vollständige Karten-, Baugrund- oder unabhängige Gutachtenprüfung.
+Aufstellung vom 16.06.2026 für rund 25,8 ha ist belegt; dies ist keine aktuell verfügbare Fläche. Die übrigen Unterlagen haben überwiegend Stand November 2026. Heute neu erfasst bedeutet nicht heute neu verfasst.
+Umweltbericht und Begründung benennen offene Grundlagen: Schallbeitrag erst zur Offenlage, Faunauntersuchungen nicht abgeschlossen, keine flurstücksbezogenen Bodenbewertungen. Altlasten und bauwerksrelevantes Grundwasser bleiben projektbezogene Risiken. Die Begründung beschreibt Grundwasserentnahme zur Kühlung als eingeschränkt und erlaubnispflichtig; die bestehende Löschwasserversorgung muss noch konkret bemessen werden. Daraus keine bestätigte Kühlwasser- oder Löschwasserkapazität abgeleitet.
+Die Verkehrsprognose bewertet den Knotenpunkt Goodyearstraße/L 555 unter ihren Modellannahmen mit Qualitätsstufe B. Sie setzt unter anderem bis zu 700 Arbeitsplätze an. Dies ist weder ein nachgewiesener Betrieb noch eine belastbare Annahme für kleine Container-Rechenzentren. Bestehende Medienangaben zur elektrischen Anschlussleistung wurden nicht als eingesehene Netzanschlussverträge ausgegeben.
+Planbeschriftungen mit Oberkanten in m über NHN sind nicht mit Bauhöhen über Gelände gleichzusetzen. Der textliche Festsetzungsteil ist noch unvollständig; keine rechtskräftigen neuen Festsetzungen behauptet. Originale nach dem Gutachten-Skill unverändert erhalten; eigene Quellenbewertung getrennt.
+Eigene Bewertung: Planungsbenchmark für Brownfield-Entwicklung, keine bestätigte iAccess-Parzelle. Nächster entscheidender Beleg wäre ein tatsächlicher späterer Beteiligungsbeschluss mit vollständigem Untersuchungsumfang; danach objektspezifische Bestätigung von Strom, Kühlung, Wasser, Schall und Brandschutz.
+Originaladressen sämtlicher Dateien stehen in den 7 Dokumentauswertungen der Website.
+
+Regionaler Betreiber: Continum AG
+Neu im Akteursbestand: Continum AG, laut Impressum mit Hauptsitz in Freiburg. Der Anbieter beschreibt 3 Rechenzentren in Freiburg, Karlsruhe und Stutensee sowie redundante Internetanbindung mit DE-CIX, Wasser-Luft-Wärmetauscher und Freikühler. Diese Angaben sind Betreiberangaben. Zertifikate, Messgrenzen und standortscharfe Messreihen wurden hier nicht unabhängig überprüft. Den beworbenen Jahres-PUE unter 1,19 deshalb nicht als Projektannahme übernommen. Büroanschrift nicht als freie Rechenzentrumsparzelle behandelt. Freie Kapazität, Kauf-/Pachtfläche, Anschlussleistung und Carriertrassen bleiben unbestätigt. Keine Kontaktaufnahme oder Geschäftsbeziehung.
+Betreiberquelle: https://www.continum.net/rechenzentren/
+Impressum: https://www.continum.net/impressum/
+Ein über Suchtreffer beobachteter älterer Broschürenlink lieferte 404; kein neuer öffentlicher Datenbankverweis darauf angelegt. Aktuelle Betreiberseiten als Quellen erhalten.
+
+Priorisierter Suchraum und bestehende Befunde
+Denzlinger Gemeindeseite und bekannte Interessentenliste weiterverfolgt. Die bereits erfasste Presseankündigung für den 17.02.2027 ist keine aktuelle Vergabeunterlage. Freiburger Cerdia-Unterlagen vom Vorlauf erneut abgerufen; keine doppelte Dokumenterfassung. Die historische Vermarktungsquote und das geplante Schalthaus belegen keine freie Kundenleistung. Bekannte Glottertaler und Sasbacher Planpakete revalidiert, nicht erneut als neue Gutachten gezählt. Vollständige Emmendinger Amtsblatt-Ersatzdatei zum 16.12.2026 bleibt verfügbar; keine bereits gelöste Quellenlücke erneut als neuer Fund gezählt.
+Bundesratsbeschluss vom 18.12.2026 und konsolidierten § 11 Energieeffizienzgesetz erneut gelesen. Kein neuer Sachstand gegenüber dem Vorlauf belegt. Aus der unterbliebenen Vermittlungsanrufung weder Verkündung noch Inkrafttreten abgeleitet. Bereits erfassten Regulierungsbefund nicht dupliziert.
+Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+
+Nachrichtensuche
+Breite Websuche und Direktabrufe bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern, Stadtwerken und Netzbetreibern. Neue Meldungen zu Memmingen und Arbeitsbedingungen bei OVHcloud gelesen und gesichert; keine unmittelbar verfügbare Kleinfläche in Baden-Württemberg daraus abgeleitet. Sekundärberichte und Suchtreffer nicht als alleinige Bestätigung für Standort- oder Rechtsaussagen verwendet. Bereits bekannte Studien und nachgelagerte Medienberichte nicht doppelt gezählt.
+Die neu erzeugten Bitkom-Presse-PDFs haben neue Dateiinhalte, behandeln aber weiterhin dieselbe bereits erfasste Presseinformation vom 14.12.2026; keine neuen unabhängigen Studien daraus erzeugt.
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen, Philippsburg
+52 Teilprüfungen; keine vollständigen Aktenprüfungen. Gemeinde, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien und Abrufprobleme in der lokalen Detailmatrix vermerkt; Gemeinden bleiben für systematische Prüfung offen.
+Mit bekannten Rechenzentrums- oder technischen Infrastrukturbezügen unter anderem Denzlingen, Freiburg, Appenweier und Sasbach. Neu vertieft wurde das bereits bekannte Philippsburger Rechenzentrumsprojekt. Diese Bezüge sind keine neuen freien Flächen. In den übrigen ausgewerteten Teilprüfungen kein neuer gesicherter Standort; nicht gefunden ist nicht widerlegt.
+Philippsburger Amtsblattzugang: Stadtseite verweist auf verzögerte freie Verfügbarkeit nach 4 Wochen. Der verlinkte Kiosk lieferte nur eine allgemeine Oberfläche. Keine aktuelle vollständige Amtsblattprüfung behauptet. Spätere kommunale Nachricht als Ergebnisquelle verfügbar.
+
+Lokale Sicherung
+860 Abrufpositionen; 834 erfolgreich lokal archiviert. 22 gegenüber dem Vorlauf neu archivierte Quellenadressen. 172 unterschiedliche PDF-Dateien mit insgesamt 2591 Seiten in den ausgewerteten Abrufen; 9 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 13 PDF-Dateien mit unvollständiger Texterschließung. Diese Dateistatistik ist keine Zahl unabhängig neuer Erkenntnisse.
+Neue Quellen mit scripts/archive-sources.py lokal gesichert. Originaldateien, frühere Fassungen und vorhandene Auszüge erhalten. Keine neuen Fotos oder technischen Zeichnungen in die Galerie übernommen. Originalpläne bleiben als Quellen-PDF erfasst; keine erfundenen Zeichnungen. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht.
+
+PDF-Verfügbarkeit und Linkprüfung
+270 erfasste Dokumentquellen geprüft: 270 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1791 unterschiedliche öffentliche Links geprüft: 1760 erreichbar, 31 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 7 × HTTP 403; 3 × Zeitüberschreitung; 2 × Zertifikatsprüfung fehlgeschlagen; 2 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe und keine verarbeiteten Uploads. Deshalb kein Fragen-PDF erstellt; Versand des normalen Tagesberichts.
+
+Statistik
+Dokumentauswertungen 263 → 270; Unternehmen 24 → 25; Bauleitplaneinträge 40 → 41. 2 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Unverändert: 275 Befunde, 34 Standorte, 16 Anforderungen, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Neu recherchierte mögliche Partner/Marktakteure 1; vereinbarte Partnerschaften 0; neue gesicherte freie Flächen 0.
+
+Laufkontrolle, Veröffentlichung und Versand
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 19.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 20.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-20.txt
+Tatsächliche Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.

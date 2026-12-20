@@ -1,7 +1,7 @@
 {
-  "checked": 1778,
-  "ok": 1750,
-  "blocked": 28,
+  "checked": 1791,
+  "ok": 1760,
+  "blocked": 31,
   "broken": 0,
   "results": [
     {
@@ -18,6 +18,18 @@
     },
     {
       "collection": "drawings",
+      "index": 2,
+      "field": "url",
+      "title": "DCO Chilled Water Loop Schematic",
+      "url": "https://www.pdl.cmu.edu/DCO/DCOtour.shtml",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x23ae580f2c0>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
+    },
+    {
+      "collection": "drawings",
       "index": 3,
       "field": "url",
       "title": "Data Center Cooling Piping Diagram",
@@ -30,15 +42,27 @@
     },
     {
       "collection": "findings",
-      "index": 167,
+      "index": 121,
       "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 429,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://weidenstetten.de/",
+      "status": null,
+      "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": ""
+      "error": "HTTPSConnectionPool(host='weidenstetten.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "collection": "findings",
+      "index": 121,
+      "field": "sourceUrl",
+      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://www.weidenstetten.de/wp-content/uploads/2019/08/Flächennutzungsplan.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.weidenstetten.de', port=443): Read timed out. (read timeout=25)"
     },
     {
       "collection": "findings",
@@ -135,6 +159,18 @@
       "ok": false,
       "blocked": true,
       "error": "HTTPSConnectionPool(host='www.hagnau.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 30,
+      "field": "source",
+      "title": "Siemens Energy: Akzeptanz- und Energiepfad werden zum Genehmigungsrisiko",
+      "url": "https://www.welt.de/article6a2bb25a6bb5c7fe2e1c2e7d",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "collection": "sites",
@@ -432,6 +468,42 @@
       "url": "https://atlasedge.com",
       "status": 200,
       "finalUrl": "https://atlasedge.com/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "companies",
+      "index": 24,
+      "field": "contact",
+      "title": "Continum AG",
+      "url": "https://www.continum.net/",
+      "status": 200,
+      "finalUrl": "https://www.continum.net/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "companies",
+      "index": 24,
+      "field": "contextSourceUrl",
+      "title": "Continum AG",
+      "url": "https://www.continum.net/impressum/",
+      "status": 200,
+      "finalUrl": "https://www.continum.net/impressum/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "companies",
+      "index": 24,
+      "field": "sourceUrl",
+      "title": "Continum AG",
+      "url": "https://www.continum.net/rechenzentren/",
+      "status": 200,
+      "finalUrl": "https://www.continum.net/rechenzentren/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -744,18 +816,6 @@
       "url": "https://handbook.ashrae.org/Handbooks/A19/IP/a19_ch20/a19_ch20_ip.aspx",
       "status": 200,
       "finalUrl": "https://handbook.ashrae.org/Handbooks/A19/IP/a19_ch20/a19_ch20_ip.aspx",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "drawings",
-      "index": 2,
-      "field": "url",
-      "title": "DCO Chilled Water Loop Schematic",
-      "url": "https://www.pdl.cmu.edu/DCO/DCOtour.shtml",
-      "status": 200,
-      "finalUrl": "https://www.pdl.cmu.edu/DCO/DCOtour.shtml",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -3405,18 +3465,6 @@
       "index": 121,
       "field": "sourceUrl",
       "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://weidenstetten.de/",
-      "status": 200,
-      "finalUrl": "https://weidenstetten.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 121,
-      "field": "sourceUrl",
-      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
       "url": "https://www.amstetten.de/",
       "status": 200,
       "finalUrl": "https://www.amstetten.de/",
@@ -3600,18 +3648,6 @@
       "url": "https://www.setzingen.info/",
       "status": 200,
       "finalUrl": "https://www.setzingen.info/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 121,
-      "field": "sourceUrl",
-      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://www.weidenstetten.de/wp-content/uploads/2019/08/Flächennutzungsplan.pdf",
-      "status": 200,
-      "finalUrl": "https://www.weidenstetten.de/wp-content/uploads/2019/08/Fl%C3%A4chennutzungsplan.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -6765,6 +6801,18 @@
       "index": 82,
       "field": "sourceUrl",
       "title": "Cron #3: Baden-Baden und Karlsruhe-Nord geprueft; Philippsburg als RZ-Fund revalidiert",
+      "url": "https://www.datacenter-insider.de/700-mw-anschlussleistung-aus-akw-standort-soll-rechenzentrum-werden-a-05f79cc4ffc9272e4ac4292f365ba183/",
+      "status": 200,
+      "finalUrl": "https://www.datacenter-insider.de/700-mw-anschlussleistung-aus-akw-standort-soll-rechenzentrum-werden-a-05f79cc4ffc9272e4ac4292f365ba183/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 82,
+      "field": "sourceUrl",
+      "title": "Cron #3: Baden-Baden und Karlsruhe-Nord geprueft; Philippsburg als RZ-Fund revalidiert",
       "url": "https://www.datacenter-insider.de/bess-und-gas-diesel-und-erneuerbare-sind-kein-widerspruch-fuer-datacenter-so-rolls-royce-a-d592429120419553be4ac03edbc88862/",
       "status": 200,
       "finalUrl": "https://www.datacenter-insider.de/bess-und-gas-diesel-und-erneuerbare-sind-kein-widerspruch-fuer-datacenter-so-rolls-royce-a-d592429120419553be4ac03edbc88862/",
@@ -7200,6 +7248,18 @@
       "url": "https://www.ew-netze.de/neue-regeln-fuer-grosse-netzanschluesse-und-leistungserhoehungen",
       "status": 200,
       "finalUrl": "https://www.ew-netze.de/neue-regeln-fuer-grosse-netzanschluesse-und-leistungserhoehungen",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 200,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -14034,18 +14094,6 @@
     },
     {
       "collection": "findings",
-      "index": 30,
-      "field": "source",
-      "title": "Siemens Energy: Akzeptanz- und Energiepfad werden zum Genehmigungsrisiko",
-      "url": "https://www.welt.de/article6a2bb25a6bb5c7fe2e1c2e7d",
-      "status": 200,
-      "finalUrl": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6a2bb25a6bb5c7fe2e1c2e7d/siemens-energy-chef-warnt-vor-rueckstand-bei-rechenzentren.html",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
       "index": 135,
       "field": "sourceUrl",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
@@ -19662,6 +19710,102 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 265,
+      "field": "sourceUrl",
+      "title": "Philippsburg DEC: Anlage 1: zeichnerische Planfestsetzungen, Entwurf",
+      "url": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021403",
+      "status": 200,
+      "finalUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021403",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 266,
+      "field": "sourceUrl",
+      "title": "Philippsburg DEC: Anlage 2: Umweltbericht – Bestandsanalyse, 27.11.2026",
+      "url": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021404",
+      "status": 200,
+      "finalUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021404",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 267,
+      "field": "sourceUrl",
+      "title": "Philippsburg DEC: Anlage 3: Übersichtsplan Geltungsbereich",
+      "url": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021405",
+      "status": 200,
+      "finalUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021405",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 268,
+      "field": "sourceUrl",
+      "title": "Philippsburg DEC: Anlage 4: Fachbeitrag Verkehr, 27.11.2026",
+      "url": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021406",
+      "status": 200,
+      "finalUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021406",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 269,
+      "field": "sourceUrl",
+      "title": "Philippsburg DEC: Anlage 5: Bebauungsplanfassung zur frühzeitigen Beteiligung, 27.11.2026",
+      "url": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021407",
+      "status": 200,
+      "finalUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021407",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 263,
+      "field": "sourceUrl",
+      "title": "Philippsburg DEC: Aufstellungsbekanntmachung vom 17.06.2026",
+      "url": "https://www.philippsburg.de/files/philippsburg/Oeffentliche%20Bekanntgaben/2026/Bekanntmachung%20Aufstellungsbeschluss%20-%20Entwurf%20-%20fuer%20Stadtanzei%281%29.pdf",
+      "status": 200,
+      "finalUrl": "https://www.philippsburg.de/files/philippsburg/Oeffentliche%20Bekanntgaben/2026/Bekanntmachung%20Aufstellungsbeschluss%20-%20Entwurf%20-%20fuer%20Stadtanzei%281%29.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 263,
+      "field": "sourcePageUrl",
+      "title": "Philippsburg DEC: Aufstellungsbekanntmachung vom 17.06.2026",
+      "url": "https://www.philippsburg.de/index.php/oeffentliche-bekanntmachungen-nachrichtenleser/bekanntmachung-ueber-die-aufstellung-des-bebauungsplans-dec-daten-energie-city-in-philippsburg-vom-17-06-2026.html",
+      "status": 200,
+      "finalUrl": "https://www.philippsburg.de/oeffentliche-bekanntmachungen-nachrichtenleser/bekanntmachung-ueber-die-aufstellung-des-bebauungsplans-dec-daten-energie-city-in-philippsburg-vom-17-06-2026.html",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 264,
+      "field": "sourceUrl",
+      "title": "Philippsburg DEC: Sitzungsvorlage 230/2026/GR vom 08.12.2026",
+      "url": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021402",
+      "status": 200,
+      "finalUrl": "https://philippsburg.ris-portal.de:443/sitzungen?p_p_id=RisSitzung&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_cacheability=cacheLevelPage&_RisSitzung_sitzungId=233798&_RisSitzung_resource=singleDocument&_RisSitzung_schriftgutId=3021402",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 7,
       "field": "sourceUrl",
       "title": "Planzeichnung B-Plan â€žRechenzentrum Eicheâ€œ",
@@ -19739,7 +19883,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20359,11 +20503,23 @@
     {
       "collection": "sites",
       "index": 20,
+      "field": "additionalSourceUrl",
+      "title": "Philippsburg Energiepark / Rechenzentrumscampus in Pruefung",
+      "url": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "status": 200,
+      "finalUrl": "https://philippsburg.ris-portal.de/web/guest/sitzungen?sitzungId=233798",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "sites",
+      "index": 20,
       "field": "sourceUrl",
       "title": "Philippsburg Energiepark / Rechenzentrumscampus in Pruefung",
-      "url": "https://www.datacenter-insider.de/700-mw-anschlussleistung-aus-akw-standort-soll-rechenzentrum-werden-a-05f79cc4ffc9272e4ac4292f365ba183/",
+      "url": "https://www.philippsburg.de/aktuelles-lesen/klares-ja-zum-projekt-dec-daten-energie-city.html",
       "status": 200,
-      "finalUrl": "https://www.datacenter-insider.de/700-mw-anschlussleistung-aus-akw-standort-soll-rechenzentrum-werden-a-05f79cc4ffc9272e4ac4292f365ba183/",
+      "finalUrl": "https://www.philippsburg.de/aktuelles-lesen/klares-ja-zum-projekt-dec-daten-energie-city.html",
       "ok": true,
       "blocked": false,
       "error": ""
