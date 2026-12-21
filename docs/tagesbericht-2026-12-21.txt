@@ -1,0 +1,61 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 21.12.2026
+Auslöser: 21.12.2026, 07:32:47 Europe/Berlin; Bearbeitung im bestehenden Lauf.
+
+Ergebnis und Änderungen
+52 kommunale Teilprüfungen. Neu ausgewertete Gemeindeseite konkretisiert die Denzlinger Langacker-Vermarktung mit Informationstermin und Paketpreisen. 15 Originaldokumente mit 241 Seiten ergänzt; 3 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Keine neue gesicherte freie Rechenzentrumsfläche; keine neue Partnervereinbarung.
+
+Denzlingen Langacker – kommunale Vermarktungsinformationen
+Belegt durch aktuell abgerufene Gemeindeseite: Vermarktung ab Frühjahr 2027, Informationsveranstaltung am Mittwoch, 17.02.2027, 17:00 Uhr, Kultur- und Bürgerhaus, Kleiner Saal, Stuttgarter Straße 30, Denzlingen. Die bisherige Presseankündigung ist damit durch eine kommunale Informationsseite konkretisiert. Heute gefunden bedeutet nicht heute veröffentlicht.
+Pakete I und III werden laut Gemeinde zum Festpreis von 250 EUR/m² Grundstücksfläche vermarktet. Für Paket II nennt die Gemeinde einen Mindestpreis von 250 EUR/m² mit Gebotsabgabe. Preisbestandteile, Umsatzsteuerbehandlung und mögliche weitere Kosten wurden nicht abschließend geklärt. Keine eigenen Gesamtpreise berechnet. Aktuell kein vollständiges Vergabepaket mit bewerteten Parzellenzuordnungen und sämtlichen Auswahlbedingungen bestätigt.
+Die Gemeinde erklärt, dass die Erschließungsarbeiten im Herbst 2026 abgeschlossen wurden. Diese kommunale Aussage ist keine hier geprüfte technische Abnahme und keine Zusage freier elektrischer Kundenleistung. Bisherige allgemeine Aussage fehlender kommunaler Vermarktungsinformationen insoweit aktualisiert; historische Fassungen erhalten. Die allgemeine Seite ohne aktuelle Grundstücksangebote und die Ankündigung einer künftigen Vermarktung beziehen sich auf unterschiedliche Verfahrensstände.
+Eigene Bewertung: Preis- und Verfahrenskontext für die Vorauswahl nun konkreter. Entscheidungserhebliche Lücken bleiben parzellenscharfe Verfügbarkeit, Vergabekriterien, Rechenzentrumszulässigkeit, Leistung, Carrier, Kühlung, Schall und Brandschutz. Informationstermin ist keine Zuteilung. Keine Bewerbung, Anmeldung, Anfrage oder Kontaktaufnahme vorgenommen.
+Gemeinde: https://www.denzlingen.de/p/langacker.php
+Zusätzlich abgerufener Gemeindeauftritt: https://internet.denzlingen.de/p/langacker.php
+Beide Auftritte nicht als unabhängige Bestätigungen gezählt.
+
+Planunterlagen und Gutachten
+15 tatsächlich verlinkte Originaldateien heruntergeladen: Satzung 3 Seiten; zeichnerischer Teil 1; Bebauungsvorschriften 17; Begründung 17; Umweltbericht 46; Umweltanlage 9; 3 Umweltkarten je 1; Fledermausuntersuchung 37; Schalluntersuchung 56; Starkregenbetrachtung 13; Entwässerungskonzept 27; Wasserhaushaltsbilanz 8; zusammenfassende Erklärung 4. Insgesamt 241 Dateiseiten.
+12 Dateien maschinell textlich erschlossen; 3 bildbasierte Umweltkarten ohne maschinellen Text visuell zur Einordnung geprüft: Bestandsplan, Faunabestandskarte und Lageplan landschaftspflegerischer Maßnahmen. Keine vollständige kartografische Prüfung, Vermessung oder Bestätigung der heutigen Maßnahmenumsetzung. Satzung Seite 1 und Bebauungsvorschriften Seite 3 visuell geprüft. Weitere Dokumente gezielt textlich bewertet; keine vollständige unabhängige Fachprüfung aller Gutachten behauptet.
+Satzung und Vorschriften nennen Stand 24.06.2025. Nicht mit älteren Suchtreffern zu 24.06.2024 vermischt. Eine unabhängige Prüfung der Bestandskraft ist nicht erfolgt. Die Originalsatzung verweist unter anderem auf ältere Schall-, Starkregen-, Entwässerungs- und Wasserhaushaltsunterlagen. Neue Erfassung im Dokumentbestand bedeutet keine neue Erstellung der Gutachten.
+GE- und eingeschränkte GEE-Bereiche unterscheiden. In GEE-Bereichen sind laut Vorschriften nur das Wohnen nicht wesentlich störende Betriebe vorgesehen. Allgemeine Gewerbegebietskategorie bestätigt keine objektspezifische Rechenzentrumsgenehmigung. Nachtgeräusche, Netzersatzanlagen, Brandschutz und Wasserbedarf bleiben projektbezogen zu prüfen. Aus den Karten keine freien Quadratmeter oder genehmigte Containerstandplätze abgeleitet.
+Originale nach PDF- und Gutachten-Skill unverändert erhalten; eigene Quellenbewertung getrennt. Keine neuen Fotos oder technischen Zeichnungen in die Galerie übernommen; Originalkarten nur als Quellen-PDF erfasst.
+Die 15 Originaladressen stehen in den einzelnen Dokumentauswertungen der Website und sind auf der Gemeindeseite verlinkt.
+Ein in der Websuche beobachteter Amtsblatt-Link lieferte 2 andere Amtsblattseiten ohne auffindbare Langacker-Passage. Er wurde nicht als Bestätigung des Vermarktungstermins oder als zusätzliche neue Langacker-Auswertung verwendet.
+
+Weitere Gemeinden und bestehende Befunde
+Bekannte Freiburger Cerdia-Unterlagen, Philippsburger Vorlage und Anlagen, Glottertaler und Sasbacher Planpakete revalidiert; keine doppelten Befunde erzeugt. Philippsburg: spätere kommunale Ergebnisberichterstattung bleibt von ursprünglichem Beschlussvorschlag getrennt. Keine neue freie Kleinfläche daraus bestätigt. Continum-Betreiberangaben nicht erneut als neuer Partner gezählt. Emmendinger vollständige Amtsblatt-Ersatzdatei zum 16.12.2026 bleibt von der alten beschädigten Fassung getrennt; keine bereits gelöste Quellenlücke erneut als neu ausgegeben.
+Bundesratsbeschluss vom 18.12.2026 und konsolidierten § 11 Energieeffizienzgesetz erneut abgerufen. Keine neu nachgewiesene Verkündung oder Wirksamkeit aus dem Bundesratsbeschluss allein abgeleitet. Bereits erfassten Rechtsbefund nicht dupliziert.
+Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+
+Nachrichtensuche
+Breite Websuche und Direktabrufe bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern, Stadtwerken und Netzbetreibern. Suchergebnisse nach tatsächlichem Meldungsdatum und Quellenlage eingeordnet. Bekannte Projekte und nachgelagerte Medienberichte nicht doppelt gezählt.
+Fachmeldung zur beabsichtigten kommunalen Steuerbeteiligung gelesen und lokal gesichert. Eine politische Ankündigung ist keine bestätigte geltende Steuerregel; daraus keine Standorterlöse oder zugesagte Förderung abgeleitet. Keine neue Rechtsanforderung allein aus einer Agenturmeldung angelegt. Bereits bekannte Bitkom-Presseinformation und geänderte PDF-Dateien nicht als unabhängige neue Studien gezählt.
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen, Philippsburg
+52 Teilprüfungen, keine vollständigen Aktenprüfungen. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien und Abrufprobleme in lokaler Detailmatrix vermerkt; Gemeinden bleiben für systematische Prüfung offen.
+Bekannte Rechenzentrums- oder technische Infrastrukturbezüge unter anderem in Denzlingen, Freiburg, Appenweier, Sasbach und Philippsburg. Keine dieser Angaben wird als neu gesicherte freie Rechenzentrumsfläche behandelt. In den übrigen ausgewerteten Teilprüfungen kein neuer gesicherter Standort; nicht gefunden ist nicht widerlegt. Philippsburger aktuelles Amtsblatt weiterhin nicht vollständig erschlossen; öffentliche Stadtmeldung und Ratsakte als getrennte Quellen vorhanden.
+
+Lokale Sicherung
+881 Abrufpositionen; 856 erfolgreich lokal archiviert. 23 gegenüber Vorlauf neu archivierte Quellenadressen. 188 unterschiedliche PDF-Dateien mit insgesamt 2834 Seiten in ausgewerteten Abrufen; 18 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 16 PDF-Dateien mit unvollständiger Texterschließung, darunter die 3 heute visuell eingeordneten Umweltkarten. Diese Dateistatistik ist keine Zahl unabhängig neuer Erkenntnisse.
+Sicherung mit scripts/archive-sources.py. Originale, frühere Fassungen und vorhandene Auszüge erhalten. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht. Keine erfundenen technischen Zeichnungen oder ungeprüften Rechenzentrumsfotos aufgenommen.
+
+PDF-Verfügbarkeit und Linkprüfung
+285 erfasste Dokumentquellen geprüft: 285 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1806 unterschiedliche öffentliche Links geprüft: 1776 erreichbar, 30 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 1 × HTTP 504; 7 × HTTP 403; 1 × Zeitüberschreitung; 2 × Zertifikatsprüfung fehlgeschlagen; 2 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe, keine Uploads verarbeitet. Deshalb kein Fragen-PDF; Versand nur des normalen Tagesberichts.
+
+Statistik
+Dokumentauswertungen 270 → 285. 3 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Unverändert: 275 Befunde, 34 Standorte, 25 Unternehmen, 16 Anforderungen, 41 Bauleitplaneinträge, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Neue Partner 0, neue gesicherte freie Flächen 0.
+
+Laufkontrolle, Veröffentlichung und Versand
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 20.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 21.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-21.txt
+Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.
