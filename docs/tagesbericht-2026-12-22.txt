@@ -1,0 +1,59 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 22.12.2026
+Auslöser: 22.12.2026, 07:31:23 Europe/Berlin; Bearbeitung im bestehenden Lauf.
+
+Ergebnis und Änderungen
+52 kommunale Teilprüfungen. Neuen Langacker-Pressehinweis zu 3 Grundstücken mit offener amtlicher Einzelbestätigung ergänzt. 2 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. 1 neue kommunale Dokumentauswertung mit 4 Seiten ergänzt. Keine neue gesicherte freie Rechenzentrumsfläche; keine neue Partnervereinbarung.
+
+Denzlingen Langacker – neuer Pressehinweis
+Regionalmeldung vom 21.12.2026 nennt den 01.03.2027 als Vermarktungsstart sowie 3 Grundstücke mit rund 9.290, 10.030 und 4.800 m²; insgesamt berichtet sie rund 24.100 m². Sie beruft sich auf die Gemeinde. Eigene Rechenkontrolle: Die gerundeten Einzelwerte ergeben 24.120 m² und damit nicht exakt den gerundeten Gesamtwert. Keine exakt freie Nettofläche daraus abgeleitet.
+Die aktuell abgerufene kommunale Langacker-Seite nennt weiterhin allgemein Frühjahr 2027, den Informationstermin 17.02.2027 um 17:00 Uhr und die bereits erfassten Paketpreise. Sie bestätigt auf den gezielt geprüften Seiten weder die neuen Einzelgrößen noch den konkreten Starttag. Angaben deshalb als Pressehinweis mit offener kommunaler Einzelbestätigung erfasst. Grundstücksnummern der Meldung nicht mit Vermarktungspaketen I bis III gleichgesetzt. Keine eigenen Gesamtpreise berechnet.
+Bestehende kommunale Angaben unverändert: Pakete I und III 250 EUR/m² Festpreis; Paket II ab 250 EUR/m² mit Gebotsabgabe. Preisbestandteile, mögliche weitere Kosten, parzellenscharfe Zuordnung, vollständige Vergabebedingungen und Rechenzentrumseignung bleiben offen. Die kommunale Erklärung abgeschlossener Erschließung ist keine konkrete Netzleistungszusage.
+Eigene Bewertung: Hinweis auf die künftige Vorauswahl weiterverfolgen. Für eine belastbare Standortbewertung werden kommunale Grundstücksunterlagen und objektspezifische Bestätigungen zu Strom, Carrier, Bauzulässigkeit, Kühlung und Brandschutz benötigt. Keine Bewerbung, Anmeldung, Anfrage oder Kontaktaufnahme vorgenommen.
+Gemeinde: https://www.denzlingen.de/p/langacker.php
+Neue Regionalmeldung: https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/
+Die aus der Websuche bekannte Amtsblattdatei mit 2 Seiten wurde erneut geprüft; darin keine Langacker-Passage gefunden. Suchtreffertext nicht als Dokumentinhalt oder zusätzliche Bestätigung übernommen.
+
+Vörstetten – neue Originalniederschrift als Netzkontext
+Niederschrift Nr. 14/26 der öffentlichen Gemeinderatssitzung vom 14.12.2026: 4 Seiten heruntergeladen und maschinell ausgelesen; Seite 1 visuell geprüft. Unter Zuhörerfragen wird der Austausch bestehender Leiterseile angesprochen. Die protokollierte Erläuterung zur Strommenge ist eine Aussage des Sitzungsberichts und keine hier geprüfte technische Netzberechnung. Auf Seite 2 wird zur Begründung eines weiteren Mastes keine abschließende Beurteilung der Verwaltung dokumentiert.
+Keine Spannungsebene, Projektnummer, Kundenanschlussleistung oder freie Rechenzentrumsparzelle aus der Niederschrift bestätigt. Nicht ungeprüft einem bestimmten Leitungsprojekt zugeordnet. Weder zusätzliche gesicherte Leistung noch eine widerlegte Anschlussmöglichkeit daraus abgeleitet. Original unverändert lokal gesichert; eigene Quellenbewertung getrennt.
+Original: https://www.voerstetten.de/eip/eip_media.php?f=Bericht+offentl.+GRS+fur+Homepage.pdf&m=7816&i=0&fl=53642226&d=e7c
+
+Bestehende Planunterlagen und Gutachten
+Bekannte 15 Langacker-Dateien mit 241 Seiten sowie die Freiburger, Philippsburger, Glottertaler und Sasbacher Unterlagen erneut abgerufen; keine doppelte Dokumenterfassung. Neue Abrufe und geänderte Datei-Hashes nicht automatisch als neue fachliche Erkenntnisse gezählt. Historische Satzungs- und Gutachtenstände von aktueller Vermarktung getrennt.
+Aus unveränderten Gutachten keine heutige Ausführung oder unabhängige Bestätigung der Rechenzentrumseignung abgeleitet. Keine Gutachten selbst erstellt oder bearbeitet. Bildbasierte Karten weiterhin nur im dokumentierten Umfang erschlossen; keine neue vollständige kartografische Prüfung behauptet.
+Philippsburger ursprünglichen Verwaltungsvorschlag und spätere kommunale Ergebnisberichterstattung getrennt erhalten. Freiburger Kenntnisnahmen und Grundstücksbeschlüsse nicht als gesicherte freie Kundenleistung behandelt. Vollständige Emmendinger Amtsblatt-Ersatzdatei zum 16.12.2026 bleibt von alter beschädigter Datei getrennt. Bekannte gelöste Quellenlücken nicht erneut als neu gezählt.
+
+Nachrichtensuche und Regulierung
+Breite Websuche und Direktabrufe bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern, Stadtwerken und Netzbetreibern. Neue Meldungen zu Khazna im Berliner Umland und zur Telekom in Bayern gelesen und gesichert. Diese überregionalen Planungen sind keine verfügbare Fläche für kleine Rechenzentren in Baden-Württemberg. Presseberichte zu Absichtserklärungen nicht als abgeschlossene Bau-, Finanzierungs- oder Netzentscheidung ausgegeben.
+Keine neue Rechtsanforderung allein aus Medienmeldungen angelegt. Bundesratsbeschluss und konsolidierten Normtext erneut geprüft; keine neu nachgewiesene Verkündung oder Wirksamkeit allein aus dem Beschluss abgeleitet. Geänderte Bitkom-Presse-PDFs behandeln weiterhin die bekannte Mitteilung vom 14.12.2026 und sind keine unabhängigen neuen Studien.
+Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen, Philippsburg
+52 Teilprüfungen, keine vollständigen Aktenprüfungen. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien und Abrufprobleme in lokaler Detailmatrix vermerkt; Gemeinden bleiben für systematische Prüfung offen.
+Bekannte Rechenzentrums- oder technische Infrastrukturbezüge unter anderem in Denzlingen, Freiburg, Appenweier, Sasbach und Philippsburg. Vörstetter neue Niederschrift ist Netzkontext, kein neuer Rechenzentrumsstandort. In den übrigen ausgewerteten Teilprüfungen kein neuer gesicherter Standort; nicht gefunden ist nicht widerlegt. Aktuelles Philippsburger Amtsblatt weiterhin nicht vollständig erschlossen.
+
+Lokale Sicherung
+886 Abrufpositionen; 862 erfolgreich lokal archiviert. 7 gegenüber Vorlauf neu archivierte Quellenadressen. 187 unterschiedliche PDF-Dateien mit insgesamt 2833 Seiten in ausgewerteten Abrufen; 3 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 16 PDF-Dateien mit unvollständiger Texterschließung. Diese Dateistatistik ist keine Zahl unabhängig neuer Erkenntnisse.
+Sicherung mit scripts/archive-sources.py. Originale, frühere Fassungen und vorhandene Auszüge erhalten. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht. Keine neuen Fotos oder technischen Zeichnungen in die Galerie übernommen; keine erfundenen Zeichnungen.
+
+PDF-Verfügbarkeit und Linkprüfung
+286 erfasste Dokumentquellen geprüft: 286 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1808 unterschiedliche öffentliche Links geprüft: 1779 erreichbar, 29 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 7 × HTTP 403; 1 × Zeitüberschreitung; 2 × Zertifikatsprüfung fehlgeschlagen; 2 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe und keine Uploads verarbeitet. Deshalb kein Fragen-PDF; Versand nur des normalen Tagesberichts.
+
+Statistik
+Dokumentauswertungen 285 → 286. 2 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Unverändert: 275 Befunde, 34 Standorte, 25 Unternehmen, 16 Anforderungen, 41 Bauleitplaneinträge, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Neue Partner 0, neue gesicherte freie Flächen 0.
+
+Laufkontrolle, Veröffentlichung und Versand
+Anfangs scheiterte die isolierte lokale Prozessausführung mit CreateProcessWithLogonW failed: 3. Alternativer Dateizugriff war ebenso betroffen. Über die autorisierte Ausführung außerhalb der isolierten Umgebung konnte der vorhandene Arbeitsordner gelesen und der Tageslauf fortgesetzt werden. Vor Behebung keine Datenänderung und kein Versand ausgelöst. Fehler und Wiederherstellung im lokalen Laufprotokoll erhalten.
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 21.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 22.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-22.txt
+Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.

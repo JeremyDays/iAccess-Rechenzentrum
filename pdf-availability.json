@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-21",
-  "total": 285,
+  "checkedAt": "2026-12-22",
+  "total": 286,
   "localAvailable": 70,
-  "publicAvailable": 285,
+  "publicAvailable": 286,
   "publicBlocked": 0,
   "publicUnavailable": 0,
   "items": [
@@ -2824,7 +2824,7 @@
       "ok": true,
       "blocked": false,
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "contentType": "application/pdf",
       "error": ""
     },
@@ -4848,6 +4848,23 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://www.denzlingen.de/eip/eip_media.php?f=11_Zusammenfassende_Erklarung_Langacker.pdf&m=7634&i=14&fl=53546135&d=d05",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Vörstetten",
+      "documentTitle": "Vörstetten: öffentliche Gemeinderatsniederschrift 14.12.2026, Netz- und Mastfragen",
+      "documentType": "Amtliche Sitzungsniederschrift",
+      "pages": "4",
+      "publicUrl": "https://www.voerstetten.de/eip/eip_media.php?f=Bericht+offentl.+GRS+fur+Homepage.pdf&m=7816&i=0&fl=53642226&d=e7c",
+      "currentSourceUrl": "https://www.voerstetten.de/eip/eip_media.php?f=Bericht+offentl.+GRS+fur+Homepage.pdf&m=7816&i=0&fl=53642226&d=e7c",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.voerstetten.de/eip/eip_media.php?f=Bericht+offentl.+GRS+fur+Homepage.pdf&m=7816&i=0&fl=53642226&d=e7c",
       "contentType": "application/pdf",
       "error": ""
     }

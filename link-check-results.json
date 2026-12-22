@@ -1,21 +1,9 @@
 {
-  "checked": 1806,
-  "ok": 1776,
-  "blocked": 30,
+  "checked": 1808,
+  "ok": 1779,
+  "blocked": 29,
   "broken": 0,
   "results": [
-    {
-      "collection": "companies",
-      "index": 7,
-      "field": "contact",
-      "title": "Turner Construction",
-      "url": "https://www.turnerconstruction.com",
-      "status": 504,
-      "finalUrl": "https://www.turnerconstruction.com/",
-      "ok": false,
-      "blocked": true,
-      "error": ""
-    },
     {
       "collection": "companies",
       "index": 15,
@@ -38,7 +26,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x28b889ebe00>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x1f951117aa0>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
     },
     {
       "collection": "drawings",
@@ -695,7 +683,7 @@
       "title": "TEAM FÜR TECHNIK GmbH",
       "url": "https://www.tftgmbh.de/referenzen/waermeversorgung-der-friedrich-ebert-siedlung-in-frankfurt-am-main/",
       "status": 200,
-      "finalUrl": "https://www.tftgmbh.de/referenzen/waermeversorgung-der-friedrich-ebert-siedlung-in-frankfurt-am-main/",
+      "finalUrl": "https://www.tftgmbh.de",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -732,6 +720,18 @@
       "url": "https://www.telemaxx.de",
       "status": 200,
       "finalUrl": "https://www.telemaxx.de/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "companies",
+      "index": 7,
+      "field": "contact",
+      "title": "Turner Construction",
+      "url": "https://www.turnerconstruction.com",
+      "status": 200,
+      "finalUrl": "https://www.turnerconstruction.com/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -7140,6 +7140,18 @@
       "url": "https://www.baupilot.com/denzlingen",
       "status": 200,
       "finalUrl": "https://www.baupilot.com/denzlingen",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 168,
+      "field": "additionalSourceUrl",
+      "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+      "url": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+      "status": 200,
+      "finalUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20382,6 +20394,18 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 285,
+      "field": "sourceUrl",
+      "title": "Vörstetten: öffentliche Gemeinderatsniederschrift 14.12.2026, Netz- und Mastfragen",
+      "url": "https://www.voerstetten.de/eip/eip_media.php?f=Bericht+offentl.+GRS+fur+Homepage.pdf&m=7816&i=0&fl=53642226&d=e7c",
+      "status": 200,
+      "finalUrl": "https://www.voerstetten.de/eip/eip_media.php?f=Bericht+offentl.+GRS+fur+Homepage.pdf&m=7816&i=0&fl=53642226&d=e7c",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 28,
       "field": "sourceUrl",
       "title": "W?rmenetzstrategie - Stadtwerke Leinfelden-Echterdingen",
@@ -21093,9 +21117,9 @@
       "index": 11,
       "field": "additionalSourceUrl",
       "title": "Bebauungsplan \"Langacker-Weidenacker\"",
-      "url": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+      "url": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
       "status": 200,
-      "finalUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+      "finalUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
       "ok": true,
       "blocked": false,
       "error": ""
