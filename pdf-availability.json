@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-22",
-  "total": 286,
+  "checkedAt": "2026-12-23",
+  "total": 287,
   "localAvailable": 70,
-  "publicAvailable": 286,
+  "publicAvailable": 287,
   "publicBlocked": 0,
   "publicUnavailable": 0,
   "items": [
@@ -2824,7 +2824,7 @@
       "ok": true,
       "blocked": false,
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
       "contentType": "application/pdf",
       "error": ""
     },
@@ -4865,6 +4865,23 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://www.voerstetten.de/eip/eip_media.php?f=Bericht+offentl.+GRS+fur+Homepage.pdf&m=7816&i=0&fl=53642226&d=e7c",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Denzlingen",
+      "documentTitle": "Denzlingen Amtsblatt 17.12.2026: Bildanzeige bestätigt Langacker-Vermarktung ab 01.03.2027",
+      "documentType": "Amtliche Vermarktungsankündigung / Amtsblatt",
+      "pages": "2",
+      "publicUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
+      "currentSourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
       "contentType": "application/pdf",
       "error": ""
     }

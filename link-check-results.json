@@ -1,7 +1,7 @@
 {
-  "checked": 1808,
+  "checked": 1809,
   "ok": 1779,
-  "blocked": 29,
+  "blocked": 30,
   "broken": 0,
   "results": [
     {
@@ -26,7 +26,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x1f951117aa0>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x2beba41d910>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
     },
     {
       "collection": "drawings",
@@ -138,15 +138,27 @@
     },
     {
       "collection": "findings",
-      "index": 30,
-      "field": "source",
-      "title": "Siemens Energy: Akzeptanz- und Energiepfad werden zum Genehmigungsrisiko",
-      "url": "https://www.welt.de/article6a2bb25a6bb5c7fe2e1c2e7d",
+      "index": 117,
+      "field": "sourceUrl",
+      "title": "Zollernalb-/Alb-Donau-Block: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://www.gemeinde-dautmergen.de/",
       "status": null,
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error": "HTTPSConnectionPool(host='www.gemeinde-dautmergen.de', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "collection": "findings",
+      "index": 94,
+      "field": "sourceUrl",
+      "title": "Zweiter Tageslauf: 20 weitere offene Gemeinden bis Simmozheim geprueft",
+      "url": "https://news.google.com/rss/search?q=Edge+Micro+Data+Center+Deutschland&hl=de&gl=DE&ceid=DE:de",
+      "status": 429,
+      "finalUrl": "https://news.google.com/rss/search?q=Edge+Micro+Data+Center+Deutschland&hl=de&gl=DE&ceid=DE:de",
+      "ok": false,
+      "blocked": true,
+      "error": ""
     },
     {
       "collection": "sites",
@@ -3057,9 +3069,9 @@
       "index": 119,
       "field": "sourceUrl",
       "title": "Alb-Donau-Block II: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://www.illerrieden.de/start",
+      "url": "https://www.illerrieden.de/",
       "status": 200,
-      "finalUrl": "https://www.illerrieden.de/start",
+      "finalUrl": "https://www.illerrieden.de/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -7128,18 +7140,6 @@
       "url": "https://www.kleinanzeigen.de/s-anzeige/vielseitige-gewerbeflaeche-in-bester-lage-von-denzlingen/3484216825-277-9355",
       "status": 200,
       "finalUrl": "https://www.kleinanzeigen.de/s-anzeige/vielseitige-gewerbeflaeche-in-bester-lage-von-denzlingen/3484216825-277-9355",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 271,
-      "field": "contextSourceUrl",
-      "title": "Denzlingen Langacker: kommunale Preise und Informationstermin veröffentlicht",
-      "url": "https://www.baupilot.com/denzlingen",
-      "status": 200,
-      "finalUrl": "https://www.baupilot.com/denzlingen",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -12431,7 +12431,7 @@
       "title": "Ravensburg/Sigmaringen: 20 Gemeinden geprueft",
       "url": "https://www.leibertingen.de/wp-content/uploads/2024/04/unterschr.-Abwassersatzung-vom-12.12.2023.pdf",
       "status": 200,
-      "finalUrl": "https://www.leibertingen.de/produkt/betreuungszeit-von-12-40-uhr-13-45-uhr-21-september-2026-04-februar-2027/",
+      "finalUrl": "https://www.leibertingen.de/produkt/betreuungszeit-von-12-40-uhr-13-45-uhr-07-oktober-20-dezember-2024/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -14106,6 +14106,18 @@
     },
     {
       "collection": "findings",
+      "index": 30,
+      "field": "source",
+      "title": "Siemens Energy: Akzeptanz- und Energiepfad werden zum Genehmigungsrisiko",
+      "url": "https://www.welt.de/article6a2bb25a6bb5c7fe2e1c2e7d",
+      "status": 200,
+      "finalUrl": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6a2bb25a6bb5c7fe2e1c2e7d/siemens-energy-chef-warnt-vor-rueckstand-bei-rechenzentren.html",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
       "index": 135,
       "field": "sourceUrl",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
@@ -14373,9 +14385,9 @@
       "index": 135,
       "field": "sourceUrl",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
-      "url": "https://www.sigmaringendorf.de/de/startseite",
+      "url": "https://www.sigmaringendorf.de/",
       "status": 200,
-      "finalUrl": "https://www.sigmaringendorf.de/de/startseite",
+      "finalUrl": "https://www.sigmaringendorf.de/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -14385,9 +14397,9 @@
       "index": 135,
       "field": "sourceUrl",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
-      "url": "https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/260206_Entwurf_Satzungen_BPlan_und_ortliche_Bauvorschriften.pdf",
+      "url": "https://www.sigmaringendorf.de/files/dokumente/bekanntmachungen/260206-entwurf-satzungen-bplan-und-ortliche-bauvorschriften.pdf",
       "status": 200,
-      "finalUrl": "https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/260206_Entwurf_Satzungen_BPlan_und_ortliche_Bauvorschriften.pdf",
+      "finalUrl": "https://www.sigmaringendorf.de/files/dokumente/bekanntmachungen/260206-entwurf-satzungen-bplan-und-ortliche-bauvorschriften.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -14397,9 +14409,9 @@
       "index": 135,
       "field": "sourceUrl",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
-      "url": "https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Amtliche_Bekanntmachung_S_3-Bebauungsplan_Versorgung_Orstmitte-signed.pdf",
+      "url": "https://www.sigmaringendorf.de/files/dokumente/bekanntmachungen/amtliche-bekanntmachung-s-3-bebauungsplan-versorgung-orstmitte-signed.pdf",
       "status": 200,
-      "finalUrl": "https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Amtliche_Bekanntmachung_S_3-Bebauungsplan_Versorgung_Orstmitte-signed.pdf",
+      "finalUrl": "https://www.sigmaringendorf.de/files/dokumente/bekanntmachungen/amtliche-bekanntmachung-s-3-bebauungsplan-versorgung-orstmitte-signed.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -14409,9 +14421,9 @@
       "index": 135,
       "field": "sourceUrl",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
-      "url": "https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Dokument3.pdf",
+      "url": "https://www.sigmaringendorf.de/files/dokumente/bekanntmachungen/dokument3.pdf",
       "status": 200,
-      "finalUrl": "https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Dokument3.pdf",
+      "finalUrl": "https://www.sigmaringendorf.de/files/dokumente/bekanntmachungen/dokument3.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -14421,9 +14433,9 @@
       "index": 135,
       "field": "sourceUrl",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
-      "url": "https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Offentliche_Bekanntmachung_Inkrafttreten_B-Plan_Versorgung_Ortsmitte-signed-1774951425.pdf",
+      "url": "https://www.sigmaringendorf.de/files/dokumente/bekanntmachungen/offentliche-bekanntmachung-inkrafttreten-b-plan-versorgung-ortsmitte-signed-1774951425.pdf",
       "status": 200,
-      "finalUrl": "https://www.sigmaringendorf.de/fileadmin/Dateien/Cross7/Root/de/Verwaltung/Offentliche_Bekanntmachungen/Offentliche_Bekanntmachung_Inkrafttreten_B-Plan_Versorgung_Ortsmitte-signed-1774951425.pdf",
+      "finalUrl": "https://www.sigmaringendorf.de/files/dokumente/bekanntmachungen/offentliche-bekanntmachung-inkrafttreten-b-plan-versorgung-ortsmitte-signed-1774951425.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -16953,18 +16965,6 @@
       "index": 117,
       "field": "sourceUrl",
       "title": "Zollernalb-/Alb-Donau-Block: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://www.gemeinde-dautmergen.de/",
-      "status": 200,
-      "finalUrl": "https://www.gemeinde-dautmergen.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 117,
-      "field": "sourceUrl",
-      "title": "Zollernalb-/Alb-Donau-Block: 20 Gemeinden geprüft, 0 technisch offen",
       "url": "https://www.gemeinde-jungingen.de/startseite",
       "status": 200,
       "finalUrl": "https://www.gemeinde-jungingen.de/startseite",
@@ -17076,18 +17076,6 @@
       "url": "https://www.zimmern-udb.de/",
       "status": 200,
       "finalUrl": "https://www.zimmern-udb.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 94,
-      "field": "sourceUrl",
-      "title": "Zweiter Tageslauf: 20 weitere offene Gemeinden bis Simmozheim geprueft",
-      "url": "https://news.google.com/rss/search?q=Edge+Micro+Data+Center+Deutschland&hl=de&gl=DE&ceid=DE:de",
-      "status": 200,
-      "finalUrl": "https://news.google.com/rss/search?q=Edge+Micro+Data+Center+Deutschland&hl=de&gl=DE&ceid=DE:de",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -18300,6 +18288,18 @@
       "url": "https://rpf.baden-wuerttemberg.de/fileadmin/RP-Internet/Freiburg/Abteilung_2/Referat_24/110kV-Denzlingen/Bekanntmachung.pdf",
       "status": 200,
       "finalUrl": "https://rpf.baden-wuerttemberg.de/fileadmin/RP-Internet/Freiburg/Abteilung_2/Referat_24/110kV-Denzlingen/Bekanntmachung.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 286,
+      "field": "sourcePageUrl",
+      "title": "Denzlingen Amtsblatt 17.12.2026: Bildanzeige bestätigt Langacker-Vermarktung ab 01.03.2027",
+      "url": "https://www.denzlingen.de/de/amtsblatt/",
+      "status": 200,
+      "finalUrl": "https://www.denzlingen.de/de/amtsblatt/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20087,7 +20087,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -21120,6 +21120,18 @@
       "url": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
       "status": 200,
       "finalUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 11,
+      "field": "contextSourceUrl",
+      "title": "Bebauungsplan \"Langacker-Weidenacker\"",
+      "url": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
+      "status": 200,
+      "finalUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
       "ok": true,
       "blocked": false,
       "error": ""
