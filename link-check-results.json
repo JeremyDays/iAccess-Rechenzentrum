@@ -1,7 +1,7 @@
 {
-  "checked": 1809,
-  "ok": 1779,
-  "blocked": 30,
+  "checked": 1807,
+  "ok": 1774,
+  "blocked": 33,
   "broken": 0,
   "results": [
     {
@@ -26,7 +26,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x2beba41d910>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x15ba8c01c70>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
     },
     {
       "collection": "drawings",
@@ -138,27 +138,63 @@
     },
     {
       "collection": "findings",
-      "index": 117,
-      "field": "sourceUrl",
-      "title": "Zollernalb-/Alb-Donau-Block: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://www.gemeinde-dautmergen.de/",
+      "index": 30,
+      "field": "source",
+      "title": "Siemens Energy: Akzeptanz- und Energiepfad werden zum Genehmigungsrisiko",
+      "url": "https://www.welt.de/article6a2bb25a6bb5c7fe2e1c2e7d",
       "status": null,
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.gemeinde-dautmergen.de', port=443): Read timed out. (read timeout=25)"
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
-      "collection": "findings",
-      "index": 94,
+      "collection": "pdfExtracts",
+      "index": 218,
       "field": "sourceUrl",
-      "title": "Zweiter Tageslauf: 20 weitere offene Gemeinden bis Simmozheim geprueft",
-      "url": "https://news.google.com/rss/search?q=Edge+Micro+Data+Center+Deutschland&hl=de&gl=DE&ceid=DE:de",
-      "status": 429,
-      "finalUrl": "https://news.google.com/rss/search?q=Edge+Micro+Data+Center+Deutschland&hl=de&gl=DE&ceid=DE:de",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Informationsvorlage DRS 103/2026",
+      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
+      "status": null,
+      "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": ""
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x15ba8af9ac0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 217,
+      "field": "sourcePageUrl",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
+      "url": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x15ba8afa7b0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 217,
+      "field": "sourceUrl",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
+      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x15ba8afa060>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 219,
+      "field": "sourceUrl",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Kenntnisnahme DRS 103/2026 am 08.12.2026",
+      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x15ba8af9160>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "sites",
@@ -7147,35 +7183,11 @@
     {
       "collection": "findings",
       "index": 168,
-      "field": "additionalSourceUrl",
-      "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
-      "url": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
-      "status": 200,
-      "finalUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 168,
       "field": "sourceUrl",
       "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
       "url": "https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
       "status": 200,
       "finalUrl": "https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 168,
-      "field": "sourceUrl",
-      "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
-      "url": "https://www.denzlingen.de/p/gewerbegrundstuecke",
-      "status": 200,
-      "finalUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -11279,7 +11291,7 @@
       "title": "News-Screening: Netzanschluss, Souveraenitaet und Standortakzeptanz",
       "url": "https://uni-freiburg.de/rz-status",
       "status": 200,
-      "finalUrl": "https://uni-freiburg.de/rz-status/",
+      "finalUrl": "http://static.vm.uni-freiburg.de/rz-status/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -14100,18 +14112,6 @@
       "url": "https://www.voehrenbach.de/startseite",
       "status": 200,
       "finalUrl": "https://www.voehrenbach.de/startseite",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 30,
-      "field": "source",
-      "title": "Siemens Energy: Akzeptanz- und Energiepfad werden zum Genehmigungsrisiko",
-      "url": "https://www.welt.de/article6a2bb25a6bb5c7fe2e1c2e7d",
-      "status": 200,
-      "finalUrl": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6a2bb25a6bb5c7fe2e1c2e7d/siemens-energy-chef-warnt-vor-rueckstand-bei-rechenzentren.html",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -16965,6 +16965,18 @@
       "index": 117,
       "field": "sourceUrl",
       "title": "Zollernalb-/Alb-Donau-Block: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://www.gemeinde-dautmergen.de/",
+      "status": 200,
+      "finalUrl": "https://www.gemeinde-dautmergen.de/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 117,
+      "field": "sourceUrl",
+      "title": "Zollernalb-/Alb-Donau-Block: 20 Gemeinden geprüft, 0 technisch offen",
       "url": "https://www.gemeinde-jungingen.de/startseite",
       "status": 200,
       "finalUrl": "https://www.gemeinde-jungingen.de/startseite",
@@ -17076,6 +17088,18 @@
       "url": "https://www.zimmern-udb.de/",
       "status": 200,
       "finalUrl": "https://www.zimmern-udb.de/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 94,
+      "field": "sourceUrl",
+      "title": "Zweiter Tageslauf: 20 weitere offene Gemeinden bis Simmozheim geprueft",
+      "url": "https://news.google.com/rss/search?q=Edge+Micro+Data+Center+Deutschland&hl=de&gl=DE&ceid=DE:de",
+      "status": 200,
+      "finalUrl": "https://news.google.com/rss/search?q=Edge+Micro+Data+Center+Deutschland&hl=de&gl=DE&ceid=DE:de",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -19422,54 +19446,6 @@
     },
     {
       "collection": "pdfExtracts",
-      "index": 218,
-      "field": "sourceUrl",
-      "title": "Landkreis Breisgau-Hochschwarzwald: Informationsvorlage DRS 103/2026",
-      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 217,
-      "field": "sourcePageUrl",
-      "title": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
-      "url": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 217,
-      "field": "sourceUrl",
-      "title": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
-      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 219,
-      "field": "sourceUrl",
-      "title": "Landkreis Breisgau-Hochschwarzwald: Kenntnisnahme DRS 103/2026 am 08.12.2026",
-      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
       "index": 202,
       "field": "sourceUrl",
       "title": "MSI 144681893: Gewerbegrundstück in Bahnhofsnähe, March-Hugstetten",
@@ -20087,7 +20063,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -21115,11 +21091,11 @@
     {
       "collection": "zoningPlans",
       "index": 11,
-      "field": "additionalSourceUrl",
+      "field": "contextSourceUrl",
       "title": "Bebauungsplan \"Langacker-Weidenacker\"",
-      "url": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
+      "url": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
       "status": 200,
-      "finalUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
+      "finalUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -21127,11 +21103,11 @@
     {
       "collection": "zoningPlans",
       "index": 11,
-      "field": "contextSourceUrl",
+      "field": "additionalSourceUrl",
       "title": "Bebauungsplan \"Langacker-Weidenacker\"",
-      "url": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
+      "url": "https://www.denzlingen.de/p/gewerbegrundstuecke",
       "status": 200,
-      "finalUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
+      "finalUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
       "ok": true,
       "blocked": false,
       "error": ""

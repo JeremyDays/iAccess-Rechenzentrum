@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-24",
   "total": 287,
   "localAvailable": 70,
-  "publicAvailable": 287,
-  "publicBlocked": 0,
+  "publicAvailable": 284,
+  "publicBlocked": 3,
   "publicUnavailable": 0,
   "items": [
     {
@@ -2824,7 +2824,7 @@
       "ok": true,
       "blocked": false,
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
       "contentType": "application/pdf",
       "error": ""
     },
@@ -3705,12 +3705,12 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
-      "contentType": "application/pdf; charset=UTF-8",
-      "error": ""
+      "ok": false,
+      "blocked": true,
+      "status": null,
+      "finalUrl": "",
+      "contentType": "",
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x28726d39cd0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3722,12 +3722,12 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
-      "contentType": "application/pdf; charset=UTF-8",
-      "error": ""
+      "ok": false,
+      "blocked": true,
+      "status": null,
+      "finalUrl": "",
+      "contentType": "",
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x28726d38440>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3739,12 +3739,12 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
-      "contentType": "application/pdf; charset=UTF-8",
-      "error": ""
+      "ok": false,
+      "blocked": true,
+      "status": null,
+      "finalUrl": "",
+      "contentType": "",
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x28726d3b560>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Überregional / Brandenburg; methodischer Kontext",

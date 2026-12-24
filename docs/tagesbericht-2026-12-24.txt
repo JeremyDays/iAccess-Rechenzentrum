@@ -1,0 +1,57 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 24.12.2026
+Auslöser: 24.12.2026, 07:30:39 Europe/Berlin; Bearbeitung im bestehenden Lauf.
+
+Ergebnis und Änderungen
+52 kommunale Teilprüfungen. Im heutigen Abgleich abweichende amtliche Langacker-Terminangaben dokumentiert: allgemeine Gewerbegrundstücksseite nennt Februar 2027, datierte Amtsblattanzeige nennt 01.03.2027. Ursache und maßgeblicher Verfahrensbeginn bleiben offen. 4 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Keine neuen Dokumentauswertungen, Partner oder gesicherten freien Rechenzentrumsflächen.
+
+Denzlingen Langacker – amtliche Angaben unterscheiden
+Belegt: Die am 24.12.2026 abgerufene allgemeine Gewerbegrundstücksseite erklärt ausdrücklich, die Vermarktung der Langacker-Grundstücke beginne im Februar 2027. Ein gesondertes Veröffentlichungsdatum dieser Aussage wurde nicht bestätigt. Daher keine heutige Änderung oder verlässlicher Aktualitätsvorrang gegenüber anderen Quellen behauptet.
+Belegt: Die Amtsblattanzeige vom 17.12.2026 nennt Vermarktung ab 01.03.2027. Die bereits am 23.12.2026 visuell geprüfte Originaldatei wurde heute bytegleich revalidiert. Die bildbasierte Ankündigung fehlt weiterhin im maschinellen Text; die dokumentierte visuelle Prüfung bleibt maßgeblich. Keine neue heutige Sichtprüfung behauptet.
+Die Langacker-Detailseite nennt allgemein Frühjahr 2027 und den Informationstermin am 17.02.2027 um 17:00 Uhr. Dieser Informationstermin allein klärt den abweichend angegebenen Vermarktungsbeginn nicht. Ob unterschiedliche Verfahrensschritte gemeint sind oder eine Angabe überholt ist, bleibt offen. Beide amtlichen Aussagen getrennt erhalten; keine ohne bestätigten Zeitstand zur allein gültigen Frist erklärt.
+Eigene Bewertung: Vor einer Bewerbung die aktuelle kommunale Verfahrensunterlage beziehungsweise Klarstellung heranziehen. Information, Bewerbungsöffnung und tatsächliche Grundstücksvergabe unterscheiden. Die datierte Anzeige belegt eine amtliche Ankündigung zum 01.03.2027, beseitigt den Quellenwiderspruch aber nicht allein. Keine Anfrage, Registrierung oder Bewerbung vorgenommen.
+Allgemeine Gewerbegrundstücksseite: https://www.denzlingen.de/p/gewerbegrundstuecke
+Amtsblatt: https://www.denzlingen.de/de/amtsblatt/?file=625&id=636
+Detailseite: https://www.denzlingen.de/p/langacker.php
+
+Unveränderte offene Standortfragen
+Die in der Regionalmeldung genannten 3 Einzelgrößen bleiben nicht amtlich einzeln bestätigt. Grundstücksnummern und Vermarktungspakete nicht gleichgesetzt. Kommunale Paketpreise wie bisher: I und III 250 EUR/m² Festpreis; II Mindestpreis 250 EUR/m² mit Gebotsabgabe. Preisbestandteile, weitere Kosten, vollständige Vergabekriterien, genaue Parzellenzuordnung und Rechenzentrumseignung bleiben offen. Keine eigenen Gesamtpreise berechnet.
+Ein künftiger Vermarktungsbeginn ist keine Zuteilung. Erschließung ist keine konkrete Kundenanschlusszusage. Bauzulässigkeit, Leistung, Carrier, Kühlung, Wasser, Schall und Brandschutz bleiben objektspezifisch zu bestätigen. Keine neue gesicherte freie Fläche daraus abgeleitet.
+
+Dokumente, Gutachten und frühere Berichtigungen
+Bekannte Langacker-Originale, Freiburger Cerdia-Unterlagen, Philippsburger Vorlage und Anlagen, Glottertaler sowie Sasbacher Planpakete revalidiert, soweit erreichbar. Bestehende Dokumentauswertungen nicht doppelt angelegt. Historische Satzungs- und Gutachtenstände von aktueller Vermarktung und tatsächlicher Umsetzung getrennt. Originalgutachten unverändert; eigene Quellenbewertung getrennt.
+Die am 23.12.2026 berichtigte Aussage zum Amtsblatt bleibt korrigiert: Der Starttag 01.03.2027 steht in einer Bildanzeige. Die heutige Ergänzung betrifft eine weitere abweichende amtliche Quelle. Frühere Feststellungen und vollständige Vorfassungen bleiben dokumentiert. Die 6 gestern korrigierten historischen Verweise nicht erneut als heutige Reparaturen gezählt.
+Neue Datei-Hashes der bekannten Bitkom-Presseinformation vom 14.12.2026 nicht als neue unabhängige Studien übernommen. Heute keine neuen standortspezifischen Baugrund-, Wasser-, Schall- oder Brandschutzgutachten und keine neuen Originalpläne kuratiert. Aus wiederverwendeten Textauszügen keine heutige vollständige Sichtprüfung behauptet.
+
+Nachrichtensuche und Regulierung
+Breite Websuche und Direktabrufe bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern, Stadtwerken und Netzbetreibern. Suchergebnisse nach tatsächlichem Meldungsdatum und Quellenlage eingeordnet. Alte und neue Berichte derselben Ursprungsinformation nicht doppelt gezählt. Überregionale Großprojekte und allgemeine IT-Meldungen sind keine verfügbare Fläche für kleine Rechenzentren in Baden-Württemberg.
+Keine neue Rechtsanforderung allein aus Medienmeldungen übernommen. Bundesratsbeschluss, konsolidierten Normtext und tatsächliche Wirksamkeit weiterhin getrennt. Keine neu bestätigte Verkündung oder Wirksamkeit aus dem Bundesratsbeschluss allein abgeleitet.
+Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen, Philippsburg
+52 Teilprüfungen, keine vollständigen Aktenprüfungen. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien und Abrufprobleme in lokaler Detailmatrix vermerkt; Gemeinden bleiben für systematische Prüfung offen.
+Bekannte Rechenzentrums- oder technische Infrastrukturbezüge unter anderem in Denzlingen, Freiburg, Appenweier, Sasbach und Philippsburg. Neu eingeordnet ist die Abweichung der amtlichen Langacker-Terminangaben. In den übrigen ausgewerteten Teilprüfungen kein neuer gesicherter Standort; nicht gefunden ist nicht widerlegt. Aktuelles Philippsburger Amtsblatt weiterhin nicht vollständig erschlossen.
+
+Lokale Sicherung
+894 Abrufpositionen; 865 erfolgreich lokal archiviert. 5 gegenüber Vorlauf neu archivierte Quellenadressen. 182 unterschiedliche PDF-Dateien mit insgesamt 2763 Seiten in ausgewerteten Abrufen; 2 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 17 PDF-Dateien mit unvollständiger Texterschließung. Diese Dateistatistik ist keine Zahl unabhängig neuer Erkenntnisse.
+Sicherung mit scripts/archive-sources.py. Originale, frühere Fassungen und vorhandene Auszüge erhalten. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht. Keine neuen Fotos oder technischen Zeichnungen in die Galerie übernommen; keine erfundenen Zeichnungen.
+
+PDF-Verfügbarkeit und Linkprüfung
+287 erfasste Dokumentquellen geprüft: 284 erreichbar, 3 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1807 unterschiedliche öffentliche Links geprüft: 1774 erreichbar, 33 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 7 × HTTP 403; 5 × Zeitüberschreitung; 2 × Zertifikatsprüfung fehlgeschlagen; 2 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe und keine Uploads verarbeitet. Deshalb kein Fragen-PDF; Versand nur des normalen Tagesberichts.
+
+Statistik
+Bestand unverändert: 287 Dokumentauswertungen, 275 Befunde, 34 Standorte, 25 Unternehmen, 16 Anforderungen, 41 Bauleitplaneinträge, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. 4 bestehende Datensätze mit vollständiger Vorfassung aktualisiert. Neue Quellenadressen nur in der Archivstatistik gezählt. Neue Partner 0, neue gesicherte freie Flächen 0.
+
+Laufkontrolle, Veröffentlichung und Versand
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 23.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 24.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-24.txt
+Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.

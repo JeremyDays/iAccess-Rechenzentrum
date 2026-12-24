@@ -1858,14 +1858,14 @@
     {
       "id": "id-2026-06-09-denzlingen-langacker",
       "created": "2026-06-09",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "municipality": "Denzlingen",
       "state": "Baden-Wuerttemberg",
       "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
       "status": "Satzungsunterlagen Stand 24.06.2025; kommunale Vermarktungsankündigung für Frühjahr 2027",
       "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
       "documents": "15 kommunale Originaldateien mit 241 Seiten als Dokumentauswertungen erfasst; darunter Satzung, Plan, Vorschriften, Umwelt-, Schall-, Starkregen- und Entwässerungsunterlagen.",
-      "notes": "Aktueller Prüfstand 23.12.2026: Bildanzeige im Amtsblatt 17.12.2026 bestätigt Vermarktungsstart 01.03.2027. Informationstermin laut aktueller Gemeindeseite 17.02.2027, 17:00 Uhr. Frühere Aussage fehlender amtlicher Bestätigung des Starttags korrigiert. Paketpreise laut Gemeinde: I und III 250 EUR/m² Festpreis, II Mindestpreis 250 EUR/m² mit Gebotsabgabe. Einzelgrößen aus Regionalmeldung bleiben unbestätigt; keine Paketzuordnung oder freie Kundenleistung bestätigt. GE-/GEE-Bereiche und historische Gutachtenstände objektspezifisch berücksichtigen.",
+      "notes": "Aktueller Prüfstand 23.12.2026: Bildanzeige im Amtsblatt 17.12.2026 bestätigt Vermarktungsstart 01.03.2027. Informationstermin laut aktueller Gemeindeseite 17.02.2027, 17:00 Uhr. Frühere Aussage fehlender amtlicher Bestätigung des Starttags korrigiert. Paketpreise laut Gemeinde: I und III 250 EUR/m² Festpreis, II Mindestpreis 250 EUR/m² mit Gebotsabgabe. Einzelgrößen aus Regionalmeldung bleiben unbestätigt; keine Paketzuordnung oder freie Kundenleistung bestätigt. GE-/GEE-Bereiche und historische Gutachtenstände objektspezifisch berücksichtigen. Neuer Quellenabgleich 24.12.2026: Allgemeine Gewerbegrundstücksseite nennt ausdrücklich Vermarktungsbeginn Februar 2027; Amtsblattanzeige nennt 01.03.2027. Ursache und Aktualitätsrang ungeklärt, keine heutige Änderung behauptet. Maßgeblichen Bewerbungsbeginn vor Nutzung des Angebots amtlich klarstellen lassen.",
       "source": "Gemeinde Denzlingen",
       "sourceUrl": "https://www.denzlingen.de/p/langacker.php",
       "revisionHistory": [
@@ -2159,9 +2159,322 @@
             ],
             "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/"
           }
+        },
+        {
+          "date": "2026-12-24",
+          "reason": "Abweichende amtliche Zeitangaben im heutigen Abgleich dokumentiert: allgemeine Gewerbeseite Februar 2027, datierte Amtsblattanzeige 01.03.2027. Ursache und Veröffentlichungszeitpunkt der allgemeinen Seite offen.",
+          "previousRecord": {
+            "id": "id-2026-06-09-denzlingen-langacker",
+            "created": "2026-06-09",
+            "updated": "2026-12-23",
+            "municipality": "Denzlingen",
+            "state": "Baden-Wuerttemberg",
+            "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+            "status": "Satzungsunterlagen Stand 24.06.2025; kommunale Vermarktungsankündigung für Frühjahr 2027",
+            "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+            "documents": "15 kommunale Originaldateien mit 241 Seiten als Dokumentauswertungen erfasst; darunter Satzung, Plan, Vorschriften, Umwelt-, Schall-, Starkregen- und Entwässerungsunterlagen.",
+            "notes": "Aktueller Prüfstand 23.12.2026: Bildanzeige im Amtsblatt 17.12.2026 bestätigt Vermarktungsstart 01.03.2027. Informationstermin laut aktueller Gemeindeseite 17.02.2027, 17:00 Uhr. Frühere Aussage fehlender amtlicher Bestätigung des Starttags korrigiert. Paketpreise laut Gemeinde: I und III 250 EUR/m² Festpreis, II Mindestpreis 250 EUR/m² mit Gebotsabgabe. Einzelgrößen aus Regionalmeldung bleiben unbestätigt; keine Paketzuordnung oder freie Kundenleistung bestätigt. GE-/GEE-Bereiche und historische Gutachtenstände objektspezifisch berücksichtigen.",
+            "source": "Gemeinde Denzlingen",
+            "sourceUrl": "https://www.denzlingen.de/p/langacker.php",
+            "revisionHistory": [
+              {
+                "date": "2026-12-17",
+                "reason": "Neue Vermarktungsankündigung quellenkritisch ergänzt; bestehende Planinformationen als historische Angaben erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-06-09-denzlingen-langacker",
+                  "created": "2026-06-09",
+                  "updated": "2026-06-09",
+                  "municipality": "Denzlingen",
+                  "state": "Baden-Wuerttemberg",
+                  "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                  "status": "in Prüfung",
+                  "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                  "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                  "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt.",
+                  "source": "Gemeinde Denzlingen",
+                  "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877"
+                }
+              },
+              {
+                "date": "2026-12-21",
+                "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-06-09-denzlingen-langacker",
+                  "created": "2026-06-09",
+                  "updated": "2026-12-17",
+                  "municipality": "Denzlingen",
+                  "state": "Baden-Wuerttemberg",
+                  "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                  "status": "in Prüfung",
+                  "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                  "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                  "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt. Stand 17.12.2026: Presse berichtet Vermarktungsgrundlagen am 17.02.2027; eigenständige kommunale Vergabeunterlage dazu noch nicht gefunden. Gemeindeseite bietet aktuell keine Bauplätze, Baupilot nur Interessentenliste. Rund 9 ha im Pressebericht und frühere rund 8,5 ha nicht zu identischem freien Nettoangebot vereinheitlicht. Keine bestätigte Rechenzentrumszulässigkeit oder freie Leistung.",
+                  "source": "Gemeinde Denzlingen",
+                  "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-17",
+                      "reason": "Neue Vermarktungsankündigung quellenkritisch ergänzt; bestehende Planinformationen als historische Angaben erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-06-09-denzlingen-langacker",
+                        "created": "2026-06-09",
+                        "updated": "2026-06-09",
+                        "municipality": "Denzlingen",
+                        "state": "Baden-Wuerttemberg",
+                        "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                        "status": "in Prüfung",
+                        "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                        "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                        "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt.",
+                        "source": "Gemeinde Denzlingen",
+                        "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877"
+                      }
+                    }
+                  ],
+                  "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/"
+                }
+              },
+              {
+                "date": "2026-12-22",
+                "reason": "Neue Regionalmeldung als noch amtlich zu bestätigenden Hinweis ergänzt; kommunalen Preis- und Informationsstand getrennt erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-06-09-denzlingen-langacker",
+                  "created": "2026-06-09",
+                  "updated": "2026-12-21",
+                  "municipality": "Denzlingen",
+                  "state": "Baden-Wuerttemberg",
+                  "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                  "status": "Satzungsunterlagen Stand 24.06.2025; kommunale Vermarktungsankündigung für Frühjahr 2027",
+                  "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                  "documents": "15 kommunale Originaldateien mit 241 Seiten als Dokumentauswertungen erfasst; darunter Satzung, Plan, Vorschriften, Umwelt-, Schall-, Starkregen- und Entwässerungsunterlagen.",
+                  "notes": "Gemeindeseite nennt Vermarktung ab Frühjahr 2027 und Informationsveranstaltung am 17.02.2027, 17:00 Uhr, Kultur- und Bürgerhaus, Kleiner Saal. Pakete I und III: 250 EUR/m² Festpreis; Paket II: Mindestpreis 250 EUR/m² mit Gebotsabgabe. Gemeinde erklärt Erschließungsarbeiten im Herbst 2026 abgeschlossen. Keine hier geprüfte Abnahme oder objektspezifische Netzleistungszusage. Noch keine vollständigen Vergabebedingungen, konkrete Parzellenzuordnung der Pakete oder Rechenzentrumszulassung bestätigt. Preisbestandteile und etwaige weitere Kosten nicht geklärt. Informationsveranstaltung ist keine gesicherte Zuteilung. Keine Bewerbung, Anmeldung oder Anfrage vorgenommen. GE- und eingeschränkte GEE-Bereiche unterscheiden. Generelle Gewerbezulässigkeit ist keine objektspezifische Rechenzentrumsgenehmigung.",
+                  "source": "Gemeinde Denzlingen",
+                  "sourceUrl": "https://www.denzlingen.de/p/langacker.php",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-17",
+                      "reason": "Neue Vermarktungsankündigung quellenkritisch ergänzt; bestehende Planinformationen als historische Angaben erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-06-09-denzlingen-langacker",
+                        "created": "2026-06-09",
+                        "updated": "2026-06-09",
+                        "municipality": "Denzlingen",
+                        "state": "Baden-Wuerttemberg",
+                        "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                        "status": "in Prüfung",
+                        "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                        "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                        "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt.",
+                        "source": "Gemeinde Denzlingen",
+                        "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877"
+                      }
+                    },
+                    {
+                      "date": "2026-12-21",
+                      "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-06-09-denzlingen-langacker",
+                        "created": "2026-06-09",
+                        "updated": "2026-12-17",
+                        "municipality": "Denzlingen",
+                        "state": "Baden-Wuerttemberg",
+                        "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                        "status": "in Prüfung",
+                        "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                        "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                        "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt. Stand 17.12.2026: Presse berichtet Vermarktungsgrundlagen am 17.02.2027; eigenständige kommunale Vergabeunterlage dazu noch nicht gefunden. Gemeindeseite bietet aktuell keine Bauplätze, Baupilot nur Interessentenliste. Rund 9 ha im Pressebericht und frühere rund 8,5 ha nicht zu identischem freien Nettoangebot vereinheitlicht. Keine bestätigte Rechenzentrumszulässigkeit oder freie Leistung.",
+                        "source": "Gemeinde Denzlingen",
+                        "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877",
+                        "revisionHistory": [
+                          {
+                            "date": "2026-12-17",
+                            "reason": "Neue Vermarktungsankündigung quellenkritisch ergänzt; bestehende Planinformationen als historische Angaben erhalten.",
+                            "previousRecord": {
+                              "id": "id-2026-06-09-denzlingen-langacker",
+                              "created": "2026-06-09",
+                              "updated": "2026-06-09",
+                              "municipality": "Denzlingen",
+                              "state": "Baden-Wuerttemberg",
+                              "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                              "status": "in Prüfung",
+                              "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                              "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                              "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt.",
+                              "source": "Gemeinde Denzlingen",
+                              "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877"
+                            }
+                          }
+                        ],
+                        "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/"
+                      }
+                    }
+                  ],
+                  "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/"
+                }
+              },
+              {
+                "date": "2026-12-23",
+                "reason": "Fehlerkorrektur: Visuelle Prüfung der Bildanzeige im Amtsblatt belegt Vermarktungsstart 01.03.2027. Frühere negative Textextraktionsaussage vollständig erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-06-09-denzlingen-langacker",
+                  "created": "2026-06-09",
+                  "updated": "2026-12-22",
+                  "municipality": "Denzlingen",
+                  "state": "Baden-Wuerttemberg",
+                  "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                  "status": "Satzungsunterlagen Stand 24.06.2025; kommunale Vermarktungsankündigung für Frühjahr 2027",
+                  "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                  "documents": "15 kommunale Originaldateien mit 241 Seiten als Dokumentauswertungen erfasst; darunter Satzung, Plan, Vorschriften, Umwelt-, Schall-, Starkregen- und Entwässerungsunterlagen.",
+                  "notes": "Gemeindeseite nennt Vermarktung ab Frühjahr 2027 und Informationsveranstaltung am 17.02.2027, 17:00 Uhr, Kultur- und Bürgerhaus, Kleiner Saal. Pakete I und III: 250 EUR/m² Festpreis; Paket II: Mindestpreis 250 EUR/m² mit Gebotsabgabe. Gemeinde erklärt Erschließungsarbeiten im Herbst 2026 abgeschlossen. Keine hier geprüfte Abnahme oder objektspezifische Netzleistungszusage. Noch keine vollständigen Vergabebedingungen, konkrete Parzellenzuordnung der Pakete oder Rechenzentrumszulassung bestätigt. Preisbestandteile und etwaige weitere Kosten nicht geklärt. Informationsveranstaltung ist keine gesicherte Zuteilung. Keine Bewerbung, Anmeldung oder Anfrage vorgenommen. GE- und eingeschränkte GEE-Bereiche unterscheiden. Generelle Gewerbezulässigkeit ist keine objektspezifische Rechenzentrumsgenehmigung. Ergänzung 22.12.2026: Presse berichtet Start 01.03.2027 und 3 Grundstücke mit rund 9.290, 10.030 und 4.800 m²; kommunale Einzelbestätigung und genaue Paketzuordnung fehlen. Keine gesicherte iAccess-Verfügbarkeit daraus abgeleitet.",
+                  "source": "Gemeinde Denzlingen",
+                  "sourceUrl": "https://www.denzlingen.de/p/langacker.php",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-17",
+                      "reason": "Neue Vermarktungsankündigung quellenkritisch ergänzt; bestehende Planinformationen als historische Angaben erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-06-09-denzlingen-langacker",
+                        "created": "2026-06-09",
+                        "updated": "2026-06-09",
+                        "municipality": "Denzlingen",
+                        "state": "Baden-Wuerttemberg",
+                        "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                        "status": "in Prüfung",
+                        "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                        "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                        "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt.",
+                        "source": "Gemeinde Denzlingen",
+                        "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877"
+                      }
+                    },
+                    {
+                      "date": "2026-12-21",
+                      "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-06-09-denzlingen-langacker",
+                        "created": "2026-06-09",
+                        "updated": "2026-12-17",
+                        "municipality": "Denzlingen",
+                        "state": "Baden-Wuerttemberg",
+                        "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                        "status": "in Prüfung",
+                        "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                        "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                        "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt. Stand 17.12.2026: Presse berichtet Vermarktungsgrundlagen am 17.02.2027; eigenständige kommunale Vergabeunterlage dazu noch nicht gefunden. Gemeindeseite bietet aktuell keine Bauplätze, Baupilot nur Interessentenliste. Rund 9 ha im Pressebericht und frühere rund 8,5 ha nicht zu identischem freien Nettoangebot vereinheitlicht. Keine bestätigte Rechenzentrumszulässigkeit oder freie Leistung.",
+                        "source": "Gemeinde Denzlingen",
+                        "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877",
+                        "revisionHistory": [
+                          {
+                            "date": "2026-12-17",
+                            "reason": "Neue Vermarktungsankündigung quellenkritisch ergänzt; bestehende Planinformationen als historische Angaben erhalten.",
+                            "previousRecord": {
+                              "id": "id-2026-06-09-denzlingen-langacker",
+                              "created": "2026-06-09",
+                              "updated": "2026-06-09",
+                              "municipality": "Denzlingen",
+                              "state": "Baden-Wuerttemberg",
+                              "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                              "status": "in Prüfung",
+                              "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                              "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                              "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt.",
+                              "source": "Gemeinde Denzlingen",
+                              "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877"
+                            }
+                          }
+                        ],
+                        "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/"
+                      }
+                    },
+                    {
+                      "date": "2026-12-22",
+                      "reason": "Neue Regionalmeldung als noch amtlich zu bestätigenden Hinweis ergänzt; kommunalen Preis- und Informationsstand getrennt erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-06-09-denzlingen-langacker",
+                        "created": "2026-06-09",
+                        "updated": "2026-12-21",
+                        "municipality": "Denzlingen",
+                        "state": "Baden-Wuerttemberg",
+                        "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                        "status": "Satzungsunterlagen Stand 24.06.2025; kommunale Vermarktungsankündigung für Frühjahr 2027",
+                        "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                        "documents": "15 kommunale Originaldateien mit 241 Seiten als Dokumentauswertungen erfasst; darunter Satzung, Plan, Vorschriften, Umwelt-, Schall-, Starkregen- und Entwässerungsunterlagen.",
+                        "notes": "Gemeindeseite nennt Vermarktung ab Frühjahr 2027 und Informationsveranstaltung am 17.02.2027, 17:00 Uhr, Kultur- und Bürgerhaus, Kleiner Saal. Pakete I und III: 250 EUR/m² Festpreis; Paket II: Mindestpreis 250 EUR/m² mit Gebotsabgabe. Gemeinde erklärt Erschließungsarbeiten im Herbst 2026 abgeschlossen. Keine hier geprüfte Abnahme oder objektspezifische Netzleistungszusage. Noch keine vollständigen Vergabebedingungen, konkrete Parzellenzuordnung der Pakete oder Rechenzentrumszulassung bestätigt. Preisbestandteile und etwaige weitere Kosten nicht geklärt. Informationsveranstaltung ist keine gesicherte Zuteilung. Keine Bewerbung, Anmeldung oder Anfrage vorgenommen. GE- und eingeschränkte GEE-Bereiche unterscheiden. Generelle Gewerbezulässigkeit ist keine objektspezifische Rechenzentrumsgenehmigung.",
+                        "source": "Gemeinde Denzlingen",
+                        "sourceUrl": "https://www.denzlingen.de/p/langacker.php",
+                        "revisionHistory": [
+                          {
+                            "date": "2026-12-17",
+                            "reason": "Neue Vermarktungsankündigung quellenkritisch ergänzt; bestehende Planinformationen als historische Angaben erhalten.",
+                            "previousRecord": {
+                              "id": "id-2026-06-09-denzlingen-langacker",
+                              "created": "2026-06-09",
+                              "updated": "2026-06-09",
+                              "municipality": "Denzlingen",
+                              "state": "Baden-Wuerttemberg",
+                              "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                              "status": "in Prüfung",
+                              "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                              "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                              "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt.",
+                              "source": "Gemeinde Denzlingen",
+                              "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877"
+                            }
+                          },
+                          {
+                            "date": "2026-12-21",
+                            "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                            "previousRecord": {
+                              "id": "id-2026-06-09-denzlingen-langacker",
+                              "created": "2026-06-09",
+                              "updated": "2026-12-17",
+                              "municipality": "Denzlingen",
+                              "state": "Baden-Wuerttemberg",
+                              "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                              "status": "in Prüfung",
+                              "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                              "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                              "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt. Stand 17.12.2026: Presse berichtet Vermarktungsgrundlagen am 17.02.2027; eigenständige kommunale Vergabeunterlage dazu noch nicht gefunden. Gemeindeseite bietet aktuell keine Bauplätze, Baupilot nur Interessentenliste. Rund 9 ha im Pressebericht und frühere rund 8,5 ha nicht zu identischem freien Nettoangebot vereinheitlicht. Keine bestätigte Rechenzentrumszulässigkeit oder freie Leistung.",
+                              "source": "Gemeinde Denzlingen",
+                              "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877",
+                              "revisionHistory": [
+                                {
+                                  "date": "2026-12-17",
+                                  "reason": "Neue Vermarktungsankündigung quellenkritisch ergänzt; bestehende Planinformationen als historische Angaben erhalten.",
+                                  "previousRecord": {
+                                    "id": "id-2026-06-09-denzlingen-langacker",
+                                    "created": "2026-06-09",
+                                    "updated": "2026-06-09",
+                                    "municipality": "Denzlingen",
+                                    "state": "Baden-Wuerttemberg",
+                                    "planName": "Bebauungsplan \"Langacker-Weidenacker\"",
+                                    "status": "in Prüfung",
+                                    "dataCenter": "Potenzialflaeche fuer kleines/modulares RZ",
+                                    "documents": "Kurzbegruendung/PDF: https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+                                    "notes": "Ca. 8,5 ha Gewerbeentwicklung westlich von Denzlingen im Anschluss an Geringfeldele. Hohe Nachfrage nach gewerblichen Baugrundstuecken; FNP D5/D6; Hochspannungsleitung und Hoehenbeschraenkungen als technischer Pruefpunkt.",
+                                    "source": "Gemeinde Denzlingen",
+                                    "sourceUrl": "https://www.denzlingen.de/de/aktuelles/show.php?id=1877"
+                                  }
+                                }
+                              ],
+                              "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/"
+                            }
+                          }
+                        ],
+                        "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/"
+                      }
+                    }
+                  ],
+                  "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/"
+                }
+              }
+            ],
+            "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
+            "contextSourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636"
+          }
         }
       ],
-      "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
+      "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
       "contextSourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636"
     },
     {
@@ -8148,20 +8461,45 @@
     {
       "id": "id-2026-12-23-pdf-01",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "municipality": "Denzlingen",
       "documentTitle": "Denzlingen Amtsblatt 17.12.2026: Bildanzeige bestätigt Langacker-Vermarktung ab 01.03.2027",
       "documentType": "Amtliche Vermarktungsankündigung / Amtsblatt",
       "pages": "2",
       "keyFacts": "2 Dateiseiten visuell geprüft; Bildanzeige auf Seite 1 zusätzlich vergrößert gelesen. Anzeige nennt Vermarktung ab 1. März 2027, Informationsveranstaltung am 17. Februar, 17 Uhr, Kultur- und Bürgerhaus, Stuttgarter Straße 30. Jahreszuordnung des Informationstermins durch aktuelle Gemeindeseite ausdrücklich 2027 bestätigt.",
-      "technicalFacts": "Maschinelle Textextraktion enthält die relevante Bildanzeige nicht. Frühere Aussagen fehlender Amtsblattbestätigung korrigiert. Keine Grundstücksgrößen, freie elektrische Leistung oder Rechenzentrumszulassung aus der Anzeige ableitbar.",
+      "technicalFacts": "Maschinelle Textextraktion enthält die relevante Bildanzeige nicht. Frühere Aussagen fehlender Amtsblattbestätigung korrigiert. Keine Grundstücksgrößen, freie elektrische Leistung oder Rechenzentrumszulassung aus der Anzeige ableitbar. Quellenabgleich 24.12.2026: Allgemeine kommunale Gewerbeseite nennt abweichend Februar 2027. Die Bildanzeige belegt eine amtliche Ankündigung zum 01.03.2027, entscheidet diesen Quellenwiderspruch aber nicht allein.",
       "planningFacts": "Datei unverändert lokal erhalten, bereits früher archiviert; neu ist die visuelle Erschließung und Aufnahme als Dokumentauswertung. Keine heute neu veröffentlichte Bekanntmachung behauptet.",
       "sourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
       "sourcePageUrl": "https://www.denzlingen.de/de/amtsblatt/",
       "contextSourceUrl": "https://www.denzlingen.de/p/langacker.php",
       "localFile": "",
       "localArchiveFile": "assets/source-archive/www.denzlingen.de/bc51b32fb0d11c15.pdf",
-      "tags": "Denzlingen, Langacker, Vermarktung, Fehlerkorrektur, visuelle Quellenprüfung"
+      "tags": "Denzlingen, Langacker, Vermarktung, Fehlerkorrektur, visuelle Quellenprüfung",
+      "revisionHistory": [
+        {
+          "date": "2026-12-24",
+          "reason": "Abweichende amtliche Zeitangaben im heutigen Abgleich dokumentiert: allgemeine Gewerbeseite Februar 2027, datierte Amtsblattanzeige 01.03.2027. Ursache und Veröffentlichungszeitpunkt der allgemeinen Seite offen.",
+          "previousRecord": {
+            "id": "id-2026-12-23-pdf-01",
+            "created": "2026-12-23",
+            "updated": "2026-12-23",
+            "municipality": "Denzlingen",
+            "documentTitle": "Denzlingen Amtsblatt 17.12.2026: Bildanzeige bestätigt Langacker-Vermarktung ab 01.03.2027",
+            "documentType": "Amtliche Vermarktungsankündigung / Amtsblatt",
+            "pages": "2",
+            "keyFacts": "2 Dateiseiten visuell geprüft; Bildanzeige auf Seite 1 zusätzlich vergrößert gelesen. Anzeige nennt Vermarktung ab 1. März 2027, Informationsveranstaltung am 17. Februar, 17 Uhr, Kultur- und Bürgerhaus, Stuttgarter Straße 30. Jahreszuordnung des Informationstermins durch aktuelle Gemeindeseite ausdrücklich 2027 bestätigt.",
+            "technicalFacts": "Maschinelle Textextraktion enthält die relevante Bildanzeige nicht. Frühere Aussagen fehlender Amtsblattbestätigung korrigiert. Keine Grundstücksgrößen, freie elektrische Leistung oder Rechenzentrumszulassung aus der Anzeige ableitbar.",
+            "planningFacts": "Datei unverändert lokal erhalten, bereits früher archiviert; neu ist die visuelle Erschließung und Aufnahme als Dokumentauswertung. Keine heute neu veröffentlichte Bekanntmachung behauptet.",
+            "sourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
+            "sourcePageUrl": "https://www.denzlingen.de/de/amtsblatt/",
+            "contextSourceUrl": "https://www.denzlingen.de/p/langacker.php",
+            "localFile": "",
+            "localArchiveFile": "assets/source-archive/www.denzlingen.de/bc51b32fb0d11c15.pdf",
+            "tags": "Denzlingen, Langacker, Vermarktung, Fehlerkorrektur, visuelle Quellenprüfung"
+          }
+        }
+      ],
+      "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke"
     }
   ],
   "media": [
@@ -13073,9 +13411,9 @@
       "id": "id-2026-09-25-kommunale-verfuegbarkeit",
       "date": "2026-09-25",
       "publishedDate": "2026-09-25",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
-      "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle. Aktualisierung Denzlingen 21.12.2026: Kommunale Langacker-Seite nennt Frühjahr 2027, Informationstermin 17.02.2027 und Paketpreise ab 250 EUR/m². Frühere Aussage fehlender kommunaler Vermarktungsangaben insoweit überholt. Parzellenscharfe Verfügbarkeit und Rechenzentrumseignung bleiben offen. Berichtigung 23.12.2026: Der Vermarktungsstart 01.03.2027 ist durch eine visuell geprüfte Bildanzeige im Amtsblatt 17.12.2026 amtlich belegt. Frühere negative Aussage beruhte auf fehlender Texterfassung der Bildanzeige. Einzelgrößen und Rechenzentrumseignung bleiben gesondert offen.",
+      "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle. Aktualisierung Denzlingen 21.12.2026: Kommunale Langacker-Seite nennt Frühjahr 2027, Informationstermin 17.02.2027 und Paketpreise ab 250 EUR/m². Frühere Aussage fehlender kommunaler Vermarktungsangaben insoweit überholt. Parzellenscharfe Verfügbarkeit und Rechenzentrumseignung bleiben offen. Berichtigung 23.12.2026: Der Vermarktungsstart 01.03.2027 ist durch eine visuell geprüfte Bildanzeige im Amtsblatt 17.12.2026 amtlich belegt. Frühere negative Aussage beruhte auf fehlender Texterfassung der Bildanzeige. Einzelgrößen und Rechenzentrumseignung bleiben gesondert offen. Ergänzung 24.12.2026: Allgemeine kommunale Gewerbeseite nennt Februar 2027, Amtsblattanzeige 01.03.2027. Beide Aussagen belegt, maßgeblicher Verfahrensbeginn und Ursache der Abweichung offen.",
       "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
       "publisher": "Amtliche Kommune / Originalquelle",
       "topic": "Standortprüfung",
@@ -13250,9 +13588,199 @@
             "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
             "contextSourceUrl": "https://www.denzlingen.de/p/langacker.php"
           }
+        },
+        {
+          "date": "2026-12-24",
+          "reason": "Abweichende amtliche Zeitangaben im heutigen Abgleich dokumentiert: allgemeine Gewerbeseite Februar 2027, datierte Amtsblattanzeige 01.03.2027. Ursache und Veröffentlichungszeitpunkt der allgemeinen Seite offen.",
+          "previousRecord": {
+            "id": "id-2026-09-25-kommunale-verfuegbarkeit",
+            "date": "2026-09-25",
+            "publishedDate": "2026-09-25",
+            "updated": "2026-12-23",
+            "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+            "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle. Aktualisierung Denzlingen 21.12.2026: Kommunale Langacker-Seite nennt Frühjahr 2027, Informationstermin 17.02.2027 und Paketpreise ab 250 EUR/m². Frühere Aussage fehlender kommunaler Vermarktungsangaben insoweit überholt. Parzellenscharfe Verfügbarkeit und Rechenzentrumseignung bleiben offen. Berichtigung 23.12.2026: Der Vermarktungsstart 01.03.2027 ist durch eine visuell geprüfte Bildanzeige im Amtsblatt 17.12.2026 amtlich belegt. Frühere negative Aussage beruhte auf fehlender Texterfassung der Bildanzeige. Einzelgrößen und Rechenzentrumseignung bleiben gesondert offen.",
+            "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
+            "publisher": "Amtliche Kommune / Originalquelle",
+            "topic": "Standortprüfung",
+            "status": "quellengeprüft; Einschränkungen beachten",
+            "action": "Kommunale Vergabebereitschaft klären, bevor Netz- oder Bauplanung vertieft wird.",
+            "tags": [
+              "Tagesrecherche",
+              "2026-09-25"
+            ],
+            "lastSourceReview": "Denzlinger Teilquelle am 17.12.2026: weiterhin keine zu vergebenden Bauplätze, Baupilot zeigt Gewerbe-Interessentenliste. Presse vom 16.12.2026 kündigt Vorstellung von Vermarktungsgrundlagen am 17.02.2027 an; noch kein veröffentlichtes konkretes Angebot. Keine Aussage über alle privaten Grundstücke. Historischer Gesamtbefund zu March/Bötzingen bleibt als solcher erhalten.",
+            "revisionHistory": [
+              {
+                "date": "2026-12-17",
+                "reason": "Denzlinger Teilquelle und neue, zukunftsgerichtete Presseankündigung nachgeführt; historische March-/Bötzingen-Aussage nicht als heute vollständig geprüft ausgegeben.",
+                "previousRecord": {
+                  "id": "id-2026-09-25-kommunale-verfuegbarkeit",
+                  "date": "2026-09-25",
+                  "publishedDate": "2026-09-25",
+                  "updated": "2026-10-21",
+                  "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+                  "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle.",
+                  "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
+                  "publisher": "Amtliche Kommune / Originalquelle",
+                  "topic": "Standortprüfung",
+                  "status": "quellengeprüft; Einschränkungen beachten",
+                  "action": "Kommunale Vergabebereitschaft klären, bevor Netz- oder Bauplanung vertieft wird.",
+                  "tags": [
+                    "Tagesrecherche",
+                    "2026-09-25"
+                  ],
+                  "lastSourceReview": "Denzlinger Teilquelle am 21.10.2026 erneut geprüft: Gemeinde meldet keine zu vergebenden Bauplätze. Keine Aussage über alle privaten Grundstücke. Historischer Gesamtbefund zu March und Bötzingen nicht als heutige vollständige Prüfung umgedeutet."
+                }
+              },
+              {
+                "date": "2026-12-21",
+                "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-09-25-kommunale-verfuegbarkeit",
+                  "date": "2026-09-25",
+                  "publishedDate": "2026-09-25",
+                  "updated": "2026-12-17",
+                  "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+                  "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle.",
+                  "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
+                  "publisher": "Amtliche Kommune / Originalquelle",
+                  "topic": "Standortprüfung",
+                  "status": "quellengeprüft; Einschränkungen beachten",
+                  "action": "Kommunale Vergabebereitschaft klären, bevor Netz- oder Bauplanung vertieft wird.",
+                  "tags": [
+                    "Tagesrecherche",
+                    "2026-09-25"
+                  ],
+                  "lastSourceReview": "Denzlinger Teilquelle am 17.12.2026: weiterhin keine zu vergebenden Bauplätze, Baupilot zeigt Gewerbe-Interessentenliste. Presse vom 16.12.2026 kündigt Vorstellung von Vermarktungsgrundlagen am 17.02.2027 an; noch kein veröffentlichtes konkretes Angebot. Keine Aussage über alle privaten Grundstücke. Historischer Gesamtbefund zu March/Bötzingen bleibt als solcher erhalten.",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-17",
+                      "reason": "Denzlinger Teilquelle und neue, zukunftsgerichtete Presseankündigung nachgeführt; historische March-/Bötzingen-Aussage nicht als heute vollständig geprüft ausgegeben.",
+                      "previousRecord": {
+                        "id": "id-2026-09-25-kommunale-verfuegbarkeit",
+                        "date": "2026-09-25",
+                        "publishedDate": "2026-09-25",
+                        "updated": "2026-10-21",
+                        "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+                        "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle.",
+                        "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
+                        "publisher": "Amtliche Kommune / Originalquelle",
+                        "topic": "Standortprüfung",
+                        "status": "quellengeprüft; Einschränkungen beachten",
+                        "action": "Kommunale Vergabebereitschaft klären, bevor Netz- oder Bauplanung vertieft wird.",
+                        "tags": [
+                          "Tagesrecherche",
+                          "2026-09-25"
+                        ],
+                        "lastSourceReview": "Denzlinger Teilquelle am 21.10.2026 erneut geprüft: Gemeinde meldet keine zu vergebenden Bauplätze. Keine Aussage über alle privaten Grundstücke. Historischer Gesamtbefund zu March und Bötzingen nicht als heutige vollständige Prüfung umgedeutet."
+                      }
+                    }
+                  ],
+                  "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/"
+                }
+              },
+              {
+                "date": "2026-12-23",
+                "reason": "Fehlerkorrektur: Visuelle Prüfung der Bildanzeige im Amtsblatt belegt Vermarktungsstart 01.03.2027. Frühere negative Textextraktionsaussage vollständig erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-09-25-kommunale-verfuegbarkeit",
+                  "date": "2026-09-25",
+                  "publishedDate": "2026-09-25",
+                  "updated": "2026-12-21",
+                  "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+                  "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle. Aktualisierung Denzlingen 21.12.2026: Kommunale Langacker-Seite nennt Frühjahr 2027, Informationstermin 17.02.2027 und Paketpreise ab 250 EUR/m². Frühere Aussage fehlender kommunaler Vermarktungsangaben insoweit überholt. Parzellenscharfe Verfügbarkeit und Rechenzentrumseignung bleiben offen.",
+                  "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
+                  "publisher": "Amtliche Kommune / Originalquelle",
+                  "topic": "Standortprüfung",
+                  "status": "quellengeprüft; Einschränkungen beachten",
+                  "action": "Kommunale Vergabebereitschaft klären, bevor Netz- oder Bauplanung vertieft wird.",
+                  "tags": [
+                    "Tagesrecherche",
+                    "2026-09-25"
+                  ],
+                  "lastSourceReview": "Denzlinger Teilquelle am 17.12.2026: weiterhin keine zu vergebenden Bauplätze, Baupilot zeigt Gewerbe-Interessentenliste. Presse vom 16.12.2026 kündigt Vorstellung von Vermarktungsgrundlagen am 17.02.2027 an; noch kein veröffentlichtes konkretes Angebot. Keine Aussage über alle privaten Grundstücke. Historischer Gesamtbefund zu March/Bötzingen bleibt als solcher erhalten.",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-17",
+                      "reason": "Denzlinger Teilquelle und neue, zukunftsgerichtete Presseankündigung nachgeführt; historische March-/Bötzingen-Aussage nicht als heute vollständig geprüft ausgegeben.",
+                      "previousRecord": {
+                        "id": "id-2026-09-25-kommunale-verfuegbarkeit",
+                        "date": "2026-09-25",
+                        "publishedDate": "2026-09-25",
+                        "updated": "2026-10-21",
+                        "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+                        "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle.",
+                        "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
+                        "publisher": "Amtliche Kommune / Originalquelle",
+                        "topic": "Standortprüfung",
+                        "status": "quellengeprüft; Einschränkungen beachten",
+                        "action": "Kommunale Vergabebereitschaft klären, bevor Netz- oder Bauplanung vertieft wird.",
+                        "tags": [
+                          "Tagesrecherche",
+                          "2026-09-25"
+                        ],
+                        "lastSourceReview": "Denzlinger Teilquelle am 21.10.2026 erneut geprüft: Gemeinde meldet keine zu vergebenden Bauplätze. Keine Aussage über alle privaten Grundstücke. Historischer Gesamtbefund zu March und Bötzingen nicht als heutige vollständige Prüfung umgedeutet."
+                      }
+                    },
+                    {
+                      "date": "2026-12-21",
+                      "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-09-25-kommunale-verfuegbarkeit",
+                        "date": "2026-09-25",
+                        "publishedDate": "2026-09-25",
+                        "updated": "2026-12-17",
+                        "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+                        "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle.",
+                        "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
+                        "publisher": "Amtliche Kommune / Originalquelle",
+                        "topic": "Standortprüfung",
+                        "status": "quellengeprüft; Einschränkungen beachten",
+                        "action": "Kommunale Vergabebereitschaft klären, bevor Netz- oder Bauplanung vertieft wird.",
+                        "tags": [
+                          "Tagesrecherche",
+                          "2026-09-25"
+                        ],
+                        "lastSourceReview": "Denzlinger Teilquelle am 17.12.2026: weiterhin keine zu vergebenden Bauplätze, Baupilot zeigt Gewerbe-Interessentenliste. Presse vom 16.12.2026 kündigt Vorstellung von Vermarktungsgrundlagen am 17.02.2027 an; noch kein veröffentlichtes konkretes Angebot. Keine Aussage über alle privaten Grundstücke. Historischer Gesamtbefund zu March/Bötzingen bleibt als solcher erhalten.",
+                        "revisionHistory": [
+                          {
+                            "date": "2026-12-17",
+                            "reason": "Denzlinger Teilquelle und neue, zukunftsgerichtete Presseankündigung nachgeführt; historische March-/Bötzingen-Aussage nicht als heute vollständig geprüft ausgegeben.",
+                            "previousRecord": {
+                              "id": "id-2026-09-25-kommunale-verfuegbarkeit",
+                              "date": "2026-09-25",
+                              "publishedDate": "2026-09-25",
+                              "updated": "2026-10-21",
+                              "title": "Denzlingen, March und Bötzingen: aktuell keine kommunalen Gewerbegrundstücke angeboten",
+                              "summary": "Die heute abgerufenen Gemeindeseiten melden keine verfügbaren Bauplätze bzw. Gewerbeflächen. March nennt zusätzlich den Planungskonflikt mit einer Tank- und Rastanlage bei Holzhausen. Denzlingens Erschließungsmeldung zu Langacker/Weidenacker belegt deshalb keine freie Parzelle.",
+                              "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke; https://www.march.de/de/Wirtschaft/Gewerbeflaechen; https://www.boetzingen.de/start/wirtschaft/gewerbeflaechen.html",
+                              "publisher": "Amtliche Kommune / Originalquelle",
+                              "topic": "Standortprüfung",
+                              "status": "quellengeprüft; Einschränkungen beachten",
+                              "action": "Kommunale Vergabebereitschaft klären, bevor Netz- oder Bauplanung vertieft wird.",
+                              "tags": [
+                                "Tagesrecherche",
+                                "2026-09-25"
+                              ],
+                              "lastSourceReview": "Denzlinger Teilquelle am 21.10.2026 erneut geprüft: Gemeinde meldet keine zu vergebenden Bauplätze. Keine Aussage über alle privaten Grundstücke. Historischer Gesamtbefund zu March und Bötzingen nicht als heutige vollständige Prüfung umgedeutet."
+                            }
+                          }
+                        ],
+                        "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/"
+                      }
+                    }
+                  ],
+                  "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+                  "contextSourceUrl": "https://www.denzlingen.de/p/langacker.php"
+                }
+              }
+            ],
+            "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+            "contextSourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636"
+          }
         }
       ],
-      "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+      "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
       "contextSourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636"
     },
     {
@@ -15024,15 +15552,15 @@
     {
       "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
       "created": "2026-12-17",
-      "updated": "2026-12-23",
-      "title": "Denzlingen Langacker: amtlicher Vermarktungsstart 01.03.2027 visuell bestätigt",
+      "updated": "2026-12-24",
+      "title": "Denzlingen Langacker: abweichende amtliche Vermarktungstermine, Klärung offen",
       "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
-      "sourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
-      "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
-      "contextSourceUrl": "https://www.denzlingen.de/p/langacker.php",
-      "summary": "Die Bildanzeige auf Dateiseite 1 des Amtsblatts vom 17.12.2026 nennt Vermarktung ab 01.03.2027 und eine Informationsveranstaltung am 17. Februar um 17 Uhr im Kultur- und Bürgerhaus. Die aktuelle Gemeindeseite nennt dafür ausdrücklich den 17.02.2027 sowie die bekannten Paketpreise. Der konkrete Vermarktungsstart ist damit amtlich belegt; die frühere Aussage fehlender amtlicher Bestätigung war falsch.",
-      "confidence": "2 Originalseiten am 23.12.2026 visuell geprüft; Bildanzeige zusätzlich vergrößert gelesen. Bytegleiche bereits archivierte Datei. Die Textextraktion enthält die Bildanzeige nicht. Presseangaben zu rund 9.290, 10.030 und 4.800 m² bleiben gesonderte, hier nicht amtlich einzeln bestätigte Größen. Grundstücksnummern nicht mit Vermarktungspaketen gleichgesetzt.",
-      "action": "Eigene Bewertung: Termin nachführen; konkrete Grundstücksunterlagen, vollständige Vergabekriterien, Preisbestandteile, Rechenzentrumszulässigkeit, Kundenanschlussleistung, Carrier und Brandschutz bleiben offen. Keine Bewerbung, Anmeldung oder Anfrage vorgenommen.",
+      "sourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
+      "additionalSourceUrl": "https://www.denzlingen.de/p/langacker.php",
+      "contextSourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
+      "summary": "Die am 24.12.2026 abgerufene allgemeine Gewerbegrundstücksseite nennt einen Vermarktungsbeginn im Februar 2027. Die am 23.12.2026 visuell geprüfte, heute bytegleich revalidierte Amtsblattanzeige vom 17.12.2026 nennt dagegen Vermarktung ab 01.03.2027. Die Detailseite Langacker bleibt bei Frühjahr 2027 und Informationstermin 17.02.2027, 17:00 Uhr. Unterschiedliche amtliche Zeitangaben ausdrücklich getrennt.",
+      "confidence": "Belegt sind die jeweiligen veröffentlichten Aussagen; nicht abschließend geklärt ist der tatsächlich maßgebliche Verfahrensbeginn. Für die allgemeine Gewerbeseite wurde kein gesondertes Veröffentlichungsdatum bestätigt. Keine heutige Änderung behauptet. Ob verschiedene Verfahrensschritte oder eine überholte Angabe gemeint sind, bleibt offen. Grundstücksgrößen der Regionalmeldung weiterhin nicht amtlich einzeln bestätigt.",
+      "action": "Eigene Bewertung: Vor einer Bewerbung die aktuelle kommunale Verfahrensunterlage beziehungsweise Klarstellung heranziehen. Informationstermin, Bewerbungsöffnung und tatsächliche Grundstücksvergabe unterscheiden; nicht ungeprüft gleichsetzen. Vergabekriterien, Paketzuordnung, Preisbestandteile, Rechenzentrumseignung und Kundenanschlussleistung offen. Keine Anfrage oder Anmeldung vorgenommen.",
       "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche",
       "revisionHistory": [
         {
@@ -15159,6 +15687,158 @@
                         "confidence": "Pressebericht lokal gelesen; Datumsankündigung bislang nicht durch eine eigenständige veröffentlichte kommunale Vergabeunterlage bestätigt. Gemeindeseite und Baupilot sind ein gemeinsamer kommunaler Angebotsweg, keine unabhängigen Bestätigungen. Haushaltsrede vom 08.12.2026 ebenfalls ausgelesen; daraus kein zusätzlicher Nachweis dieses Vermarktungstermins.",
                         "action": "Eigene Bewertung: Priorisierten Denzlinger Bereich weiterverfolgen. Ankündigung und derzeit fehlendes Angebot betreffen unterschiedliche Zeitstände. Preise, Kriterien, konkrete Parzellen, Eignung für Rechenzentren und Netzleistung bleiben offen. Keine Registrierung, Bewerbung oder Kontaktaufnahme vorgenommen.",
                         "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "reason": "Abweichende amtliche Zeitangaben im heutigen Abgleich dokumentiert: allgemeine Gewerbeseite Februar 2027, datierte Amtsblattanzeige 01.03.2027. Ursache und Veröffentlichungszeitpunkt der allgemeinen Seite offen.",
+          "previousRecord": {
+            "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
+            "created": "2026-12-17",
+            "updated": "2026-12-23",
+            "title": "Denzlingen Langacker: amtlicher Vermarktungsstart 01.03.2027 visuell bestätigt",
+            "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
+            "sourceUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
+            "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
+            "contextSourceUrl": "https://www.denzlingen.de/p/langacker.php",
+            "summary": "Die Bildanzeige auf Dateiseite 1 des Amtsblatts vom 17.12.2026 nennt Vermarktung ab 01.03.2027 und eine Informationsveranstaltung am 17. Februar um 17 Uhr im Kultur- und Bürgerhaus. Die aktuelle Gemeindeseite nennt dafür ausdrücklich den 17.02.2027 sowie die bekannten Paketpreise. Der konkrete Vermarktungsstart ist damit amtlich belegt; die frühere Aussage fehlender amtlicher Bestätigung war falsch.",
+            "confidence": "2 Originalseiten am 23.12.2026 visuell geprüft; Bildanzeige zusätzlich vergrößert gelesen. Bytegleiche bereits archivierte Datei. Die Textextraktion enthält die Bildanzeige nicht. Presseangaben zu rund 9.290, 10.030 und 4.800 m² bleiben gesonderte, hier nicht amtlich einzeln bestätigte Größen. Grundstücksnummern nicht mit Vermarktungspaketen gleichgesetzt.",
+            "action": "Eigene Bewertung: Termin nachführen; konkrete Grundstücksunterlagen, vollständige Vergabekriterien, Preisbestandteile, Rechenzentrumszulässigkeit, Kundenanschlussleistung, Carrier und Brandschutz bleiben offen. Keine Bewerbung, Anmeldung oder Anfrage vorgenommen.",
+            "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche",
+            "revisionHistory": [
+              {
+                "date": "2026-12-21",
+                "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
+                  "created": "2026-12-17",
+                  "updated": "2026-12-17",
+                  "title": "Denzlingen Langacker/Weidenacker: Vermarktung ab 02.2027 laut Presse angekündigt",
+                  "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
+                  "sourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+                  "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
+                  "contextSourceUrl": "https://www.baupilot.com/denzlingen",
+                  "summary": "BreisgauLIVE berichtet am 16.12.2026 über eine Bürgermeisterankündigung beim Presse-Jahresabschluss: Vermarktungsgrundlagen für Langacker/Weidenacker sollen am 17.02.2027 vorgestellt werden. Die Gemeindeseite nennt am 17.12.2026 weiterhin keine zu vergebenden Bauplätze; Baupilot zeigt eine Gewerbe-Interessentenliste.",
+                  "confidence": "Pressebericht lokal gelesen; Datumsankündigung bislang nicht durch eine eigenständige veröffentlichte kommunale Vergabeunterlage bestätigt. Gemeindeseite und Baupilot sind ein gemeinsamer kommunaler Angebotsweg, keine unabhängigen Bestätigungen. Haushaltsrede vom 08.12.2026 ebenfalls ausgelesen; daraus kein zusätzlicher Nachweis dieses Vermarktungstermins.",
+                  "action": "Eigene Bewertung: Priorisierten Denzlinger Bereich weiterverfolgen. Ankündigung und derzeit fehlendes Angebot betreffen unterschiedliche Zeitstände. Preise, Kriterien, konkrete Parzellen, Eignung für Rechenzentren und Netzleistung bleiben offen. Keine Registrierung, Bewerbung oder Kontaktaufnahme vorgenommen.",
+                  "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche"
+                }
+              },
+              {
+                "date": "2026-12-22",
+                "reason": "Neue Regionalmeldung als noch amtlich zu bestätigenden Hinweis ergänzt; kommunalen Preis- und Informationsstand getrennt erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
+                  "created": "2026-12-17",
+                  "updated": "2026-12-21",
+                  "title": "Denzlingen Langacker: kommunale Preise und Informationstermin veröffentlicht",
+                  "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
+                  "sourceUrl": "https://www.denzlingen.de/p/langacker.php",
+                  "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
+                  "contextSourceUrl": "https://www.baupilot.com/denzlingen",
+                  "summary": "Gemeindeseite nennt Vermarktung ab Frühjahr 2027 und Informationsveranstaltung am 17.02.2027, 17:00 Uhr, Kultur- und Bürgerhaus, Kleiner Saal. Pakete I und III: 250 EUR/m² Festpreis; Paket II: Mindestpreis 250 EUR/m² mit Gebotsabgabe. Gemeinde erklärt Erschließungsarbeiten im Herbst 2026 abgeschlossen. Keine hier geprüfte Abnahme oder objektspezifische Netzleistungszusage.",
+                  "confidence": "Kommunale Originalseite und 15 verlinkte Dateien lokal gesichert. Satzungsstand 24.06.2025, Gutachten überwiegend älter; heutiger Abruf ist kein heutiger Erlass. Frühere Presseankündigung bleibt als damaliger Stand erhalten.",
+                  "action": "Eigene Bewertung: Preis- und Verfahrenskontext für die Vorauswahl jetzt konkreter. Noch keine vollständigen Vergabebedingungen, konkrete Parzellenzuordnung der Pakete oder Rechenzentrumszulassung bestätigt. Preisbestandteile und etwaige weitere Kosten nicht geklärt. Informationsveranstaltung ist keine gesicherte Zuteilung. Keine Bewerbung, Anmeldung oder Anfrage vorgenommen.",
+                  "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-21",
+                      "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
+                        "created": "2026-12-17",
+                        "updated": "2026-12-17",
+                        "title": "Denzlingen Langacker/Weidenacker: Vermarktung ab 02.2027 laut Presse angekündigt",
+                        "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
+                        "sourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+                        "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
+                        "contextSourceUrl": "https://www.baupilot.com/denzlingen",
+                        "summary": "BreisgauLIVE berichtet am 16.12.2026 über eine Bürgermeisterankündigung beim Presse-Jahresabschluss: Vermarktungsgrundlagen für Langacker/Weidenacker sollen am 17.02.2027 vorgestellt werden. Die Gemeindeseite nennt am 17.12.2026 weiterhin keine zu vergebenden Bauplätze; Baupilot zeigt eine Gewerbe-Interessentenliste.",
+                        "confidence": "Pressebericht lokal gelesen; Datumsankündigung bislang nicht durch eine eigenständige veröffentlichte kommunale Vergabeunterlage bestätigt. Gemeindeseite und Baupilot sind ein gemeinsamer kommunaler Angebotsweg, keine unabhängigen Bestätigungen. Haushaltsrede vom 08.12.2026 ebenfalls ausgelesen; daraus kein zusätzlicher Nachweis dieses Vermarktungstermins.",
+                        "action": "Eigene Bewertung: Priorisierten Denzlinger Bereich weiterverfolgen. Ankündigung und derzeit fehlendes Angebot betreffen unterschiedliche Zeitstände. Preise, Kriterien, konkrete Parzellen, Eignung für Rechenzentren und Netzleistung bleiben offen. Keine Registrierung, Bewerbung oder Kontaktaufnahme vorgenommen.",
+                        "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "date": "2026-12-23",
+                "reason": "Fehlerkorrektur: Visuelle Prüfung der Bildanzeige im Amtsblatt belegt Vermarktungsstart 01.03.2027. Frühere negative Textextraktionsaussage vollständig erhalten.",
+                "previousRecord": {
+                  "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
+                  "created": "2026-12-17",
+                  "updated": "2026-12-22",
+                  "title": "Denzlingen Langacker: kommunale Preise und Informationstermin veröffentlicht",
+                  "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
+                  "sourceUrl": "https://www.denzlingen.de/p/langacker.php",
+                  "additionalSourceUrl": "https://breisgau.live/breisgaunews/denzlingen-vermarktung-von-24-100-quadratmetern-gewerbeflaeche-startet-am-1-maerz-2027/",
+                  "contextSourceUrl": "https://www.baupilot.com/denzlingen",
+                  "summary": "Gemeindeseite nennt Vermarktung ab Frühjahr 2027 und Informationsveranstaltung am 17.02.2027, 17:00 Uhr, Kultur- und Bürgerhaus, Kleiner Saal. Pakete I und III: 250 EUR/m² Festpreis; Paket II: Mindestpreis 250 EUR/m² mit Gebotsabgabe. Gemeinde erklärt Erschließungsarbeiten im Herbst 2026 abgeschlossen. Keine hier geprüfte Abnahme oder objektspezifische Netzleistungszusage. Neuer Pressehinweis vom 21.12.2026: BreisgauLIVE nennt Vermarktungsstart 01.03.2027, rund 24.100 m² und 3 Grundstücke mit rund 9.290, 10.030 und 4.800 m². Die am 22.12.2026 abgerufene kommunale Langacker-Seite nennt weiterhin allgemein Frühjahr 2027; Einzelgrößen und konkreter Starttag wurden dort nicht bestätigt.",
+                  "confidence": "Kommunale Originalseite und 15 verlinkte Dateien lokal gesichert. Satzungsstand 24.06.2025, Gutachten überwiegend älter; heutiger Abruf ist kein heutiger Erlass. Frühere Presseankündigung bleibt als damaliger Stand erhalten. Die neueren Einzelgrößen und der Starttag sind Angaben der Regionalmeldung unter Berufung auf die Gemeinde, keine hier vorliegende parzellenscharfe kommunale Angebotsunterlage. Die 3 genannten gerundeten Größen ergeben rechnerisch 24.120 m² und damit nicht exakt die berichteten rund 24.100 m²; nicht auf exakte freie Quadratmeter umgedeutet. Grundstücksnummern der Meldung nicht mit Vermarktungspaketen I bis III gleichgesetzt.",
+                  "action": "Eigene Bewertung: Preis- und Verfahrenskontext für die Vorauswahl jetzt konkreter. Noch keine vollständigen Vergabebedingungen, konkrete Parzellenzuordnung der Pakete oder Rechenzentrumszulassung bestätigt. Preisbestandteile und etwaige weitere Kosten nicht geklärt. Informationsveranstaltung ist keine gesicherte Zuteilung. Keine Bewerbung, Anmeldung oder Anfrage vorgenommen.",
+                  "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche",
+                  "revisionHistory": [
+                    {
+                      "date": "2026-12-21",
+                      "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
+                        "created": "2026-12-17",
+                        "updated": "2026-12-17",
+                        "title": "Denzlingen Langacker/Weidenacker: Vermarktung ab 02.2027 laut Presse angekündigt",
+                        "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
+                        "sourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+                        "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
+                        "contextSourceUrl": "https://www.baupilot.com/denzlingen",
+                        "summary": "BreisgauLIVE berichtet am 16.12.2026 über eine Bürgermeisterankündigung beim Presse-Jahresabschluss: Vermarktungsgrundlagen für Langacker/Weidenacker sollen am 17.02.2027 vorgestellt werden. Die Gemeindeseite nennt am 17.12.2026 weiterhin keine zu vergebenden Bauplätze; Baupilot zeigt eine Gewerbe-Interessentenliste.",
+                        "confidence": "Pressebericht lokal gelesen; Datumsankündigung bislang nicht durch eine eigenständige veröffentlichte kommunale Vergabeunterlage bestätigt. Gemeindeseite und Baupilot sind ein gemeinsamer kommunaler Angebotsweg, keine unabhängigen Bestätigungen. Haushaltsrede vom 08.12.2026 ebenfalls ausgelesen; daraus kein zusätzlicher Nachweis dieses Vermarktungstermins.",
+                        "action": "Eigene Bewertung: Priorisierten Denzlinger Bereich weiterverfolgen. Ankündigung und derzeit fehlendes Angebot betreffen unterschiedliche Zeitstände. Preise, Kriterien, konkrete Parzellen, Eignung für Rechenzentren und Netzleistung bleiben offen. Keine Registrierung, Bewerbung oder Kontaktaufnahme vorgenommen.",
+                        "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche"
+                      }
+                    },
+                    {
+                      "date": "2026-12-22",
+                      "reason": "Neue Regionalmeldung als noch amtlich zu bestätigenden Hinweis ergänzt; kommunalen Preis- und Informationsstand getrennt erhalten.",
+                      "previousRecord": {
+                        "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
+                        "created": "2026-12-17",
+                        "updated": "2026-12-21",
+                        "title": "Denzlingen Langacker: kommunale Preise und Informationstermin veröffentlicht",
+                        "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
+                        "sourceUrl": "https://www.denzlingen.de/p/langacker.php",
+                        "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
+                        "contextSourceUrl": "https://www.baupilot.com/denzlingen",
+                        "summary": "Gemeindeseite nennt Vermarktung ab Frühjahr 2027 und Informationsveranstaltung am 17.02.2027, 17:00 Uhr, Kultur- und Bürgerhaus, Kleiner Saal. Pakete I und III: 250 EUR/m² Festpreis; Paket II: Mindestpreis 250 EUR/m² mit Gebotsabgabe. Gemeinde erklärt Erschließungsarbeiten im Herbst 2026 abgeschlossen. Keine hier geprüfte Abnahme oder objektspezifische Netzleistungszusage.",
+                        "confidence": "Kommunale Originalseite und 15 verlinkte Dateien lokal gesichert. Satzungsstand 24.06.2025, Gutachten überwiegend älter; heutiger Abruf ist kein heutiger Erlass. Frühere Presseankündigung bleibt als damaliger Stand erhalten.",
+                        "action": "Eigene Bewertung: Preis- und Verfahrenskontext für die Vorauswahl jetzt konkreter. Noch keine vollständigen Vergabebedingungen, konkrete Parzellenzuordnung der Pakete oder Rechenzentrumszulassung bestätigt. Preisbestandteile und etwaige weitere Kosten nicht geklärt. Informationsveranstaltung ist keine gesicherte Zuteilung. Keine Bewerbung, Anmeldung oder Anfrage vorgenommen.",
+                        "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche",
+                        "revisionHistory": [
+                          {
+                            "date": "2026-12-21",
+                            "reason": "Neu abgerufene kommunale Vermarktungsseite mit Preisen und Originalplanpaket nachgeführt; früheren Prüfstand erhalten.",
+                            "previousRecord": {
+                              "id": "id-2026-12-17-denzlingen-langacker-vermarktung",
+                              "created": "2026-12-17",
+                              "updated": "2026-12-17",
+                              "title": "Denzlingen Langacker/Weidenacker: Vermarktung ab 02.2027 laut Presse angekündigt",
+                              "topic": "Standortsuche / Gewerbevergabe / Quellenstatus",
+                              "sourceUrl": "https://breisgau.live/breisgaunews/denzlingen-startet-vermarktung-vom-gewerbegebiet-im-februar/",
+                              "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke",
+                              "contextSourceUrl": "https://www.baupilot.com/denzlingen",
+                              "summary": "BreisgauLIVE berichtet am 16.12.2026 über eine Bürgermeisterankündigung beim Presse-Jahresabschluss: Vermarktungsgrundlagen für Langacker/Weidenacker sollen am 17.02.2027 vorgestellt werden. Die Gemeindeseite nennt am 17.12.2026 weiterhin keine zu vergebenden Bauplätze; Baupilot zeigt eine Gewerbe-Interessentenliste.",
+                              "confidence": "Pressebericht lokal gelesen; Datumsankündigung bislang nicht durch eine eigenständige veröffentlichte kommunale Vergabeunterlage bestätigt. Gemeindeseite und Baupilot sind ein gemeinsamer kommunaler Angebotsweg, keine unabhängigen Bestätigungen. Haushaltsrede vom 08.12.2026 ebenfalls ausgelesen; daraus kein zusätzlicher Nachweis dieses Vermarktungstermins.",
+                              "action": "Eigene Bewertung: Priorisierten Denzlinger Bereich weiterverfolgen. Ankündigung und derzeit fehlendes Angebot betreffen unterschiedliche Zeitstände. Preise, Kriterien, konkrete Parzellen, Eignung für Rechenzentren und Netzleistung bleiben offen. Keine Registrierung, Bewerbung oder Kontaktaufnahme vorgenommen.",
+                              "tags": "Denzlingen, Langacker, Weidenacker, Vermarktung angekündigt, keine gesicherte freie Fläche"
+                            }
+                          }
+                        ]
                       }
                     }
                   ]
@@ -16108,7 +16788,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-23",
+    "lastRun": "2026-12-24",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -16136,8 +16816,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-23",
-    "lastResearchSummary": "52 kommunale Teilprüfungen; Bildanzeige im Amtsblatt bestätigt Langacker-Vermarktungsstart 01.03.2027. Frühere fehlende Bestätigung korrigiert, 1 Dokumentauswertung ergänzt. Keine gesicherte freie Rechenzentrumsfläche.",
+    "lastResearchRun": "2026-12-24",
+    "lastResearchSummary": "52 kommunale Teilprüfungen; abweichende amtliche Langacker-Terminangaben Februar 2027 und 01.03.2027 dokumentiert. Keine neuen gesicherten freien Rechenzentrumsflächen.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."
