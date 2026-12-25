@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-24",
-  "total": 287,
+  "checkedAt": "2026-12-25",
+  "total": 289,
   "localAvailable": 70,
-  "publicAvailable": 284,
-  "publicBlocked": 3,
+  "publicAvailable": 285,
+  "publicBlocked": 4,
   "publicUnavailable": 0,
   "items": [
     {
@@ -2824,7 +2824,7 @@
       "ok": true,
       "blocked": false,
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
       "contentType": "application/pdf",
       "error": ""
     },
@@ -3710,7 +3710,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x28726d39cd0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x25477e5d730>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3727,7 +3727,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x28726d38440>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x25477e5e840>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3744,7 +3744,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x28726d3b560>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x25477e5f230>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Überregional / Brandenburg; methodischer Kontext",
@@ -4300,12 +4300,12 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
-      "finalUrl": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
-      "contentType": "application/pdf",
-      "error": ""
+      "ok": false,
+      "blocked": true,
+      "status": null,
+      "finalUrl": "",
+      "contentType": "",
+      "error": "HTTPSConnectionPool(host='www.bundesrat.de', port=443): Read timed out. (read timeout=30)"
     },
     {
       "municipality": "Freiburg im Breisgau",
@@ -4883,6 +4883,40 @@
       "status": 200,
       "finalUrl": "https://www.denzlingen.de/de/amtsblatt/?file=625&id=636",
       "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Karlsruhe / Deutschland",
+      "documentTitle": "EnBW Rechenzentrum Colocation: Bekanntmachung 897751-2026 vom 23.12.2026",
+      "documentType": "Öffentliche Ausschreibungsbekanntmachung",
+      "pages": "6",
+      "publicUrl": "https://ted.europa.eu/de/notice/897751-2026/pdf",
+      "currentSourceUrl": "https://ted.europa.eu/de/notice/897751-2026/pdf",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://ted.europa.eu/de/notice/897751-2026/pdf",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Karlsruhe / Deutschland",
+      "documentTitle": "EnBW Colocation: Eignungsfragebogen zum Teilnahmewettbewerb",
+      "documentType": "Öffentliche Vergabeunterlage / Eignungsanforderungen",
+      "pages": "18",
+      "publicUrl": "https://www.tender24.de/NetServer/SelectionCriteria/54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "currentSourceUrl": "https://www.tender24.de/NetServer/SelectionCriteria/54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.tender24.de/NetServer/SelectionCriteria/54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "contentType": "application/pdf;charset=UTF-8",
       "error": ""
     }
   ]

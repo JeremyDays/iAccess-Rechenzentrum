@@ -1,7 +1,7 @@
 {
-  "checked": 1807,
-  "ok": 1774,
-  "blocked": 33,
+  "checked": 1810,
+  "ok": 1772,
+  "blocked": 38,
   "broken": 0,
   "results": [
     {
@@ -26,7 +26,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x15ba8c01c70>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x20c55699b80>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
     },
     {
       "collection": "drawings",
@@ -36,6 +36,18 @@
       "url": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
       "status": 403,
       "finalUrl": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 429,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": false,
       "blocked": true,
       "error": ""
@@ -149,6 +161,42 @@
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.grosselfingen.de', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.grosselfingen.de', port=443): Read timed out. (read timeout=25)"
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.grosselfingen.de', port=443): Read timed out. (read timeout=25)"
+    },
+    {
       "collection": "pdfExtracts",
       "index": 218,
       "field": "sourceUrl",
@@ -158,7 +206,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x15ba8af9ac0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20c556982c0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -170,7 +218,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x15ba8afa7b0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20c5581fe30>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -182,7 +230,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x15ba8afa060>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20c5581ef30>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -194,7 +242,19 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x15ba8af9160>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20c55699700>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+    },
+    {
+      "collection": "requirements",
+      "index": 9,
+      "field": "contextSourceUrl",
+      "title": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
+      "url": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.bundesrat.de', port=443): Read timed out. (read timeout=45)"
     },
     {
       "collection": "sites",
@@ -7148,10 +7208,10 @@
       "collection": "findings",
       "index": 183,
       "field": "sourceUrl",
-      "title": "Deckenpfronn: kein gemeindeeigenes Gewerbegrundstück angeboten",
-      "url": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/gewerbebauplaetze",
+      "title": "Deckenpfronn: historischer Angebotsstand 18.10.2026, aktuelle Verfügbarkeit offen",
+      "url": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/wirtschaftsstandort",
       "status": 200,
-      "finalUrl": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/gewerbebauplaetze",
+      "finalUrl": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/wirtschaftsstandort",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -7272,18 +7332,6 @@
       "url": "https://www.ew-netze.de/neue-regeln-fuer-grosse-netzanschluesse-und-leistungserhoehungen",
       "status": 200,
       "finalUrl": "https://www.ew-netze.de/neue-regeln-fuer-grosse-netzanschluesse-und-leistungserhoehungen",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 167,
-      "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 200,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -15705,45 +15753,9 @@
       "index": 115,
       "field": "sourceUrl",
       "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf",
-      "status": 200,
-      "finalUrl": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf",
-      "status": 200,
-      "finalUrl": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
       "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1457661389/24532989/BP-N%C3%B6rdlicher%20Ortseingang-%C3%B6ff%20Bekanntmachung-Satzung.pdf",
       "status": 200,
       "finalUrl": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1457661389/24532989/BP-N%C3%B6rdlicher%20Ortseingang-%C3%B6ff%20Bekanntmachung-Satzung.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf",
-      "status": 200,
-      "finalUrl": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -18558,6 +18570,42 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 288,
+      "field": "sourceUrl",
+      "title": "EnBW Colocation: Eignungsfragebogen zum Teilnahmewettbewerb",
+      "url": "https://www.tender24.de/NetServer/SelectionCriteria/54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "status": 200,
+      "finalUrl": "https://www.tender24.de/NetServer/SelectionCriteria/54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 287,
+      "field": "sourceUrl",
+      "title": "EnBW Rechenzentrum Colocation: Bekanntmachung 897751-2026 vom 23.12.2026",
+      "url": "https://ted.europa.eu/de/notice/897751-2026/pdf",
+      "status": 200,
+      "finalUrl": "https://ted.europa.eu/de/notice/897751-2026/pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 287,
+      "field": "sourcePageUrl",
+      "title": "EnBW Rechenzentrum Colocation: Bekanntmachung 897751-2026 vom 23.12.2026",
+      "url": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "status": 200,
+      "finalUrl": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 135,
       "field": "sourceUrl",
       "title": "Endingen: Radacker I, zweite Änderung und Erweiterung, Begründung 04.02.2026",
@@ -20448,18 +20496,6 @@
       "url": "https://www.denzlingen.de/eip/pages/bebauungsplaene-im-verfahren.php",
       "status": 200,
       "finalUrl": "https://www.denzlingen.de/p/bebauungsplaene-im-verfahren",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "requirements",
-      "index": 9,
-      "field": "contextSourceUrl",
-      "title": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
-      "url": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
-      "status": 200,
-      "finalUrl": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
       "ok": true,
       "blocked": false,
       "error": ""

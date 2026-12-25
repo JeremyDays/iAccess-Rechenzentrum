@@ -8500,6 +8500,40 @@
         }
       ],
       "additionalSourceUrl": "https://www.denzlingen.de/p/gewerbegrundstuecke"
+    },
+    {
+      "id": "id-2026-12-25-pdf-01",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "municipality": "Karlsruhe / Deutschland",
+      "documentTitle": "EnBW Rechenzentrum Colocation: Bekanntmachung 897751-2026 vom 23.12.2026",
+      "documentType": "Öffentliche Ausschreibungsbekanntmachung",
+      "pages": "6",
+      "keyFacts": "EnBW-2026-0114: Bereitstellung und Betrieb einer Colocation-Umgebung für kritische Systeme. Teilnahmeanträge bis 20.01.2027, 15:00 Uhr (UTC+01:00). Geschätzte Laufzeit 01.05.2027 bis 30.04.2037, maximal 2 Verlängerungen.",
+      "technicalFacts": "Zielverfügbarkeit laut Auftraggeber 99,9 % pro Jahr. Leistungsumfang umfasst Flächen, Racks, Strom, Kühlung, Verbindungen und Betriebsdienste. Nennung von Gesetzen und Normen dokumentiert Auftraggeberanforderungen, keine eigene Rechtsstandprüfung. Karlsruhe ist der angegebene Erfüllungsort; daraus kein angebotenes Rechenzentrumsgrundstück abgeleitet.",
+      "planningFacts": "Neue öffentliche Originalquelle lokal unverändert gespeichert. Vollständiger maschineller Textauszug; ausgewählte Seiten der Bekanntmachung (1, 3, 4) visuell geprüft, keine vollständige Sichtprüfung aller Unterlagen. Keine gesicherte freie Fläche oder Anschlussleistung belegt.",
+      "sourceUrl": "https://ted.europa.eu/de/notice/897751-2026/pdf",
+      "sourcePageUrl": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/ted.europa.eu/a2e242f539072ec1.pdf",
+      "tags": "EnBW, Colocation, Ausschreibung, Betreiberanforderungen, Frist 20.01.2027"
+    },
+    {
+      "id": "id-2026-12-25-pdf-02",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "municipality": "Karlsruhe / Deutschland",
+      "documentTitle": "EnBW Colocation: Eignungsfragebogen zum Teilnahmewettbewerb",
+      "documentType": "Öffentliche Vergabeunterlage / Eignungsanforderungen",
+      "pages": "18",
+      "keyFacts": "18 Seiten maschinell ausgelesen. Gefordert werden unter anderem vergleichbare Referenz mit eigener Betreiberverantwortung sowie dokumentierte Betriebs-, Notfall- und Lieferantenprozesse. Referenzprojektabschluss nicht vor 01.01.2025.",
+      "technicalFacts": "Reine Vermittlung, Maklertätigkeit oder Unterauftrag ohne wesentliche eigene Betreiberverantwortung genügt nach dem Fragebogen nicht. Teilnahmefähigkeit von iAccess nicht geprüft. Keine Registrierung, Teilnahmeerklärung oder Kontaktaufnahme.",
+      "planningFacts": "Neue öffentliche Originalquelle lokal unverändert gespeichert. Vollständiger maschineller Textauszug; ausgewählte Seiten der Bekanntmachung (1, 3, 4) visuell geprüft, keine vollständige Sichtprüfung aller Unterlagen. Keine gesicherte freie Fläche oder Anschlussleistung belegt.",
+      "sourceUrl": "https://www.tender24.de/NetServer/SelectionCriteria/54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "sourcePageUrl": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "localFile": "",
+      "localArchiveFile": "assets/source-archive/www.tender24.de/0c7b63b72eef2f37.pdf",
+      "tags": "EnBW, Colocation, Ausschreibung, Betreiberanforderungen, Frist 20.01.2027"
     }
   ],
   "media": [
@@ -13986,14 +14020,33 @@
     {
       "id": "id-2026-10-18-deckenpfronn-angebot",
       "created": "2026-10-18",
-      "updated": "2026-10-18",
-      "title": "Deckenpfronn: kein gemeindeeigenes Gewerbegrundstück angeboten",
+      "updated": "2026-12-25",
+      "title": "Deckenpfronn: historischer Angebotsstand 18.10.2026, aktuelle Verfügbarkeit offen",
       "topic": "Kommunale Flächensuche / Quellenprüfung",
-      "summary": "Die am 18.10.2026 abgerufene Gemeindeseite bietet derzeit keine gemeindeeigenen Gewerbebauplätze zum Kauf an. Eine Erweiterung wird beschrieben, bevorzugt für örtliche Gewerbetreibende. Aktualisierungsdatum der Aussage nicht ausgewiesen. Private Angebote und die technische Eignung sind damit nicht abschließend geprüft.",
-      "sourceUrl": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/gewerbebauplaetze",
-      "confidence": "Quellenstand und Einschränkungen ausdrücklich benannt",
-      "action": "Veröffentlichte Angebote weiter beobachten; keine Aussage über sämtliche privaten Flächen ableiten.",
-      "tags": "Recherche 2026-10-18, keine bestätigte freie Fläche"
+      "summary": "Die am 18.10.2026 abgerufene Gemeindeseite bietet derzeit keine gemeindeeigenen Gewerbebauplätze zum Kauf an. Eine Erweiterung wird beschrieben, bevorzugt für örtliche Gewerbetreibende. Aktualisierungsdatum der Aussage nicht ausgewiesen. Private Angebote und die technische Eignung sind damit nicht abschließend geprüft. Aktualisierung 25.12.2026: Die historische Angebotsseite ist nicht mehr erreichbar. Die heutige allgemeine Wirtschaftsseite bestätigt die damalige Verfügbarkeitsaussage nicht erneut. Aktueller Angebotsstand bleibt offen.",
+      "sourceUrl": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/wirtschaftsstandort",
+      "confidence": "Historische Aussage vom 18.10.2026. Alter Direktlink am 25.12.2026 mit HTTP 404 ausgefallen; aktuelle kommunale Wirtschaftsseite als Kontext gelesen, kein gleichwertiger aktueller Angebotsnachweis.",
+      "action": "Aktuelle konkrete kommunale oder private Angebote abwarten beziehungsweise objektspezifisch prüfen. Historische Aussage nicht als heutige vollständige Negativauskunft verwenden.",
+      "tags": "Recherche 2026-10-18, keine bestätigte freie Fläche",
+      "revisionHistory": [
+        {
+          "date": "2026-12-25",
+          "reason": "Bisheriger Angebotsseitenverweis liefert HTTP 404. Historischen Befund erhalten und aktuellen kommunalen Wirtschaftsstandort als Kontext verlinkt; historische Angebotsaussage heute nicht erneut bestätigt.",
+          "previousRecord": {
+            "id": "id-2026-10-18-deckenpfronn-angebot",
+            "created": "2026-10-18",
+            "updated": "2026-10-18",
+            "title": "Deckenpfronn: kein gemeindeeigenes Gewerbegrundstück angeboten",
+            "topic": "Kommunale Flächensuche / Quellenprüfung",
+            "summary": "Die am 18.10.2026 abgerufene Gemeindeseite bietet derzeit keine gemeindeeigenen Gewerbebauplätze zum Kauf an. Eine Erweiterung wird beschrieben, bevorzugt für örtliche Gewerbetreibende. Aktualisierungsdatum der Aussage nicht ausgewiesen. Private Angebote und die technische Eignung sind damit nicht abschließend geprüft.",
+            "sourceUrl": "https://www.deckenpfronn.de/unsere-gemeinde/wirtschaft-gewerbe/gewerbebauplaetze",
+            "confidence": "Quellenstand und Einschränkungen ausdrücklich benannt",
+            "action": "Veröffentlichte Angebote weiter beobachten; keine Aussage über sämtliche privaten Flächen ableiten.",
+            "tags": "Recherche 2026-10-18, keine bestätigte freie Fläche"
+          }
+        }
+      ],
+      "localArchiveFile": "assets/source-archive/www.deckenpfronn.de/b7526bcd4f3b155b.html"
     },
     {
       "id": "id-2026-10-18-ehningen-quanten",
@@ -15888,6 +15941,20 @@
       "confidence": "Vorlage, 8 Anlagen und tatsächliche Ergebnisunterlage mit zusammen 35 Seiten lokal gesichert und maschinell ausgelesen; ausgewählte Aussagen visuell geprüft. Projektwebsite ergänzend gelesen. Prozentangaben sind zeitbezogene Anbieterangaben, keine eigenständig geprüfte Liste verfügbarer Parzellen. Keine vollständige Karten-, Baugrund- oder Anschlussprüfung.",
       "action": "Eigene Bewertung: Regionaler Infrastruktur- und Flächenkonkurrenzkontext; erst bei konkret angebotenem Grundstück vertiefen. Keine freien Quadratmeter aus verbleibenden Prozenten berechnen. Geplante Umspannwerksfläche ist keine Angabe freier elektrischer Leistung. Störfallnachbarschaft, Artenschutz, Erschließung, Carrier und Bauzulässigkeit objektspezifisch prüfen. Keine Registrierung, Anfrage oder Kontaktaufnahme.",
       "tags": "Freiburg, Cerdia, Areal Nord, Vermarktung, Infrastruktur, Kenntnisnahme, Verfügbarkeit offen"
+    },
+    {
+      "id": "id-2026-12-25-enbw-colocation",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "title": "EnBW sucht Colocation-Betreiber: Teilnahmefrist 20.01.2027, Eignung offen",
+      "topic": "Marktnachfrage / Colocation / Betreiberanforderungen",
+      "sourceUrl": "https://ted.europa.eu/de/notice/897751-2026/pdf",
+      "additionalSourceUrl": "https://www.tender24.de/NetServer/SelectionCriteria/54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "contextSourceUrl": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a299263556-49fc1ca4cd325bdb",
+      "summary": "Öffentliche Bekanntmachung 897751-2026 vom 23.12.2026, Verfahren EnBW-2026-0114: EnBW sucht Bereitstellung und Betrieb einer Colocation-Umgebung. Frist für Teilnahmeanträge 20.01.2027 um 15:00 Uhr (UTC+01:00); geschätzte Laufzeit 01.05.2027 bis 30.04.2037. Zielverfügbarkeit 99,9 % pro Jahr laut Auftraggeber. Öffentlicher Fragebogen verlangt vergleichbare Referenz mit wesentlicher eigener Betreiberverantwortung.",
+      "confidence": "Bekanntmachung (6 Seiten) und Eignungsfragebogen (18 Seiten) vollständig maschinell ausgelesen; Bekanntmachungsseiten 1, 3, 4 visuell geprüft. 12 öffentlich abrufbare Verfahrensdateien einschließlich 2 Archivpaketen lokal gesichert; enthaltene Dokumente separat unverändert gespeichert und maschinell erschlossen. Keine vollständige rechtliche oder fachtechnische Angebotsprüfung.",
+      "action": "Eigene Bewertung: Konkreter Nachfragebeleg und Anforderungskontext für die Betreiber-/Partnerstrategie. Kein Flächenangebot. Vor einer geschäftlichen Verfolgung Betreiberreferenz, Zertifizierungen, Kapazität und Erfüllbarkeit anhand vollständiger aktueller Unterlagen prüfen. Eignung von iAccess offen; keine Teilnahme, Anmeldung, Anfrage oder Zusage vorgenommen.",
+      "tags": "EnBW, Karlsruhe, Colocation, Markt, Ausschreibung, Eignung offen"
     }
   ],
   "gridChecks": [
@@ -16788,7 +16855,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-24",
+    "lastRun": "2026-12-25",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -16816,8 +16883,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-24",
-    "lastResearchSummary": "52 kommunale Teilprüfungen; abweichende amtliche Langacker-Terminangaben Februar 2027 und 01.03.2027 dokumentiert. Keine neuen gesicherten freien Rechenzentrumsflächen.",
+    "lastResearchRun": "2026-12-25",
+    "lastResearchSummary": "52 kommunale Teilprüfungen; neue EnBW-Colocation-Ausschreibung mit Teilnahmefrist 20.01.2027 anhand öffentlicher Originalunterlagen belegt. Keine neue gesicherte freie Rechenzentrumsfläche.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."
