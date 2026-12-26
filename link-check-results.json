@@ -1,7 +1,7 @@
 {
-  "checked": 1810,
-  "ok": 1772,
-  "blocked": 38,
+  "checked": 1828,
+  "ok": 1795,
+  "blocked": 33,
   "broken": 0,
   "results": [
     {
@@ -26,7 +26,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x20c55699b80>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x1fa1fd4b680>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
     },
     {
       "collection": "drawings",
@@ -36,18 +36,6 @@
       "url": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
       "status": 403,
       "finalUrl": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
-      "ok": false,
-      "blocked": true,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 167,
-      "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 429,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": false,
       "blocked": true,
       "error": ""
@@ -149,54 +137,6 @@
       "error": "HTTPSConnectionPool(host='www.hagnau.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
     },
     {
-      "collection": "findings",
-      "index": 30,
-      "field": "source",
-      "title": "Siemens Energy: Akzeptanz- und Energiepfad werden zum Genehmigungsrisiko",
-      "url": "https://www.welt.de/article6a2bb25a6bb5c7fe2e1c2e7d",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.grosselfingen.de', port=443): Read timed out. (read timeout=25)"
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.grosselfingen.de', port=443): Read timed out. (read timeout=25)"
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.grosselfingen.de', port=443): Read timed out. (read timeout=25)"
-    },
-    {
       "collection": "pdfExtracts",
       "index": 218,
       "field": "sourceUrl",
@@ -206,7 +146,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20c556982c0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1fa200384d0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -218,7 +158,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20c5581fe30>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1fa2002b1d0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -230,7 +170,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20c5581ef30>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1fa200197c0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -242,7 +182,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20c55699700>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1fa1fdb4500>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "requirements",
@@ -7338,6 +7278,18 @@
     },
     {
       "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 200,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
       "index": 69,
       "field": "sourceUrl",
       "title": "EU-Entwurf zu RZ-Oekostrom: strengere zeit- und zonengleiche Anrechnung offenbar abgeschwaecht",
@@ -14166,6 +14118,18 @@
     },
     {
       "collection": "findings",
+      "index": 30,
+      "field": "source",
+      "title": "Siemens Energy: Akzeptanz- und Energiepfad werden zum Genehmigungsrisiko",
+      "url": "https://www.welt.de/article6a2bb25a6bb5c7fe2e1c2e7d",
+      "status": 200,
+      "finalUrl": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6a2bb25a6bb5c7fe2e1c2e7d/siemens-energy-chef-warnt-vor-rueckstand-bei-rechenzentren.html",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
       "index": 135,
       "field": "sourceUrl",
       "title": "Sigmaringen-Abschlussblock: 14 Gemeinden geprueft",
@@ -15753,9 +15717,45 @@
       "index": 115,
       "field": "sourceUrl",
       "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf",
+      "status": 200,
+      "finalUrl": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1043260995/24532988/2022-12-14_BP-Gesamtdokument-Satzung-N%C3%B6rdlicher%20Ortseingang-5.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf",
+      "status": 200,
+      "finalUrl": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E-1637725813/24533057/211203-%C3%B6ff-Bekanntmachung-Auslegung-N%C3%B6rdlicher%20Ortseingang.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
       "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1457661389/24532989/BP-N%C3%B6rdlicher%20Ortseingang-%C3%B6ff%20Bekanntmachung-Satzung.pdf",
       "status": 200,
       "finalUrl": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1457661389/24532989/BP-N%C3%B6rdlicher%20Ortseingang-%C3%B6ff%20Bekanntmachung-Satzung.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf",
+      "status": 200,
+      "finalUrl": "https://www.grosselfingen.de/site/Grosselfingen-2025/get/params_E1835548902/24540944/Infomarkt_A1_Plakat%2014%20UHL%20841x1189%20PRINT-kombiniert.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -19278,6 +19278,198 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 304,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Abwägung frühzeitige Beteiligung – 02.10.2026",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/16_HDM_WA_Abwaegung_fruehz_Beteil-1.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/16_HDM_WA_Abwaegung_fruehz_Beteil-1.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 298,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Altlastenbericht – Fortschreibung 31.08.2026",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/10_altlasten_B_plan_fortschreibung_mit_anhaengen.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/10_altlasten_B_plan_fortschreibung_mit_anhaengen.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 291,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Begründung mit Umweltbericht",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/03_WA_HDM_Begruendung_mit_UB.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/03_WA_HDM_Begruendung_mit_UB.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 297,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Energiekonzept – 15.07.2026",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/09_Energiekonzept-BPlan_HDM_Digital_campus.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/09_Energiekonzept-BPlan_HDM_Digital_campus.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 302,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Entwässerung und Regenwassernutzung",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/14__Entwaesserungsgutachten_und_RW-Nutzungskonzept_260715_mit_Anlagen.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/14__Entwaesserungsgutachten_und_RW-Nutzungskonzept_260715_mit_Anlagen.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 299,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Ganzheitliches Verkehrskonzept – Rahmenplan 2021",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/11_Verkehrskonzept_Rahmenplan_HDM-Digital_Campus.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/11_Verkehrskonzept_Rahmenplan_HDM-Digital_Campus.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 296,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Klimagutachten",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/08_Oekoplana_Klimagutachten_HDM.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/08_Oekoplana_Klimagutachten_HDM.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 293,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Landschaftsschutzgebiets-Bewertung",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/05_BLP_HDM_VGP_LSG_Bewertung_Ef_2026_07_15.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/05_BLP_HDM_VGP_LSG_Bewertung_Ef_2026_07_15.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 294,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Natura-2000-Vorprüfung",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/06_BLP_HDM_VGP_Natura_2000_Ef_2026_07_15-1.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/06_BLP_HDM_VGP_Natura_2000_Ef_2026_07_15-1.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 289,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Planzeichnung – Entwurf",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/01_BP_WA_Planzeichnung_Entwurf.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/01_BP_WA_Planzeichnung_Entwurf.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 303,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Rahmenplan Gesamtareal – 27.05.2021",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/15_210527_Rahmenplan_2021_1_Gesamt.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/15_210527_Rahmenplan_2021_1_Gesamt.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 301,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Schalltechnische Untersuchung – 15.07.2026",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/13_Schallgutachten_BPlan_Digital_Campus_komplett.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/13_Schallgutachten_BPlan_Digital_Campus_komplett.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 295,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Spezielle artenschutzrechtliche Prüfung",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/07_BLP_HDM_VGP_saP_Ef_2026_07_15-1.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/07_BLP_HDM_VGP_saP_Ef_2026_07_15-1.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 290,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Textliche Festsetzungen – Entwurf 02.10.2026",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/02_WA_HDM_Textliche_Fests_korr.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/02_WA_HDM_Textliche_Fests_korr.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 292,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Vegetationskundliche und faunistische Bestandserfassungen",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/04_BLP_HDM_VGP_Ergebnisbericht_Ef_2024_mit_Anlagen_red-3.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/04_BLP_HDM_VGP_Ergebnisbericht_Ef_2024_mit_Anlagen_red-3.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 300,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus: Verkehrsuntersuchung",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/12_VerkehrsgutachtenKL_Walldorf_HDM_digital_Campus_2026-08-19.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Planoffenlagen/HDM_Digital_Campus/12_VerkehrsgutachtenKL_Walldorf_HDM_digital_Campus_2026-08-19.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 186,
       "field": "sourceUrl",
       "title": "HOCHTIEF YEXIO – Betriebsaufnahme 06.11.2026",
@@ -20111,7 +20303,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -21612,6 +21804,30 @@
       "url": "https://rzzr.de/",
       "status": 200,
       "finalUrl": "https://rzzr.de/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 41,
+      "field": "contextSourceUrl",
+      "title": "HDM – Digital Campus",
+      "url": "https://www.walldorf.de/oeffentliche-bekanntmachungen",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/oeffentliche-bekanntmachungen",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 41,
+      "field": "sourceUrl",
+      "title": "HDM – Digital Campus",
+      "url": "https://www.walldorf.de/rathaus/buergerservice/informationen-planen-und-bauen/planoffenlagen",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/rathaus/buergerservice/informationen-planen-und-bauen/planoffenlagen",
       "ok": true,
       "blocked": false,
       "error": ""

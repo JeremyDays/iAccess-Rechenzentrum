@@ -1,0 +1,64 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 26.12.2026
+Auslöser: 26.12.2026, 07:27:55 Europe/Berlin; Recherchebeginn nach 07:30 Uhr im bestehenden Lauf.
+
+Ergebnis und Änderungen
+53 kommunale Teilprüfungen. Neu erschlossen: laufende Offenlage „HDM – Digital Campus“ in Walldorf, 16 Originaldateien mit 1425 Seiten. 16 neue Dokumentauswertungen, 1 neuer Befund und 1 neuer Bauleitplaneintrag. Keine neue gesicherte freie Rechenzentrumsfläche und keine bestätigte Rechenzentrumszulassung. Alle bisherigen Datenbankeinträge unverändert erhalten.
+
+Walldorf – Planungsgebiet und Verfügbarkeit trennen
+Belegt durch die amtliche Bekanntmachung: Entwurfsbilligung laut Stadt am 08.12.2026, öffentliche Auslegung vom 14.12.2026 bis einschließlich 27.01.2027. Ziel sind gewerbliche Drittnutzungen auf freiwerdenden Teilflächen des Geländes der Heidelberger Druckmaschinen AG sowie die Verbesserung der verkehrlichen Erschließung. Der Walldorfer Ratsaktenabruf wurde mit HTTP 403 abgewiesen; kein unabhängig eingesehenes Beschlussprotokoll behauptet.
+Aktueller Entwurf: etwa 3,0 ha Walldorfer und 37,6 ha Wieslocher Planungsgebiet, insgesamt etwa 40,6 ha. Gegenstand der Walldorfer Offenlage ist nur der Walldorfer Gemarkungsteil. Wiesloch führt ein gesondertes Verfahren; dieses heute nicht vollständig zusätzlich geprüft. Die 3,6 ha in der Abwägungstabelle Seite 18 stammen aus einer historischen Stellungnahme vom 18.01.2022 und wurden nicht als aktueller Flächenstand übernommen.
+Diese Gebietsgrößen sind keine freien Grundstücksangebote. Ein Planentwurf ist keine in Kraft getretene Satzung. „Digital Campus“ und die allgemeine Erwähnung von Rechenzentren als Abwärmequelle im Energiekonzept belegen kein konkretes Rechenzentrumsprojekt.
+Eigene Bewertung: Planungs- und Reservekontext für gewerbliche Nachnutzung; erst bei konkretem Flächenangebot vertiefen. Eigentümerbereitschaft, verfügbare Parzelle, Bauzulässigkeit für Rechenzentren, elektrische Kundenleistung, Carrier, Kühlung, Wasser, Brandschutz und gesicherte Wärmeabnahme bleiben offen. Keine Anfrage, Registrierung oder Stellungnahme abgegeben.
+Amtliche Bekanntmachung: https://www.walldorf.de/oeffentliche-bekanntmachungen
+Planunterlagen: https://www.walldorf.de/rathaus/buergerservice/informationen-planen-und-bauen/planoffenlagen
+Kommunale Angebotsübersicht: https://www.walldorf.de/tatkraeftig/standort/gewerbeflaechen-und-immobilien
+
+Standortbeschränkungen aus den Originalen
+Textliche Festsetzungen, Entwurf 02.10.2026, Dateiseite 27: Wasserschutzgebiet Nr. 226.021 „Brunnen Wiesloch“, Zone III B. Dateiseite 29: Für die markierte Altlastenverdachtsfläche im GE 3 auf Walldorfer Gemarkung werden weitere Untersuchungen vor Baumaßnahmen genannt. Grau gesetzte Passagen betreffen teilweise Wiesloch; diese nicht ungeprüft auf Walldorf übertragen.
+Altlastenbericht, Fortschreibung bis 31.08.2026, Zusammenfassung Dateiseite 3: teilflächenbezogene Verdachtsflächen und eingeschränkte Bodenverwertbarkeit. Kein pauschaler Nachweis vollständiger Altlastenfreiheit. PFAS-Verdachtsfläche und Bereich ehemalige Halle 45 nicht ohne Kartenabgleich gleichgesetzt. Keine eigene fachliche Altlastenbewertung.
+Energiekonzept 15.07.2026, Dateiseite 22: In näherer Umgebung wurden keine ungenutzten gewerblichen/industriellen Abwärmepotenziale identifiziert. Das ist eine Aussage über Wärmequellen, kein Beleg fehlender Wärmesenken und kein Abnahmevertrag. Eine künftig entstehende Abwärmenutzung müsste gesondert untersucht werden.
+Schallgutachten 15.07.2026, Dateiseite 23: Kontingentierung und Verkehrslärmeinwirkungen im Planungsraum untersucht. Daraus keine objektspezifische Genehmigung für nächtliche Rechenzentrumskühlung oder Notstrombetrieb abgeleitet. Entwässerung und Regenwassernutzung sind ebenfalls dokumentiert; kein Nachweis gesicherter Kühl- oder Löschwassermengen für ein Rechenzentrum.
+
+Neue Dokumente und Prüftiefe
+16 Originaldateien: Planzeichnung, Textfestsetzungen, Begründung mit Umweltbericht, Bestandserfassungen, Landschaftsschutz-Bewertung, Natura-2000-Vorprüfung, Artenschutz, Klima, Energie, Altlasten, Verkehrskonzept, Verkehrsuntersuchung, Schall, Entwässerung/Regenwassernutzung, Rahmenplan und Abwägung. Stände reichen von 2021 bis 2026; Originale unverändert erhalten, eigene Bewertung getrennt.
+1425 Dateiseiten archiviert und maschinelle Textauszüge erschlossen. 34 Seiten enthalten weniger als 40 extrahierbare Zeichen, darunter mögliche Bild- und Leerseiten. Keine vollständige Texterkennung aller Abbildungen oder vollständige fachliche Aktenprüfung. Visuell geprüft wurden nur die oben genannten 5 Dateiseiten: Festsetzungen 27/29, Altlasten 3, Energie 22 und Schall 23. Pläne und Kartendarstellungen nicht vollständig visuell geprüft und nicht als neue Galeriebilder übernommen.
+Zusätzlich 3 historische SAP-Unterlagen zur 5. Flächennutzungsplan-Teiländerung mit 19 Scanseiten archiviert. 2 Deckblätter visuell gelesen: Planstand 29.09.2015, Ausfertigung beziehungsweise Beschlussangaben aus 09.2016. Keine vollständige Texterkennung und keine neue Entwicklung aus 2026 daraus abgeleitet; nicht als neue aktuelle Standortauswertungen kuratiert.
+
+Unveränderte Befunde
+EnBW: Originalbekanntmachung und Eignungsfragebogen heute bytegleich revalidiert. Teilnahmefrist weiterhin 20.01.2027, 15:00 Uhr (UTC+01:00); öffentliche Verfahrensseite weiterhin Unterlagenversion 1 vom 21.12.2026. Keine neue Vergabeentwicklung allein aus geänderten HTML-Datei-Hashes abgeleitet. Eignung von iAccess offen. Keine Teilnahme oder Kontaktaufnahme.
+Denzlingen Langacker: allgemeine Gewerbeseite nennt weiter Februar 2027, datierte Amtsblattanzeige vom 17.12.2026 nennt 01.03.2027. Ursache und maßgeblicher Verfahrensbeginn bleiben offen. Informationstermin laut Detailseite 17.02.2027, 17:00 Uhr. Amtsblatt heute bytegleich revalidiert; die am 23.12.2026 dokumentierte visuelle Prüfung der Bildanzeige bleibt erhalten. Keine heutige neue Sichtprüfung oder Sachstandsänderung behauptet.
+Bekannte Freiburger, Philippsburger, Glottertaler und Sasbacher Unterlagen revalidiert, soweit erreichbar. Bestehende Auswertungen nicht doppelt angelegt. Gestern korrigierter Deckenpfronner Verweis und vollständige Vorfassung erhalten; alte Angebotsaussage nicht als heute erneut bestätigt dargestellt. Geänderte Bitkom-PDF-Datei-Hashes nicht als neue unabhängige Studie übernommen.
+
+Nachrichtensuche und Regulierung
+Breite Websuche und Direktabrufe bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern, Stadtwerken und Netzbetreibern. Veröffentlichungsdatum und Quellenlage eingeordnet. Alte und neue Berichte derselben Ursprungsinformation nicht doppelt gezählt. Überregionale Großprojekte und allgemeine IT-Meldungen sind keine verfügbare Fläche für kleine Rechenzentren in Baden-Württemberg.
+Keine neue Rechtsanforderung allein aus Medienmeldungen übernommen. Bundesratsbeschluss, konsolidierten Normtext und tatsächliche Wirksamkeit weiterhin getrennt. Keine neu bestätigte Verkündung oder Wirksamkeit aus dem Bundesratsbeschluss allein abgeleitet.
+Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen, Philippsburg, Walldorf
+53 Teilprüfungen: 52 fortgeführte kommunale Prüfungen und Walldorf zusätzlich gezielt vertieft. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft beziehungsweise bei fehlendem Zugriff als offen dokumentiert. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien und Abrufprobleme in lokaler Detailmatrix vermerkt; keine vollständigen Aktenprüfungen behauptet.
+Bekannte Rechenzentrums- oder technische Infrastrukturbezüge unter anderem in Denzlingen, Freiburg, Appenweier, Sasbach, Philippsburg und Walldorf. Neuer Walldorfer Befund betrifft gewerbliche Nachnutzung, keinen neuen bestätigten Rechenzentrumsstandort. Übrige Gemeinden ohne neuen gesicherten Fund beziehungsweise weiterhin offen; nicht gefunden ist nicht widerlegt. Aktuelles Philippsburger Amtsblatt nicht vollständig erschlossen. In Walldorf Ratsakten blockiert, Amtsblatt nur Übersichtsseite geprüft.
+
+Lokale Sicherung
+924 unterschiedliche Abrufadressen; 894 mit lokalem Archivobjekt. 27 gegenüber Vorlauf neu archivierte Quellenadressen. 205 unterschiedliche direkt abgerufene PDF-Dateiinhalte mit insgesamt 4235 Seiten; 21 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 21 Dateien mit geringem Gesamttextauszug nach automatischem Prüfmaßstab. Einzelne textarme Karten- und Bildseiten sind dadurch nicht vollständig erfasst; gesonderte Walldorf-Prüfung mit 34 textarmen Seiten dokumentiert. Diese Dateistatistik ist keine Zahl unabhängig neuer Erkenntnisse.
+Sicherung mit scripts/archive-sources.py. Originale, frühere Fassungen und vorhandene Auszüge erhalten. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht. Keine neuen Fotos oder technischen Zeichnungen in die Galerie übernommen; keine erfundenen Zeichnungen.
+
+PDF-Verfügbarkeit und Linkprüfung
+305 erfasste Dokumentquellen geprüft: 302 erreichbar, 3 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1828 unterschiedliche öffentliche Links geprüft: 1795 erreichbar, 33 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 7 × HTTP 403; 6 × Zeitüberschreitung; 2 × Zertifikatsprüfung fehlgeschlagen; 1 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe und keine Uploads verarbeitet. Deshalb kein Fragen-PDF; Versand nur des normalen Tagesberichts.
+
+Statistik
+305 Dokumentauswertungen (+16), 277 Befunde (+1), 42 Bauleitplaneinträge (+1), 34 Standorte, 25 Unternehmen, 16 Anforderungen, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Alle bisherigen Einträge unverändert erhalten. Neue Partner 0, neue gesicherte freie Flächen 0. Neue Quellenadressen nur in der Archivstatistik gezählt.
+
+Laufkontrolle, Veröffentlichung und Versand
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 25.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 26.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-26.txt
+Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.
