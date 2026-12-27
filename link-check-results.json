@@ -1,6 +1,6 @@
 {
-  "checked": 1828,
-  "ok": 1795,
+  "checked": 1831,
+  "ok": 1798,
   "blocked": 33,
   "broken": 0,
   "results": [
@@ -26,7 +26,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x1fa1fd4b680>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x165f10b9d60>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
     },
     {
       "collection": "drawings",
@@ -146,7 +146,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1fa200384d0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x165f139aff0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -158,7 +158,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1fa2002b1d0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x165f109f020>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -170,7 +170,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1fa200197c0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x165f139b590>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -182,7 +182,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1fa1fdb4500>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x165f13884d0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "requirements",
@@ -194,7 +194,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.bundesrat.de', port=443): Read timed out. (read timeout=45)"
+      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
     },
     {
       "collection": "sites",
@@ -20303,7 +20303,43 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 305,
+      "field": "sourceUrl",
+      "title": "SAP: Begründung zur 5. einfachen Flächennutzungsplan-Teiländerung – historischer Stand 2015/2016",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Flaechennutzungsplan/02_Begruendung_FNP-5._Teilaenderung_SAP_Rechenzentrum.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Flaechennutzungsplan/02_Begruendung_FNP-5._Teilaenderung_SAP_Rechenzentrum.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 305,
+      "field": "sourcePageUrl",
+      "title": "SAP: Begründung zur 5. einfachen Flächennutzungsplan-Teiländerung – historischer Stand 2015/2016",
+      "url": "https://www.walldorf.de/rathaus/buergerservice/informationen-planen-und-bauen/flaechennutzungsplan",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/rathaus/buergerservice/informationen-planen-und-bauen/flaechennutzungsplan",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 306,
+      "field": "sourceUrl",
+      "title": "SAP: Zusammenfassende Erklärung zur 5. einfachen Flächennutzungsplan-Teiländerung – historischer Stand 2015/2016",
+      "url": "https://www.walldorf.de/fileadmin/Buergerservice/Flaechennutzungsplan/03_Zusammenfassende_Begruendung_FNP-5._Teilaenderung_SAP_Rechenzentrum.pdf",
+      "status": 200,
+      "finalUrl": "https://www.walldorf.de/fileadmin/Buergerservice/Flaechennutzungsplan/03_Zusammenfassende_Begruendung_FNP-5._Teilaenderung_SAP_Rechenzentrum.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
