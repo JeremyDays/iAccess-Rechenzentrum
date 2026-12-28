@@ -17206,7 +17206,7 @@
     "endpoint": "",
     "formspreeEndpoint": "",
     "autoDaily": true,
-    "lastRun": "2026-12-27",
+    "lastRun": "2026-12-28",
     "lastResearchSummary": "21 Gemeinden im Einstiegsscreening; kommunale Verfügbarkeit eingeschränkt, Rheinbrücke revalidiert, EU-Ratingvorschlag ergänzt; Detailprüfungen offen.",
     "sourceQueries": [
       "Rechenzentrum Baden-WÃ¼rttemberg Bebauungsplan",
@@ -17234,8 +17234,8 @@
     ]
   },
   "metadata": {
-    "lastResearchRun": "2026-12-27",
-    "lastResearchSummary": "53 kommunale Teilprüfungen fortgeführt; 2 historische SAP-Planungsdokumente nach lokaler Texterkennung erschlossen. Keine neue gesicherte freie Rechenzentrumsfläche oder wesentliche aktuelle Standortänderung.",
+    "lastResearchRun": "2026-12-28",
+    "lastResearchSummary": "53 kommunale Teilprüfungen fortgeführt; keine neue gesicherte freie Rechenzentrumsfläche aus den heute ausgewerteten Quellen.",
     "lastAutomationRun": "2026-07-07",
     "lastAutomationSummary": "News und 20 BW-Kommunen im Ludwigsburg-/Rems-Murr-Korridor geprueft; keine neuen RZ-Flaechenfunde, aber neue Technik-/Regulierungsbenchmarks.",
     "researchDisclosure": "Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend."
