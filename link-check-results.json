@@ -1,7 +1,7 @@
 {
-  "checked": 1831,
-  "ok": 1797,
-  "blocked": 34,
+  "checked": 1833,
+  "ok": 1806,
+  "blocked": 27,
   "broken": 0,
   "results": [
     {
@@ -18,36 +18,12 @@
     },
     {
       "collection": "drawings",
-      "index": 2,
-      "field": "url",
-      "title": "DCO Chilled Water Loop Schematic",
-      "url": "https://www.pdl.cmu.edu/DCO/DCOtour.shtml",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='www.pdl.cmu.edu', port=443): Max retries exceeded with url: /DCO/DCOtour.shtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pdl.cmu.edu', port=443) at 0x262f7165ca0>, 'Connection to www.pdl.cmu.edu timed out. (connect timeout=25)'))"
-    },
-    {
-      "collection": "drawings",
       "index": 3,
       "field": "url",
       "title": "Data Center Cooling Piping Diagram",
       "url": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
       "status": 403,
       "finalUrl": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
-      "ok": false,
-      "blocked": true,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 167,
-      "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 429,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": false,
       "blocked": true,
       "error": ""
@@ -147,66 +123,6 @@
       "ok": false,
       "blocked": true,
       "error": "HTTPSConnectionPool(host='www.hagnau.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 218,
-      "field": "sourceUrl",
-      "title": "Landkreis Breisgau-Hochschwarzwald: Informationsvorlage DRS 103/2026",
-      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x262f747c9e0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 217,
-      "field": "sourcePageUrl",
-      "title": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
-      "url": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x262f747ce90>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 217,
-      "field": "sourceUrl",
-      "title": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
-      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x262f748cda0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 219,
-      "field": "sourceUrl",
-      "title": "Landkreis Breisgau-Hochschwarzwald: Kenntnisnahme DRS 103/2026 am 08.12.2026",
-      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x262f71667b0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
-    },
-    {
-      "collection": "requirements",
-      "index": 9,
-      "field": "contextSourceUrl",
-      "title": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
-      "url": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
     },
     {
       "collection": "sites",
@@ -852,6 +768,18 @@
       "url": "https://handbook.ashrae.org/Handbooks/A19/IP/a19_ch20/a19_ch20_ip.aspx",
       "status": 200,
       "finalUrl": "https://handbook.ashrae.org/Handbooks/A19/IP/a19_ch20/a19_ch20_ip.aspx",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "drawings",
+      "index": 2,
+      "field": "url",
+      "title": "DCO Chilled Water Loop Schematic",
+      "url": "https://www.pdl.cmu.edu/DCO/DCOtour.shtml",
+      "status": 200,
+      "finalUrl": "https://www.pdl.cmu.edu/DCO/DCOtour.shtml",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -7284,6 +7212,18 @@
       "url": "https://www.ew-netze.de/neue-regeln-fuer-grosse-netzanschluesse-und-leistungserhoehungen",
       "status": 200,
       "finalUrl": "https://www.ew-netze.de/neue-regeln-fuer-grosse-netzanschluesse-und-leistungserhoehungen",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 200,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -19638,6 +19578,30 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 307,
+      "field": "sourceUrl",
+      "title": "Komm.ONE / civillent: Verlängerung Rechenzentrumskopplung Stuttgart–Karlsruhe, Bekanntmachung 749198-2026",
+      "url": "https://ted.europa.eu/de/notice/749198-2026/pdf",
+      "status": 200,
+      "finalUrl": "https://ted.europa.eu/de/notice/749198-2026/pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 308,
+      "field": "sourceUrl",
+      "title": "Komm.ONE: modulares Rechenzentrum Renningen, Bekanntmachung 850686-2025",
+      "url": "https://ted.europa.eu/de/notice/850686-2025/pdf",
+      "status": 200,
+      "finalUrl": "https://ted.europa.eu/de/notice/850686-2025/pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 27,
       "field": "sourceUrl",
       "title": "Kommunale W?rmeplanung Leinfelden-Echterdingen",
@@ -19680,6 +19644,54 @@
       "url": "https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
       "status": 200,
       "finalUrl": "https://www.denzlingen.de/de/bekanntmachungen/?file=9&id=4",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 218,
+      "field": "sourceUrl",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Informationsvorlage DRS 103/2026",
+      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
+      "status": 200,
+      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 217,
+      "field": "sourcePageUrl",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
+      "url": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
+      "status": 200,
+      "finalUrl": "https://kreistag.lkbh.net/recherche?terms=103%2F2026",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 217,
+      "field": "sourceUrl",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Investitionsbericht Stand 31.10.2026, Rechenzentrum mit USV",
+      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
+      "status": 200,
+      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
+      "index": 219,
+      "field": "sourceUrl",
+      "title": "Landkreis Breisgau-Hochschwarzwald: Kenntnisnahme DRS 103/2026 am 08.12.2026",
+      "url": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
+      "status": 200,
+      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20303,7 +20315,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20423,7 +20435,7 @@
       "title": "Sasbacher Amtsblatt 11.12.2026: Entwurfsveröffentlichung Gewerbegebiet Nord",
       "url": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen",
       "status": 200,
-      "finalUrl": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen/seite-1/suche-none",
+      "finalUrl": "https://www.gemeinde-sasbach.de/rathaus-buergerservice/neuigkeiten-mitteilungen/oeffentliche-bekanntmachungen",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20724,6 +20736,18 @@
       "url": "https://www.denzlingen.de/eip/pages/bebauungsplaene-im-verfahren.php",
       "status": 200,
       "finalUrl": "https://www.denzlingen.de/p/bebauungsplaene-im-verfahren",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "requirements",
+      "index": 9,
+      "field": "contextSourceUrl",
+      "title": "Energieeffizienzgesetz: geltende Anforderungen und Reformstand",
+      "url": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
+      "status": 200,
+      "finalUrl": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
       "ok": true,
       "blocked": false,
       "error": ""

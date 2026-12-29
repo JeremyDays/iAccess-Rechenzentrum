@@ -1,0 +1,73 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 29.12.2026
+Auslöser: 29.12.2026, 08:05:14 Europe/Berlin; fälligen Lauf nach Prüfung des bisherigen Laufstands einmal ausgeführt.
+
+Ergebnis und Änderungen
+53 kommunale Teilprüfungen fortgeführt. Zusätzlich 2 amtliche Vergabequellen zu Komm.ONE Renningen neu erschlossen: modularer Neubau und verlängerte Standortkopplung. 2 neue Dokumentauswertungen und 1 neuer Befund. Keine neue gesicherte freie Rechenzentrumsfläche; alle bisherigen Datenbankeinträge unverändert erhalten. Renningen nur gezielt anhand von Vergabequellen bearbeitet, nicht als weitere vollständige kommunale Prüfung gezählt.
+
+Komm.ONE Renningen – Modulbau und Übergangsbetrieb
+Belegt: Bekanntmachung 850686-2025 vom 22.12.2025 beschreibt Planung und Bau eines Rechenzentrums in Modulbauweise im Generalübernehmer-Modell. Nach damaliger Auftraggeberangabe umfasst das bereits erworbene Grundstück etwa 11000 m² in einem Industriegebiet. Die damals geplante Vertragslaufzeit 15.10.2026 bis 30.09.2028 ist kein Nachweis eines tatsächlich begonnenen Baus oder einer gesicherten Inbetriebnahme. Die Teilnahmefrist 22.01.2026, 12:00 Uhr ist abgelaufen. Kein heute offenes Verfahren behauptet.
+Belegt: Spätere Bekanntmachung 749198-2026 vom 29.10.2026 beschreibt eine Verlängerung der bestehenden Rechenzentrumskopplung Stuttgart–Karlsruhe bei NetCom BW ab 01.02.2027 um 2 weitere Jahre. Begründet wird dies mit einer veränderten Terminsituation für die Inbetriebnahme in Renningen und den Umzug aus der Stuttgarter Krailenshaldenstraße. Die Quelle belegt die Erklärung des Beschaffers civillent GmbH, keinen genauen neuen Bau- oder Eröffnungstermin.
+Eigene Bewertung: Vergleichsfall für modulare öffentliche Rechenzentren und die Bedeutung des Übergangsbetriebs. 2 Jahre Kopplungsverlängerung bedeuten nicht automatisch 2 Jahre Bauverzug. Eine frei werdende Fläche am Altstandort Stuttgart ist dadurch ebenfalls nicht gesichert. Nachnutzung erst bei tatsächlicher Freigabe und objektspezifischer Prüfung verfolgen. Keine freie Kundenkapazität, Stromzusage, gesicherte Wärmeabnahme oder Betreiberpartnerschaft für iAccess bestätigt. Keine Anfrage oder Teilnahme vorgenommen.
+Prüftiefe: 2 Original-PDF-Dateien mit zusammen 12 Seiten lokal unverändert gespeichert und maschinell ausgelesen. Visuell geprüft: 749198-2026 Dateiseiten 2/3 sowie 850686-2025 Dateiseite 2. Die weiterführende alte Vergabeunterlagenseite bei DTVP liefert HTTP 404; kein vollständiges Bau- oder Vertragsunterlagenpaket geprüft. Deshalb wurde dieser ausgefallene Paketlink nicht als aktiver Datenbankverweis aufgenommen. Keine vollständige Baurechts- oder Ausführungsprüfung.
+Die Angabe von 1,00 EUR in der Kopplungsbekanntmachung wurde nicht als wirtschaftlich belastbarer Auftragswert oder eigene Kostenschätzung verwendet. Angaben des alten Bauverfahrens zur Bebaubarkeit und fehlender Altlastenbeseitigung sind Vergabeangaben; keine heutige unabhängige Umwelt- oder Genehmigungsprüfung. Eine nur in der Sekundärquelle genannte IT-Leistung wurde nicht ungeprüft übernommen.
+Original zur Kopplung: https://ted.europa.eu/de/notice/749198-2026/pdf
+Original zum Modulbau: https://ted.europa.eu/de/notice/850686-2025/pdf
+Die Quellen sind neu für diese Datenbank ausgewertet, nicht heute neu veröffentlicht. Der Hinweis eines Branchenverzeichnisses wurde anhand der Originale geprüft; es zählt nicht als unabhängige zusätzliche Bestätigung.
+
+Denzlingen Langacker – Quellenwiderspruch unverändert
+Die allgemeine kommunale Gewerbeseite nennt weiter Vermarktungsbeginn Februar 2027, die Amtsblattanzeige vom 17.12.2026 dagegen 01.03.2027. Ursache und maßgeblicher Verfahrensbeginn bleiben offen. Informationstermin laut Detailseite 17.02.2027, 17:00 Uhr. Ein gesondertes Veröffentlichungsdatum der allgemeinen Gewerbeseite ist nicht bestätigt; kein Aktualitätsvorrang behauptet.
+Die Amtsblattdatei wurde bytegleich revalidiert. Der relevante Starttag steht in einer Bildanzeige und fehlt im maschinellen Textauszug. Die dokumentierte visuelle Prüfung vom 23.12.2026 bleibt maßgeblich; keine neue heutige Sichtprüfung behauptet. Vor einer Bewerbung die aktuelle kommunale Verfahrensunterlage beziehungsweise Klarstellung heranziehen. Information, Bewerbungsöffnung und tatsächliche Grundstücksvergabe unterscheiden.
+Einzelgrößen, Parzellenzuordnung, vollständige Vergabekriterien, Preisbestandteile und Rechenzentrumseignung bleiben offen. Erschließung ist keine konkrete Kundenanschlusszusage. Keine Anfrage oder Bewerbung vorgenommen.
+Allgemeine Gewerbegrundstücksseite: https://www.denzlingen.de/p/gewerbegrundstuecke
+Amtsblatt: https://www.denzlingen.de/de/amtsblatt/?file=625&id=636
+Detailseite: https://www.denzlingen.de/p/langacker.php
+
+Walldorf und EnBW – Originale revalidiert
+Die 16 HDM-Originaldateien sind gegenüber dem Vorlauf bytegleich. Weiterhin Entwurf mit Offenlage bis einschließlich 27.01.2027 laut amtlicher Bekanntmachung. Etwa 3,0 ha Walldorfer und 37,6 ha Wieslocher Planungsgebiet sind keine freien Grundstücksangebote. Die Walldorfer Offenlage betrifft nur den Walldorfer Teil; Wiesloch führt ein gesondertes Verfahren.
+Wasserschutzgebiet Zone III B, teilflächenbezogene Altlastenverdachtsflächen, Schall- und Entwässerungsbedingungen weiter beachten. Keine konkrete Rechenzentrumszulassung oder freie Kundenanschlussleistung bestätigt. Allgemeine Erwähnung von Rechenzentren als Abwärmequelle belegt kein konkretes Projekt und keine gesicherte Wärmeabnahme. Frühere ausgewählte Sichtprüfung vom 26.12.2026 erhalten; keine neue vollständige Sichtprüfung oder vollständige Texterkennung aller 1425 Seiten behauptet.
+Historische SAP-Unterlagen ebenfalls bytegleich. Die am 27.12.2026 erkannten Texte der 18 Textseiten wurden wiederverwendet; keine erneute Texterkennung heute. Das zugehörige Kartenblatt mit nur 5 erkannten Zeichen bleibt inhaltlich offen. Planstand 2015 und Ausfertigungs-/Beschlussangaben aus 2016 nicht als neue Entwicklung oder heutiges Flächenangebot dargestellt. Keine Zuordnung zum HDM-Verfahren.
+EnBW: Originalbekanntmachung und Eignungsfragebogen bytegleich revalidiert. Teilnahmefrist weiterhin 20.01.2027, 15:00 Uhr (UTC+01:00); öffentliche Verfahrensseite weiterhin Unterlagenversion 1 vom 21.12.2026. Keine neue Vergabeentwicklung allein aus geänderten HTML-Datei-Hashes abgeleitet. Eignung von iAccess offen. Keine Teilnahme oder Kontaktaufnahme.
+HDM-Bekanntmachung: https://www.walldorf.de/oeffentliche-bekanntmachungen
+HDM-Planunterlagen: https://www.walldorf.de/rathaus/buergerservice/informationen-planen-und-bauen/planoffenlagen
+Historische SAP-Quelle: https://www.walldorf.de/rathaus/buergerservice/informationen-planen-und-bauen/flaechennutzungsplan
+EnBW-Original: https://ted.europa.eu/de/notice/897751-2026/pdf
+
+Nachrichtensuche und Regulierung
+Breite Websuche und Direktabrufe bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern, Stadtwerken und Netzbetreibern. Veröffentlichungsdatum und Quellenlage eingeordnet. Alte und neue Berichte derselben Ursprungsinformation nicht doppelt gezählt.
+Golem-Bericht vom 27.12.2026 über Widerstand gegen ein Großprojekt in Wenzenbach als Medienkontext lokal archiviert. Das Vorhaben liegt in Bayern; daraus kein neuer Standort in Baden-Württemberg und keine eigenständige Prüfung des bayerischen Beschlussstands abgeleitet. Überregionale Großprojekte und allgemeine IT-Meldungen sind keine verfügbare Fläche für kleine Rechenzentren in Baden-Württemberg.
+Medienquelle: https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html
+Keine neue Rechtsanforderung allein aus Medienmeldungen übernommen. Bundesratsbeschluss, konsolidierten Normtext und tatsächliche Wirksamkeit weiterhin getrennt. Konsolidierter § 11 EnEfG heute bytegleich abgerufen; keine neu bestätigte Verkündung oder Wirksamkeit aus dem Bundesratsbeschluss allein abgeleitet.
+Normtext: https://www.gesetze-im-internet.de/enefg/__11.html
+
+PDF-Dokumente, Gutachten und Bilder
+Bekannte Freiburger, Philippsburger, Glottertaler, Sasbacher und Walldorfer Unterlagen revalidiert, soweit erreichbar. Bestehende Auswertungen nicht doppelt angelegt. Historische Satzungs- und Gutachtenstände von aktueller Vermarktung und tatsächlicher Umsetzung getrennt. Keine neuen standortspezifischen Baugrund-, Wasser-, Schall- oder Brandschutzgutachten kuratiert. Originalgutachten unverändert erhalten.
+Neue Datei-Hashes der bekannten Bitkom-Presseinformation vom 14.12.2026 nicht als neue unabhängige Studie gezählt. Frühere Linkkorrekturen samt Vorfassungen erhalten. Keine neuen Fotos oder technischen Zeichnungen in die Galerie übernommen; keine erfundenen Zeichnungen. Nicht visuell geprüfte Bilder nicht als Rechenzentrumsabbildungen übernommen.
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen, Philippsburg, Walldorf
+53 Teilprüfungen. Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft beziehungsweise fehlenden Zugriff als offen dokumentiert. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Fehlende Kategorien und Abrufprobleme in lokaler Detailmatrix vermerkt; keine vollständigen Aktenprüfungen behauptet.
+Bekannte Rechenzentrums- oder technische Infrastrukturbezüge unter anderem in Denzlingen, Freiburg, Appenweier, Sasbach, Philippsburg und Walldorf. Keine neue gesicherte freie Rechenzentrumsfläche. Übrige Gemeinden ohne neuen gesicherten Fund beziehungsweise weiterhin offen; nicht gefunden ist nicht widerlegt. Aktuelles Philippsburger Amtsblatt nicht vollständig erschlossen. Walldorfer Ratsakten beim Direktabruf HTTP 403, Amtsblatt nur Übersichtsseite geprüft.
+
+Lokale Sicherung
+936 unterschiedliche Abrufadressen; 910 mit lokalem Archivobjekt. 5 gegenüber Vorlauf neu archivierte Quellenadressen. 212 unterschiedliche direkt abgerufene PDF-Dateiinhalte mit insgesamt 4405 Seiten; 4 neue PDF-Dateiinhalte gegenüber dem bisherigen Archiv. 19 Dateien mit geringem Gesamttextauszug nach automatischem Prüfmaßstab; einzelne textarme Karten- und Bildseiten dadurch nicht vollständig erfasst. Diese Dateistatistik ist keine Zahl unabhängig neuer Erkenntnisse.
+Sicherung mit scripts/archive-sources.py. Originale, frühere Fassungen und vorhandene Auszüge erhalten. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht.
+
+PDF-Verfügbarkeit und Linkprüfung
+309 erfasste Dokumentquellen geprüft: 309 erreichbar, 0 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 70 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1833 unterschiedliche öffentliche Links geprüft: 1806 erreichbar, 27 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 7 × HTTP 403; 2 × Zertifikatsprüfung fehlgeschlagen; 1 × Verbindung abgebrochen oder nicht aufgebaut; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner auf neue Dateien geprüft. Keine verdächtigen Fragen zur Freigabe und keine Uploads verarbeitet. Deshalb kein Fragen-PDF; Versand nur des normalen Tagesberichts.
+
+Statistik
+309 Dokumentauswertungen (+2), 278 Befunde (+1), 42 Bauleitplaneinträge, 34 Standorte, 25 Unternehmen, 16 Anforderungen, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Alle bisherigen Einträge unverändert erhalten. Neue Partner 0, neue gesicherte freie Flächen 0. Neue Quellenadressen nur in der Archivstatistik gezählt.
+
+Laufkontrolle, Veröffentlichung und Versand
+Vor Änderungen veröffentlichten Datenbestand mit lokalem Bestand abgeglichen. Lauf vom 28.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 29.12.2026 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2026-12-29.txt
+Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.
