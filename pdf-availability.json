@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-29",
-  "total": 309,
+  "checkedAt": "2026-12-30",
+  "total": 310,
   "localAvailable": 70,
-  "publicAvailable": 309,
+  "publicAvailable": 310,
   "publicBlocked": 0,
   "publicUnavailable": 0,
   "items": [
@@ -2824,8 +2824,8 @@
       "ok": true,
       "blocked": false,
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
-      "contentType": "image/jpeg",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
+      "contentType": "application/pdf",
       "error": ""
     },
     {
@@ -5256,6 +5256,23 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://ted.europa.eu/de/notice/850686-2025/pdf",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Renningen / Stuttgart",
+      "documentTitle": "Landtag Baden-Württemberg, Drucksache 18/1085: Bericht zu Rechenzentren und Netzen der Landesverwaltung",
+      "documentType": "Amtlicher Regierungsbericht / Rechenzentrumsstrategie",
+      "pages": "5",
+      "publicUrl": "https://www.landtag-bw.de/resource/blob/672396/f1fdd5f1b68d0e164bd81a7fb13f0eb3/18_1085_D.pdf",
+      "currentSourceUrl": "https://www.landtag-bw.de/resource/blob/672396/f1fdd5f1b68d0e164bd81a7fb13f0eb3/18_1085_D.pdf",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.landtag-bw.de/resource/blob/672396/f1fdd5f1b68d0e164bd81a7fb13f0eb3/18_1085_D.pdf",
       "contentType": "application/pdf",
       "error": ""
     }

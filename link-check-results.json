@@ -1,6 +1,6 @@
 {
-  "checked": 1833,
-  "ok": 1806,
+  "checked": 1834,
+  "ok": 1807,
   "blocked": 27,
   "broken": 0,
   "results": [
@@ -19698,6 +19698,18 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 309,
+      "field": "sourceUrl",
+      "title": "Landtag Baden-Württemberg, Drucksache 18/1085: Bericht zu Rechenzentren und Netzen der Landesverwaltung",
+      "url": "https://www.landtag-bw.de/resource/blob/672396/f1fdd5f1b68d0e164bd81a7fb13f0eb3/18_1085_D.pdf",
+      "status": 200,
+      "finalUrl": "https://www.landtag-bw.de/resource/blob/672396/f1fdd5f1b68d0e164bd81a7fb13f0eb3/18_1085_D.pdf",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 202,
       "field": "sourceUrl",
       "title": "MSI 144681893: Gewerbegrundstück in Bahnhofsnähe, March-Hugstetten",
@@ -20315,7 +20327,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
