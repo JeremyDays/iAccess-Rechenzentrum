@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-30",
-  "total": 310,
+  "checkedAt": "2026-12-31",
+  "total": 313,
   "localAvailable": 70,
-  "publicAvailable": 310,
-  "publicBlocked": 0,
+  "publicAvailable": 309,
+  "publicBlocked": 4,
   "publicUnavailable": 0,
   "items": [
     {
@@ -3705,12 +3705,12 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf",
-      "contentType": "application/pdf; charset=UTF-8",
-      "error": ""
+      "ok": false,
+      "blocked": true,
+      "status": null,
+      "finalUrl": "",
+      "contentType": "",
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x2166de5a1e0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3722,12 +3722,12 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf",
-      "contentType": "application/pdf; charset=UTF-8",
-      "error": ""
+      "ok": false,
+      "blocked": true,
+      "status": null,
+      "finalUrl": "",
+      "contentType": "",
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x2166de5b500>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3739,12 +3739,12 @@
       "localFile": "",
       "localExists": false,
       "localBytes": 0,
-      "ok": true,
-      "blocked": false,
-      "status": 200,
-      "finalUrl": "https://kreistag.lkbh.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf",
-      "contentType": "application/pdf; charset=UTF-8",
-      "error": ""
+      "ok": false,
+      "blocked": true,
+      "status": null,
+      "finalUrl": "",
+      "contentType": "",
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x2166de5bd40>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Überregional / Brandenburg; methodischer Kontext",
@@ -5273,6 +5273,57 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://www.landtag-bw.de/resource/blob/672396/f1fdd5f1b68d0e164bd81a7fb13f0eb3/18_1085_D.pdf",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Deutschland / Baden-Württemberg",
+      "documentTitle": "Energieeffizienznovelle: BGBl. 2026 I Nr. 437",
+      "documentType": "Amtliche Gesetzesverkündung",
+      "pages": "25",
+      "publicUrl": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
+      "currentSourceUrl": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": false,
+      "blocked": true,
+      "status": null,
+      "finalUrl": "",
+      "contentType": "",
+      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
+    },
+    {
+      "municipality": "Deutschland / Baden-Württemberg",
+      "documentTitle": "Modernisierung Städtebau- und Raumordnungsrecht: BGBl. 2026 I Nr. 436",
+      "documentType": "Amtliche Gesetzesverkündung",
+      "pages": "48",
+      "publicUrl": "https://www.recht.bund.de/bgbl/1/2026/436/regelungstext.pdf?__blob=publicationFile&v=1",
+      "currentSourceUrl": "https://www.recht.bund.de/bgbl/1/2026/436/regelungstext.pdf?__blob=publicationFile&v=1",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.recht.bund.de/bgbl/1/2026/436/regelungstext.pdf?__blob=publicationFile&v=1",
+      "contentType": "application/pdf",
+      "error": ""
+    },
+    {
+      "municipality": "Deutschland / Baden-Württemberg",
+      "documentTitle": "Netzanschlussverfahren: BGBl. 2026 I Nr. 425",
+      "documentType": "Amtliche Gesetzesverkündung",
+      "pages": "12",
+      "publicUrl": "https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1",
+      "currentSourceUrl": "https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1",
+      "localFile": "",
+      "localExists": false,
+      "localBytes": 0,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1",
       "contentType": "application/pdf",
       "error": ""
     }
