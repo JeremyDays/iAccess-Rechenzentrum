@@ -1,9 +1,9 @@
 {
   "checkedAt": "2026-12-31",
   "total": 313,
-  "localAvailable": 70,
-  "publicAvailable": 309,
-  "publicBlocked": 4,
+  "localAvailable": 73,
+  "publicAvailable": 310,
+  "publicBlocked": 3,
   "publicUnavailable": 0,
   "items": [
     {
@@ -3710,7 +3710,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x2166de5a1e0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1cef9e29f70>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3727,7 +3727,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x2166de5b500>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1cef9e29a30>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3744,7 +3744,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x2166de5bd40>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1cef9e2bb00>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Überregional / Brandenburg; methodischer Kontext",
@@ -5283,15 +5283,15 @@
       "pages": "25",
       "publicUrl": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
       "currentSourceUrl": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
-      "localFile": "",
-      "localExists": false,
-      "localBytes": 0,
-      "ok": false,
-      "blocked": true,
-      "status": null,
-      "finalUrl": "",
-      "contentType": "",
-      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
+      "localFile": "pdfs/bgbl-2026-i-437-original.pdf",
+      "localExists": true,
+      "localBytes": 422225,
+      "ok": true,
+      "blocked": false,
+      "status": 200,
+      "finalUrl": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
+      "contentType": "application/pdf",
+      "error": ""
     },
     {
       "municipality": "Deutschland / Baden-Württemberg",
@@ -5300,9 +5300,9 @@
       "pages": "48",
       "publicUrl": "https://www.recht.bund.de/bgbl/1/2026/436/regelungstext.pdf?__blob=publicationFile&v=1",
       "currentSourceUrl": "https://www.recht.bund.de/bgbl/1/2026/436/regelungstext.pdf?__blob=publicationFile&v=1",
-      "localFile": "",
-      "localExists": false,
-      "localBytes": 0,
+      "localFile": "pdfs/bgbl-2026-i-436-original.pdf",
+      "localExists": true,
+      "localBytes": 589445,
       "ok": true,
       "blocked": false,
       "status": 200,
@@ -5317,9 +5317,9 @@
       "pages": "12",
       "publicUrl": "https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1",
       "currentSourceUrl": "https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1",
-      "localFile": "",
-      "localExists": false,
-      "localBytes": 0,
+      "localFile": "pdfs/bgbl-2026-i-425-original.pdf",
+      "localExists": true,
+      "localBytes": 329880,
       "ok": true,
       "blocked": false,
       "status": 200,
