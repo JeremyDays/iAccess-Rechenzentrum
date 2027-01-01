@@ -1,0 +1,68 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 01.01.2027
+Auslöser: 01.01.2027, 07:33:53 Europe/Berlin; abgeschlossenen Vorlauf und fehlenden parallelen Lauf vor Beginn geprüft.
+
+Ergebnis und Änderungen
+53 offene Gemeinden teilweise erneut geprüft. 1 Fachgutachten-Auswertung und 1 Befund zur historischen Wärmeplanung Vörstetten ergänzt. Bestehenden Befund zum seit heute geltenden Netzanschlusspaket mit vollständig erhaltener Vorfassung aktualisiert. Keine neue gesicherte freie Grundstücksfläche, kein neuer Anbieter und keine neue Partnerschaft bestätigt. Ältere Unterlagen nicht als heutige Neuveröffentlichungen ausgegeben.
+
+Vörstetten – Wärmeplanung Mai 2024 neu erschlossen
+Das kommunal veröffentlichte Fachgutachten von endura kommunal stammt von Mai 2024. Es weist auf Seite 8 kein Eignungsgebiet für Wärmenetze aus und begründet dies mit geringer Wärmedichte sowie nicht angesetzten relevanten Abwärmemengen.
+Die Seiten 40/41 erläutern die Datengrundlage: 10 Unternehmen angeschrieben, 4 Antworten, 2 meldeten Abwärme als sicher vorhanden, 1 Interesse an Auskopplung. Keine konkreten industriellen Abwärmemengen übermittelt. Deshalb wurde in der damaligen Planung kein quantifiziertes Industriepotenzial angesetzt. Fehlende Quantifizierung ist kein Nachweis physisch fehlender Abwärme. Die Zusammenfassung nicht als vollständige Bestandsmessung ausgelegt.
+Eigene Bewertung: Für ein Rechenzentrum in Vörstetten bleibt eine konkrete Wärmesenke zu klären. Entfernung, Temperaturniveau, saisonaler Lastgang und vertragliche Abnahme prüfen. Das alte Gutachten bestätigt weder heutige Wärmeabnahme noch aktuellen Netzausbau und begründet nicht automatisch eine Ausnahme von Energieeffizienzpflichten. Es rechtfertigt auch keinen pauschalen Standortausschluss: Ein neues Vorhaben kann die örtliche Wärmeversorgung verändern, benötigt dafür aber eine eigene Prüfung.
+Prüftiefe: 7 Originaldateien mit zusammen 234 Seiten unverändert lokal gespeichert und maschinell ausgelesen. Fachgutachten mit 87 Seiten neu in die Dokumentauswertungen übernommen; Dateiseiten 1, 8, 40 und 41 heute visuell geprüft. Weitere 6 Präsentationen und Informationsunterlagen mit 147 Seiten lokal erschlossen. Keine vollständige technische Prüfung aller Karten und Annahmen. Historische Vorträge zu Rechtslage und Förderung nicht als aktuelles Recht übernommen.
+Kommunale Quellenseite: https://www.voerstetten.de/p/kommunale-waermeplanung
+Fachgutachten: https://www.voerstetten.de/eip/eip_media.php?f=Fachgutachten_kWP+-+Vorstetten.pdf&m=5973&i=0&fl=53186390&d=ff7
+
+Netzanschlusspaket – seit 01.01.2027 in Kraft
+Originalgesetz BGBl. 2026 I Nr. 425, verkündet 23.12.2026: Artikel 7 setzt Inkrafttreten am 01.01.2027 fest. Der heute zusätzlich lokal gesicherte konsolidierte § 17c bestätigt die Kapazitätstransparenzregeln. Elektronische unverbindliche Anschlussauskunft nach Absatz 2 für Anschlüsse ab 135 kW weiterhin erst ab 01.01.2028. Kein Rechtsanspruch auf tatsächlich verfügbare veröffentlichte Kapazität. Keine heute verfügbare Kundenleistung aus dem Geltungsdatum abgeleitet.
+Original heute bytegleich revalidiert; ausgewählte Sichtprüfung vom 31.12.2026 erhalten. Keine neue heutige Sichtprüfung oder vollständige juristische Prüfung aller Übergangsfälle behauptet. Neue gesetzliche Pflicht von nachgewiesener Umsetzung durch einzelne Netzbetreiber unterscheiden.
+Aktuelle Einzelnorm: https://www.gesetze-im-internet.de/enwg_2005/__17c.html
+Originalgesetz: https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1
+Netze-BW-Vergabeseite und bekanntes Originaldokument zum Vergabeverfahren erneut abgerufen. Bestehende Betreiberregeln nicht als neue gesetzliche Vorgabe für alle Netzgebiete dargestellt. Die öffentliche Oberfläche des Badenova-Netze-Online-Checks lokal gespeichert; nur Anwendungsoberfläche erschlossen, keine standortscharfe Auskunft oder Kapazität ermittelt. Keine Anmeldung oder Anschlussanfrage vorgenommen.
+https://www.netze-bw.de/netzanschluss/vergabe
+https://occ.badenovanetze.de/
+
+Bestehende Befunde und Prüfgrenzen
+Denzlingen: allgemeine Gewerbeseite nennt weiter Februar 2027, Amtsblattanzeige vom 17.12.2026 dagegen 01.03.2027 als Vermarktungsbeginn. Ursache und maßgeblicher Beginn offen. Informationstermin laut Detailseite 17.02.2027, 17:00 Uhr. Bytegleiche Amtsblattdatei; relevantes Datum steht in einer Bildanzeige, frühere Sichtprüfung vom 23.12.2026 erhalten. Keine neue heutige Sichtprüfung, Bauzulassung oder Anschlusszusage behauptet.
+https://www.denzlingen.de/p/gewerbegrundstuecke
+https://www.denzlingen.de/de/amtsblatt/?file=625&id=636
+https://www.denzlingen.de/p/langacker.php
+Walldorf: 16 HDM-Originale und historische SAP-Unterlagen bytegleich. HDM-Offenlage bis 27.01.2027 ist keine freie Flächenvermarktung oder konkrete Rechenzentrumsgenehmigung. Frühere ausgewählte Sichtprüfungen und Texterkennung erhalten; historisches Kartenblatt weiterhin inhaltlich offen. Ratsaktenabruf HTTP 403, keine vollständige heutige Aktenprüfung.
+Renningen: Landtagsdrucksache 18/1085 und 2 Vergabeoriginale bytegleich. Planungsstand Zuschlag im 1. Quartal 2027, Fertigstellung Ende 2028; verbindliche Landesbeteiligung weiter offen. Keine heutige neue Terminänderung und kein bestätigter Freizug Stuttgart. Frühere Sichtprüfungen vom 29.12.2026 beziehungsweise 30.12.2026 erhalten.
+EnBW: Originalbekanntmachung und Eignungsfragebogen bytegleich; Teilnahmefrist 20.01.2027, 15:00 Uhr, Verfahrensseite weiter Unterlagenversion 1 vom 21.12.2026. Eignung von iAccess offen. Keine Anfrage oder Teilnahme.
+https://ted.europa.eu/de/notice/897751-2026/pdf
+Energieeffizienz- und Bauplanungsnovelle: gestern ausgewertete Originalgesetze heute bytegleich revalidiert. Keine erneute neue Gesetzesauswertung angelegt; getrennte Geltungs- und Übergangstermine erhalten. Die 3 unveränderten öffentlichen Gesetzeskopien bleiben in der Website verlinkt. Keine vollständige aktuelle Rechtsberatung behauptet.
+indasys: 3 Betreiberseiten beziehungsweise Impressum erneut gesichert. Angebot und Eigenangaben nicht als neue Partnerschaft, freie Kapazität oder überprüfte Zertifizierung gezählt. Keine Anfrage.
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen, Philippsburg, Walldorf
+Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft beziehungsweise fehlenden Zugriff als offen dokumentiert. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Alle 53 Prüfungen bleiben Teilprüfungen; fehlende Kategorien und Abrufprobleme stehen in der lokalen Detailmatrix.
+Bekannte Rechenzentrums- oder technische Infrastrukturbezüge unter anderem in Freiburg, Appenweier, Sasbach, Philippsburg und Walldorf; Denzlingen als Flächenkontext und Vörstetten jetzt zusätzlich mit Wärmeplan-Kontext. Renningen gezielt anhand amtlicher Dokumente geprüft, nicht als weitere vollständige kommunale Prüfung gezählt. Keine neue gesicherte freie Fläche. Übrige Gemeinden ohne neuen gesicherten Fund beziehungsweise weiterhin offen; nicht gefunden ist nicht widerlegt. Philippsburger Amtsblatt nicht vollständig erschlossen.
+
+Nachrichtensuche
+Breite Websuche und Direktabrufe bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern, Stadtwerken und Netzbetreibern. Veröffentlichungsdatum, Region, Eigenangabe und Ursprungsquelle getrennt. Allgemeine Nachrichten nicht als freie Fläche in Baden-Württemberg gezählt.
+Gastbeitrag zum Lieferkettenmanagement vom 30.12.2026 zusätzlich lokal archiviert. Allgemeiner Kontext, kein Nachweis einer freien Fläche oder konkreten Lieferfrist. Keine neue technische Anforderung allein daraus übernommen.
+https://www.datacenter-insider.de/ein-weckruf-fuer-das-management-von-lieferketten-a-20cf87d65d69ca0e50c25f7ded1cfd5b/
+
+Lokale Sicherung, Gutachten und Bilder
+955 unterschiedliche Abrufadressen; 919 mit lokalem Archivobjekt. 10 gegenüber Vorlauf neu archivierte Quellenadressen. 219 unterschiedliche direkt abgerufene PDF-Dateiinhalte mit insgesamt 4851 Seiten; 9 neue Dateiinhalte gegenüber dem Archiv. Davon 7 historische Vörstetter Wärmeplan-Unterlagen; übrige neue PDF-Hashes betreffen die bekannte dynamisch erzeugte Bitkom-Presseinformation. 19 Dateien mit geringem Gesamttextauszug; einzelne textarme Karten- und Bildseiten dadurch nicht vollständig erfasst. Dateizahlen sind keine Zahl unabhängig neuer Erkenntnisse.
+Sicherung über scripts/archive-sources.py. Frühere Originale und Auszüge erhalten. Keine neuen standortspezifischen Baugrund-, Schall- oder Brandschutzgutachten kuratiert. Keine neuen Fotos oder technischen Zeichnungen in die Galerie übernommen; Karten im Originalgutachten belassen und keine Zeichnungen erfunden. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht.
+
+PDF-Verfügbarkeit und Linkprüfung
+314 erfasste Dokumentquellen geprüft: 310 erreichbar, 4 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 73 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1845 unterschiedliche öffentliche Links geprüft: 1798 erreichbar, 47 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 8 × HTTP 403; 16 × Zertifikatsprüfung fehlgeschlagen; 18 × HTTP 429; 1 × Verbindung abgebrochen oder nicht aufgebaut; 4 × Zeitüberschreitung. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner ohne neue Dateien. Keine verdächtigen Fragen zur Freigabe, keine Uploads verarbeitet. Deshalb kein Fragen-PDF; Versand nur des normalen Tagesberichts.
+
+Statistik
+314 Dokumentauswertungen (+1), 281 Befunde (+1; 1 alter aktualisiert), 26 Unternehmen (+0), 16 Anforderungen (+0), 42 Bauleitplaneinträge, 34 Standorte, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Alle alten Einträge unverändert erhalten, bis auf 1 gezielt mit vollständiger Vorfassung aktualisierten Befund zum Netzanschlusspaket. Neue Partner 0, neue gesicherte freie Grundstücksflächen 0.
+
+Laufkontrolle, Veröffentlichung und Versand
+Veröffentlichten Datenbestand vor Änderungen mit lokalem Bestand abgeglichen. Lauf vom 31.12.2026 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 01.01.2027 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2027-01-01.txt
+Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.

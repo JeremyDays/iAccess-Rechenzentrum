@@ -1,7 +1,7 @@
 {
-  "checked": 1842,
-  "ok": 1810,
-  "blocked": 32,
+  "checked": 1845,
+  "ok": 1798,
+  "blocked": 47,
   "broken": 0,
   "results": [
     {
@@ -18,12 +18,96 @@
     },
     {
       "collection": "drawings",
+      "index": 5,
+      "field": "notes",
+      "title": "ASHRAE Data Centers and Telecommunications Facilities",
+      "url": "https://handbook.ashrae.org/Handbooks/A19/IP/a19_ch20/a19_ch20_ip.aspx",
+      "status": 403,
+      "finalUrl": "https://handbook.ashrae.org/Handbooks/A19/IP/a19_ch20/a19_ch20_ip.aspx",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "drawings",
       "index": 3,
       "field": "url",
       "title": "Data Center Cooling Piping Diagram",
       "url": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
       "status": 403,
       "finalUrl": "https://www.parker.com/content/dam/Parker-com/Literature/Sporlan/Sporlan-pdf-files/Sporlan-pdf-Miscellanous/Form-5-593-Data-Center-Cooling-Piping-Diagram.pdf",
+      "ok": false,
+      "blocked": true,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 171,
+      "field": "sourceUrl",
+      "title": "21 priorisierte Gemeinden: Einstiegsscreening und vier aktuelle Amtsblätter",
+      "url": "https://www.gottenheim.de/",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.gottenheim.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 121,
+      "field": "sourceUrl",
+      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://rechtenstein.de/",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='rechtenstein.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 121,
+      "field": "sourceUrl",
+      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeabmeldung-GewA3-11-25.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='rechtenstein.de', port=443): Max retries exceeded with url: /wp-content/uploads/2025/11/Gewerbeabmeldung-GewA3-11-25.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 121,
+      "field": "sourceUrl",
+      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeanmeldung-GewA1-11-25.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='rechtenstein.de', port=443): Max retries exceeded with url: /wp-content/uploads/2025/11/Gewerbeanmeldung-GewA1-11-25.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 121,
+      "field": "sourceUrl",
+      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeummeldung-GewA2-11-25.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='rechtenstein.de', port=443): Max retries exceeded with url: /wp-content/uploads/2025/11/Gewerbeummeldung-GewA2-11-25.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 429,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": false,
       "blocked": true,
       "error": ""
@@ -125,6 +209,78 @@
       "error": "HTTPSConnectionPool(host='www.hagnau.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)')))"
     },
     {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.starzach.de/",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.starzach.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2019_des_Abwasserzweckverbandes_B__rstingen.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.starzach.de', port=443): Max retries exceeded with url: /images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2019_des_Abwasserzweckverbandes_B__rstingen.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2020_des_Abwasserzweckverbandes_B__rstingen.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.starzach.de', port=443): Max retries exceeded with url: /images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2020_des_Abwasserzweckverbandes_B__rstingen.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2021_des_Abwasserzweckverbandes_B__rstingen.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.starzach.de', port=443): Max retries exceeded with url: /images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2021_des_Abwasserzweckverbandes_B__rstingen.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 115,
+      "field": "sourceUrl",
+      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
+      "url": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2022_des_Abwasserzweckverbandes_B__rstingen.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.starzach.de', port=443): Max retries exceeded with url: /images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2022_des_Abwasserzweckverbandes_B__rstingen.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "findings",
+      "index": 117,
+      "field": "sourceUrl",
+      "title": "Zollernalb-/Alb-Donau-Block: 20 Gemeinden geprüft, 0 technisch offen",
+      "url": "https://www.strassberg.de/",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.strassberg.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
       "collection": "pdfExtracts",
       "index": 218,
       "field": "sourceUrl",
@@ -134,7 +290,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1528b818c50>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1493dd994f0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -146,7 +302,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1528b819400>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1493dd99a90>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -158,7 +314,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1528bd379b0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1493dbe5e50>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -170,19 +326,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1528b52b590>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
-    },
-    {
-      "collection": "requirements",
-      "index": 9,
-      "field": "sourceUrl",
-      "title": "Energieeffizienzgesetz: neue Fassung ab 31.12.2026",
-      "url": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
-      "status": null,
-      "finalUrl": "",
-      "ok": false,
-      "blocked": true,
-      "error": "('Connection aborted.', ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1493dd8b5c0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "sites",
@@ -387,6 +531,42 @@
       "ok": false,
       "blocked": true,
       "error": ""
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 14,
+      "field": "sourceUrl",
+      "title": "Bebauungsplan \"Gewerbegebiet Naegelsee, 5. Erweiterung\"",
+      "url": "https://www.gottenheim.de/Rathaus/Mitteilung/index.php?id=20241128_GR_Naegelsee_Erweiterung",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.gottenheim.de', port=443): Max retries exceeded with url: /Rathaus/Mitteilung/index.php?id=20241128_GR_Naegelsee_Erweiterung (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 14,
+      "field": "documents",
+      "title": "Bebauungsplan \"Gewerbegebiet Naegelsee, 5. Erweiterung\"",
+      "url": "https://www.gottenheim.de/Rathaus/Planung/Naegelsee/",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.gottenheim.de', port=443): Max retries exceeded with url: /Rathaus/Planung/Naegelsee/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
+    },
+    {
+      "collection": "zoningPlans",
+      "index": 14,
+      "field": "documents",
+      "title": "Bebauungsplan \"Gewerbegebiet Naegelsee, 5. Erweiterung\"",
+      "url": "https://www.gottenheim.de/Rathaus/Planung/Naegelsee/20250207_naegelsee_erw5_komplett.pdf",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.gottenheim.de', port=443): Max retries exceeded with url: /Rathaus/Planung/Naegelsee/20250207_naegelsee_erw5_komplett.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)')))"
     },
     {
       "collection": "capacityMarkets",
@@ -852,18 +1032,6 @@
       "url": "https://www.schlat.de/glasfaserausbau-deutsche-glasfaser-erteilt-absage-fuer-schlat.html",
       "status": 200,
       "finalUrl": "https://www.schlat.de/seite-nicht-gefunden.html",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "drawings",
-      "index": 5,
-      "field": "notes",
-      "title": "ASHRAE Data Centers and Telecommunications Facilities",
-      "url": "https://handbook.ashrae.org/Handbooks/A19/IP/a19_ch20/a19_ch20_ip.aspx",
-      "status": 200,
-      "finalUrl": "https://handbook.ashrae.org/Handbooks/A19/IP/a19_ch20/a19_ch20_ip.aspx",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -2577,18 +2745,6 @@
       "index": 171,
       "field": "sourceUrl",
       "title": "21 priorisierte Gemeinden: Einstiegsscreening und vier aktuelle Amtsblätter",
-      "url": "https://www.gottenheim.de/",
-      "status": 200,
-      "finalUrl": "https://www.gottenheim.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 171,
-      "field": "sourceUrl",
-      "title": "21 priorisierte Gemeinden: Einstiegsscreening und vier aktuelle Amtsblätter",
       "url": "https://www.gundelfingen.de/",
       "status": 200,
       "finalUrl": "https://www.gundelfingen.de/startseite",
@@ -3432,54 +3588,6 @@
       "url": "https://oellingen.de/",
       "status": 200,
       "finalUrl": "https://oellingen.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 121,
-      "field": "sourceUrl",
-      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://rechtenstein.de/",
-      "status": 200,
-      "finalUrl": "https://rechtenstein.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 121,
-      "field": "sourceUrl",
-      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeabmeldung-GewA3-11-25.pdf",
-      "status": 200,
-      "finalUrl": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeabmeldung-GewA3-11-25.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 121,
-      "field": "sourceUrl",
-      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeanmeldung-GewA1-11-25.pdf",
-      "status": 200,
-      "finalUrl": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeanmeldung-GewA1-11-25.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 121,
-      "field": "sourceUrl",
-      "title": "Alb-Donau-Block III: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeummeldung-GewA2-11-25.pdf",
-      "status": 200,
-      "finalUrl": "https://rechtenstein.de/wp-content/uploads/2025/11/Gewerbeummeldung-GewA2-11-25.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -7308,18 +7416,6 @@
       "url": "https://www.ew-netze.de/neue-regeln-fuer-grosse-netzanschluesse-und-leistungserhoehungen",
       "status": 200,
       "finalUrl": "https://www.ew-netze.de/neue-regeln-fuer-grosse-netzanschluesse-und-leistungserhoehungen",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 167,
-      "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 200,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -11328,6 +11424,18 @@
       "url": "https://www.netze-bw.de/unternehmen/veroeffentlichungen",
       "status": 200,
       "finalUrl": "https://www.netze-bw.de/unternehmen/veroeffentlichungen",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 279,
+      "field": "contextSourceUrl",
+      "title": "Neue Planungsoptionen für Rechenzentren; Netzanschlusspaket seit 01.01.2027 in Kraft",
+      "url": "https://www.gesetze-im-internet.de/enwg_2005/__17c.html",
+      "status": 200,
+      "finalUrl": "https://www.gesetze-im-internet.de/enwg_2005/__17c.html",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -15966,72 +16074,24 @@
     },
     {
       "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.starzach.de/",
-      "status": 200,
-      "finalUrl": "https://www.starzach.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2019_des_Abwasserzweckverbandes_B__rstingen.pdf",
-      "status": 200,
-      "finalUrl": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2019_des_Abwasserzweckverbandes_B__rstingen.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2020_des_Abwasserzweckverbandes_B__rstingen.pdf",
-      "status": 200,
-      "finalUrl": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2020_des_Abwasserzweckverbandes_B__rstingen.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2021_des_Abwasserzweckverbandes_B__rstingen.pdf",
-      "status": 200,
-      "finalUrl": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2021_des_Abwasserzweckverbandes_B__rstingen.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 115,
-      "field": "sourceUrl",
-      "title": "Tübingen-/Zollernalb-Block: 19 Gemeinden geprüft, Jungingen technisch offen",
-      "url": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2022_des_Abwasserzweckverbandes_B__rstingen.pdf",
-      "status": 200,
-      "finalUrl": "https://www.starzach.de/images/ortsrecht/__ffentliche_Bekanntmachtung_Feststellung_des_Jahresabschlusses_2022_des_Abwasserzweckverbandes_B__rstingen.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
       "index": 19,
       "field": "source",
       "title": "Ulm: SWU-Rechenzentrum im Science Park",
       "url": "https://www.donau3fm.de/swu-eroeffnet-neues-rechenzentrum-im-ulmer-science-park-1010452/",
       "status": 200,
       "finalUrl": "https://www.donau3fm.de/swu-eroeffnet-neues-rechenzentrum-im-ulmer-science-park-1010452/",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
+      "index": 280,
+      "field": "additionalSourceUrl",
+      "title": "Vörstetten: Wärmeplanung 2024 ohne Wärmenetz-Eignungsgebiet; heutige Wärmeabnahme offen",
+      "url": "https://www.voerstetten.de/p/kommunale-waermeplanung",
+      "status": 200,
+      "finalUrl": "https://www.voerstetten.de/p/kommunale-waermeplanung",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -17100,18 +17160,6 @@
       "url": "https://www.stadt-schoemberg.de/startseite/",
       "status": 200,
       "finalUrl": "https://www.stadt-schoemberg.de/startseite/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 117,
-      "field": "sourceUrl",
-      "title": "Zollernalb-/Alb-Donau-Block: 20 Gemeinden geprüft, 0 technisch offen",
-      "url": "https://www.strassberg.de/",
-      "status": 200,
-      "finalUrl": "https://www.strassberg.de/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20423,7 +20471,7 @@
       "title": "Rittal: KUKA Industries, Raumwunder trifft Sparfuchs, Magazin 01/2022",
       "url": "https://www.rittal.com/imf/none/75_854/KUKA%20Industries_Rittal/",
       "status": 200,
-      "finalUrl": "https://www.rittal.com/imf2/none/75_854/KUKA%20Industries_Rittal/",
+      "finalUrl": "https://www.rittal.com/imf3/none/75_854/KUKA%20Industries_Rittal/",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -20766,6 +20814,18 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 313,
+      "field": "sourceUrl",
+      "title": "Vörstetten: kommunale Wärmeplanung, Fachgutachten Mai 2024",
+      "url": "https://www.voerstetten.de/eip/eip_media.php?f=Fachgutachten_kWP+-+Vorstetten.pdf&m=5973&i=0&fl=53186390&d=ff7",
+      "status": 200,
+      "finalUrl": "https://www.voerstetten.de/eip/eip_media.php?f=Fachgutachten_kWP+-+Vorstetten.pdf&m=5973&i=0&fl=53186390&d=ff7",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 285,
       "field": "sourceUrl",
       "title": "Vörstetten: öffentliche Gemeinderatsniederschrift 14.12.2026, Netz- und Mastfragen",
@@ -20880,6 +20940,18 @@
       "url": "https://www.gesetze-im-internet.de/enefg/__3.html",
       "status": 200,
       "finalUrl": "https://www.gesetze-im-internet.de/enefg/__3.html",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "requirements",
+      "index": 9,
+      "field": "sourceUrl",
+      "title": "Energieeffizienzgesetz: neue Fassung ab 31.12.2026",
+      "url": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
+      "status": 200,
+      "finalUrl": "https://www.recht.bund.de/bgbl/1/2026/437/regelungstext.pdf?__blob=publicationFile&v=1",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -21348,42 +21420,6 @@
       "url": "https://www.wagner-it.de/waldkirch/bp/pdf/waldkirch/BPlan_Gewerbegebiet_Inried_Bebauungsvorschriften.pdf",
       "status": 200,
       "finalUrl": "https://www.wagner-it.de/waldkirch/bp/pdf/waldkirch/BPlan_Gewerbegebiet_Inried_Bebauungsvorschriften.pdf",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "zoningPlans",
-      "index": 14,
-      "field": "sourceUrl",
-      "title": "Bebauungsplan \"Gewerbegebiet Naegelsee, 5. Erweiterung\"",
-      "url": "https://www.gottenheim.de/Rathaus/Mitteilung/index.php?id=20241128_GR_Naegelsee_Erweiterung",
-      "status": 200,
-      "finalUrl": "https://www.gottenheim.de/Rathaus/Mitteilung/index.php?id=20241128_GR_Naegelsee_Erweiterung",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "zoningPlans",
-      "index": 14,
-      "field": "documents",
-      "title": "Bebauungsplan \"Gewerbegebiet Naegelsee, 5. Erweiterung\"",
-      "url": "https://www.gottenheim.de/Rathaus/Planung/Naegelsee/",
-      "status": 200,
-      "finalUrl": "https://www.gottenheim.de/Rathaus/Planung/Naegelsee/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "zoningPlans",
-      "index": 14,
-      "field": "documents",
-      "title": "Bebauungsplan \"Gewerbegebiet Naegelsee, 5. Erweiterung\"",
-      "url": "https://www.gottenheim.de/Rathaus/Planung/Naegelsee/20250207_naegelsee_erw5_komplett.pdf",
-      "status": 200,
-      "finalUrl": "https://www.gottenheim.de/Rathaus/Planung/Naegelsee/20250207_naegelsee_erw5_komplett.pdf",
       "ok": true,
       "blocked": false,
       "error": ""
