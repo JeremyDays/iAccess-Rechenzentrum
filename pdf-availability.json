@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "total": 314,
   "localAvailable": 73,
   "publicAvailable": 310,
@@ -3710,7 +3710,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x12632152d80>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1e1b096b020>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3727,7 +3727,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x126321532c0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1e1b0969a30>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Landkreis Breisgau-Hochschwarzwald",
@@ -3744,7 +3744,7 @@
       "status": null,
       "finalUrl": "",
       "contentType": "",
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x12632153d40>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1e1b096bbc0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=20)'))"
     },
     {
       "municipality": "Überregional / Brandenburg; methodischer Kontext",
@@ -5324,7 +5324,7 @@
       "blocked": false,
       "status": 200,
       "finalUrl": "https://www.recht.bund.de/bgbl/1/2026/425/regelungstext.pdf?__blob=publicationFile&v=1",
-      "contentType": "application/pdf",
+      "contentType": "application/pdf;charset=UTF-8",
       "error": ""
     },
     {

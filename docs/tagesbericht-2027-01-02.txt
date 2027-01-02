@@ -1,0 +1,62 @@
+Mit KI-Unterstützung erstellt; Prüfung und Freigabe durch Stephan Hornick ausstehend.
+Automatische Recherche und Berichtserstellung durch Codex.
+
+Rechenzentrum-Flächenrecherche – Tagesbericht 02.01.2027
+Auslöser: 02.01.2027, 07:28:46 Europe/Berlin; Recherche nach Erreichen der vorgesehenen Startzeit 07:30 Uhr ausgeführt. Vorlauf abgeschlossen, kein paralleler oder bereits abgeschlossener heutiger Lauf festgestellt.
+
+Ergebnis und Änderungen
+53 offene Gemeinden teilweise erneut geprüft. Keine neue gesicherte freie Rechenzentrumsfläche, keine neue Dokumentauswertung, kein neuer sachlicher Befund und kein neuer Partner bestätigt. Sämtliche Datenbanklisten stimmen exakt mit dem Vorlauf überein; keine historischen Ergebnisse doppelt angelegt. Quellenabrufe, Abdeckung und Verfügbarkeitsprüfungen fortgeschrieben.
+1 gegenüber dem Archivbestand neu gesicherte Abrufadresse in Ehningen führt zur Mitteilungsblatt-Übersicht. Daraus kein eigenständiger Besichtigungsartikel oder Rechenzentrumsfund abgeleitet. Neue Abrufadressen und geänderte Datei-Hashes sind keine automatisch neuen Erkenntnisse.
+
+Bestehende regionale Befunde
+Denzlingen: allgemeine Gewerbeseite nennt weiter Februar 2027, Amtsblattanzeige vom 17.12.2026 dagegen 01.03.2027 als Vermarktungsbeginn. Ursache und maßgeblicher Beginn offen. Informationstermin laut Detailseite 17.02.2027, 17:00 Uhr. Bytegleiche Amtsblattdatei; relevantes Datum steht in einer Bildanzeige, frühere Sichtprüfung vom 23.12.2026 erhalten. Keine neue heutige Sichtprüfung oder Anschlusszusage behauptet. Keine Anfrage oder Bewerbung vorgenommen.
+https://www.denzlingen.de/p/gewerbegrundstuecke
+https://www.denzlingen.de/de/amtsblatt/?file=625&id=636
+https://www.denzlingen.de/p/langacker.php
+Vörstetten: 7 Wärmeplan-Originale mit 234 Seiten gegenüber gestern bytegleich. Fachgutachten von Mai 2024 bleibt historischer Planungsstand: kein ausgewiesenes Wärmenetz-Eignungsgebiet, industrielle Abwärme mangels konkreter Mengen nicht quantifiziert. Fehlende Quantifizierung nicht als erwiesene physische Abwesenheit dargestellt. Kein aktueller Wärmeabnahmevertrag oder heutiger Netzausbau belegt. Ausgewählte Sichtprüfung im Fachgutachten auf Seiten 1, 8, 40 und 41 vom 01.01.2027 erhalten; heute keine neue Sichtprüfung.
+https://www.voerstetten.de/p/kommunale-waermeplanung
+Walldorf: 16 HDM-Originale und historische SAP-Unterlagen bytegleich. HDM-Offenlage bis 27.01.2027 ist keine freie Flächenvermarktung oder konkrete Rechenzentrumsgenehmigung. Frühere ausgewählte Sichtprüfungen und Texterkennung erhalten; historisches Kartenblatt weiterhin inhaltlich offen. Ratsaktenabruf HTTP 403, keine vollständige heutige Aktenprüfung.
+https://www.walldorf.de/rathaus/buergerservice/informationen-planen-und-bauen/planoffenlagen
+Renningen: Landtagsdrucksache 18/1085 und 2 Vergabeoriginale bytegleich. Planungsstand Zuschlag im 1. Quartal 2027, Fertigstellung Ende 2028; verbindliche Landesbeteiligung weiter offen. Keine heutige neue Terminänderung, kein bestätigter Freizug Stuttgart. Frühere Sichtprüfungen vom 29.12.2026 beziehungsweise 30.12.2026 erhalten.
+https://www.landtag-bw.de/resource/blob/672396/f1fdd5f1b68d0e164bd81a7fb13f0eb3/18_1085_D.pdf
+EnBW: Originalbekanntmachung und Eignungsfragebogen bytegleich; Teilnahmefrist 20.01.2027, 15:00 Uhr, Verfahrensseite weiterhin Unterlagenversion 1 vom 21.12.2026. Eignung von iAccess offen. Keine Anfrage oder Teilnahme.
+https://ted.europa.eu/de/notice/897751-2026/pdf
+
+Rechts- und Netzanschlussstand
+Originale zu Energieeffizienz, Bauleitplanung und Netzanschluss heute bytegleich revalidiert. Konsolidierter § 11 EnEfG unverändert. Netzanschlusspaket gilt seit 01.01.2027; elektronische unverbindliche Anschlussauskunft nach § 17c Absatz 2 EnWG für Anschlüsse ab 135 kW weiterhin erst ab 01.01.2028. Kein Anspruch auf tatsächlich verfügbare veröffentlichte Kapazität. Keine neue Gesetzesauswertung angelegt; getrennte Geltungs- und Übergangstermine erhalten. Keine vollständige aktuelle Rechtsberatung behauptet.
+Die 3 unveränderten öffentlichen Gesetzeskopien bleiben in der Website verlinkt. Neue Pflichten nicht als Nachweis bereits verfügbarer Betreiberportale oder freier Kundenleistung behandelt.
+https://www.gesetze-im-internet.de/enefg/__11.html
+https://www.gesetze-im-internet.de/enwg_2005/__17c.html
+Netze-BW-Vergabeseite und bekanntes Originaldokument erneut gesichert. Betreiberregeln nicht als neue gesetzliche Vorgabe für alle Netzgebiete dargestellt. Badenova-Netze-Online-Check nur als Anwendungsoberfläche erschlossen; keine standortscharfe Auskunft oder Kapazität ermittelt. Keine Anmeldung oder Anschlussanfrage vorgenommen.
+https://www.netze-bw.de/netzanschluss/vergabe
+https://occ.badenovanetze.de/
+
+Kommunale Abdeckung
+Denzlingen, Freiburg, Emmendingen, Vörstetten, Gundelfingen, Waldkirch, March, Umkirch, Bötzingen, Gottenheim, Teningen, Sexau, Reute, Glottertal, Kirchzarten, Breisach, Bad Krozingen, Lahr, Appenweier, Offenburg, Kehl, Aidlingen, Grafenau, Ehningen, Deckenpfronn, Merzhausen, Neuenburg, Titisee-Neustadt, Vogtsburg, Buchenbach, Oberried, Herbolzheim, Bahlingen, Riegel, Kenzingen, Endingen, Rheinhausen, Weisweil, Wyhl, Forchheim, Sasbach am Kaiserstuhl, Schallstadt, Eichstetten, Ihringen, Merdingen, Malterdingen, Freiamt, Heitersheim, Eschbach, Hartheim, Staufen, Philippsburg, Walldorf
+Gemeindeseiten, Ratsinformationen, Bauleitplanung, Amtsblätter und Wirtschaftsquellen anhand vorhandener und neu entdeckter Verweise geprüft beziehungsweise fehlenden Zugriff als offen dokumentiert. Suchbegriffe: Rechenzentrum, Datacenter, Data Center, Server, IT, Umspannwerk, Glasfaser, Gewerbegebiet, Energie, Abwärme, Sondergebiet. Alle 53 Prüfungen bleiben Teilprüfungen; fehlende Kategorien und Abrufprobleme stehen in der lokalen Detailmatrix.
+Bekannte Rechenzentrums- oder technische Infrastrukturbezüge unter anderem in Freiburg, Appenweier, Sasbach, Philippsburg und Walldorf; Denzlingen als Flächenkontext, Vörstetten mit historischem Wärmeplan-Kontext. Renningen gezielt anhand amtlicher Dokumente geprüft, nicht als weitere vollständige kommunale Prüfung gezählt. Keine neue gesicherte freie Fläche. Übrige Gemeinden ohne neuen gesicherten Fund beziehungsweise weiterhin offen; nicht gefunden ist nicht widerlegt. Philippsburger Amtsblatt nicht vollständig erschlossen.
+
+Nachrichtensuche und Partner
+Breite Websuche und Direktabrufe bei Heise einschließlich iX, DataCenter-Insider, CloudComputing-Insider, DatacenterDynamics, Golem, regionaler Presse, Betreibern, Stadtwerken und Netzbetreibern. Veröffentlichungsdatum, Region, Eigenangabe und Ursprungsquelle getrennt. Keine neue bestätigte verfügbare Fläche in Baden-Württemberg aus heutigen Nachrichten erschlossen. Ältere Berichte, überregionale Großprojekte und dynamische Seitenelemente nicht als neue unabhängige Befunde gezählt.
+Betreiberseiten und Impressum von indasys erneut gesichert. Angebot und Eigenangaben nicht als freie Kapazität, überprüfte Zertifizierung oder Partnerschaft gezählt. Keine Kontaktaufnahme.
+
+Lokale Sicherung, PDF-Dokumente und Gutachten
+955 unterschiedliche Abrufadressen; 919 mit lokalem Archivobjekt. 1 gegenüber Vorlauf neu archivierte Quellenadresse. 219 unterschiedliche direkt abgerufene PDF-Dateiinhalte mit insgesamt 4851 Seiten; 2 neue Dateiinhalte gegenüber dem Archiv. Die neuen PDF-Hashes betreffen die bekannte dynamisch erzeugte Bitkom-Presseinformation vom 14.12.2026, keine neue sachliche Dokumentauswertung. 19 Dateien mit geringem Gesamttextauszug; einzelne textarme Karten- und Bildseiten dadurch nicht vollständig erfasst. Dateizahlen sind keine Zahl unabhängig neuer Erkenntnisse.
+Sicherung über scripts/archive-sources.py. Frühere Originale und Auszüge erhalten. Keine neuen standortspezifischen Baugrund-, Wasser-, Schall- oder Brandschutzgutachten kuratiert. Keine neuen Fotos oder technischen Zeichnungen in die Galerie übernommen; Karten im Originalgutachten belassen und keine Zeichnungen erfunden. Keine rohen Archivbestände, Laufzeitordner, Zugangsdaten oder lokalen Sicherungen veröffentlicht.
+
+PDF-Verfügbarkeit und Linkprüfung
+314 erfasste Dokumentquellen geprüft: 310 erreichbar, 4 wegen Zugriff oder Transport nicht prüfbar, 0 nicht erreichbar ohne erkannten vorübergehenden Grund. 73 unmittelbar in der Website-Datenbank verknüpfte lokale Kopien vorhanden. Die Erreichbarkeitsprüfung bewertet Adressen, nicht die vollständige sachliche Richtigkeit oder den Dateityp jeder Quelle.
+1845 unterschiedliche öffentliche Links geprüft: 1797 erreichbar, 48 nicht prüfbar, 0 nachgewiesen defekt. Blockierte Links nicht als erfolgreich ausgegeben. Vorherige Quellenkorrekturen und historische Fassungen erhalten.
+Konkrete Ursachen der nicht prüfbaren Links: 8 × HTTP 403; 16 × Zertifikatsprüfung fehlgeschlagen; 2 × Verbindung abgebrochen oder nicht aufgebaut; 5 × Zeitüberschreitung; 17 × HTTP 429. Diese Abrufprobleme belegen keine dauerhaft defekten Links.
+
+Fragen und Uploads
+0 neue beziehungsweise freigegebene Forschungsfragen, 0 manuelle Uploads in der Datenbank. Upload-Ordner ohne neue Dateien. Keine verdächtigen Fragen zur Freigabe, keine Uploads verarbeitet. Deshalb kein Fragen-PDF; Versand nur des normalen Tagesberichts.
+
+Statistik
+Unverändert: 314 Dokumentauswertungen, 281 Befunde, 26 Unternehmen, 16 Anforderungen, 42 Bauleitplaneinträge, 34 Standorte, 5 Medien, 9 technische Zeichnungen, 15 Netzprüfungen, 10 Konnektivitätsprüfungen und 6 Kapazitätsmarkteinträge. Sämtliche Listen exakt wie im Vorlauf erhalten. Neue Quellenadressen nur in der Archivstatistik gezählt. Neue Partner 0, neue gesicherte freie Grundstücksflächen 0.
+
+Laufkontrolle, Veröffentlichung und Versand
+Veröffentlichten Datenbestand vor Änderungen mit lokalem Bestand abgeglichen. Lauf vom 01.01.2027 abgeschlossen und nicht wiederholt; kein vorhandener Bericht oder abgeschlossener Lauf für 02.01.2027 gedoppelt.
+Website: https://jeremydays.github.io/iAccess-Rechenzentrum/
+Tagesbericht: https://jeremydays.github.io/iAccess-Rechenzentrum/docs/tagesbericht-2027-01-02.txt
+Veröffentlichung und Versand werden nach Ausführung im lokalen Fortschrittsprotokoll nachgewiesen. Versandnachweis belegt keine Zustellung oder Kenntnisnahme.

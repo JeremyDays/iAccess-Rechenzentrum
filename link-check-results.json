@@ -1,7 +1,7 @@
 {
   "checked": 1845,
-  "ok": 1798,
-  "blocked": 47,
+  "ok": 1797,
+  "blocked": 48,
   "broken": 0,
   "results": [
     {
@@ -102,15 +102,15 @@
     },
     {
       "collection": "findings",
-      "index": 167,
+      "index": 97,
       "field": "sourceUrl",
-      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
-      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
-      "status": 429,
-      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "title": "Enzkreis-Block geprueft: keine neuen RZ-Flaechenfunde",
+      "url": "https://www.sternenfels.de/start.html",
+      "status": null,
+      "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": ""
+      "error": "HTTPSConnectionPool(host='www.sternenfels.de', port=443): Max retries exceeded with url: /start.html (Caused by NameResolutionError(\"HTTPSConnection(host='www.sternenfels.de', port=443): Failed to resolve 'www.sternenfels.de' ([Errno 11001] getaddrinfo failed)\"))"
     },
     {
       "collection": "findings",
@@ -282,6 +282,18 @@
     },
     {
       "collection": "pdfExtracts",
+      "index": 252,
+      "field": "sourceUrl",
+      "title": "Energieeffizienzreform: Bundesratsbeschluss 733/26 (Beschluss) vom 18.12.2026",
+      "url": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
+      "status": null,
+      "finalUrl": "",
+      "ok": false,
+      "blocked": true,
+      "error": "HTTPSConnectionPool(host='www.bundesrat.de', port=443): Read timed out. (read timeout=45)"
+    },
+    {
+      "collection": "pdfExtracts",
       "index": 218,
       "field": "sourceUrl",
       "title": "Landkreis Breisgau-Hochschwarzwald: Informationsvorlage DRS 103/2026",
@@ -290,7 +302,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1493dd994f0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZdvevHsm1RDc7WTJ0cvOh7nXQtm6FkchBgMdU9ds1uS2/Informationsvorlage_DRS_103-2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x203088ba630>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -302,7 +314,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1493dd99a90>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /recherche?terms=103%2F2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x20308f6adb0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -314,7 +326,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1493dbe5e50>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZTUgipg9OGd0VmnUV8ehJJCVCfSzwiNyOwpxiasqHOwI/Investitionsbericht.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x203088b9ee0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "pdfExtracts",
@@ -326,7 +338,7 @@
       "finalUrl": "",
       "ok": false,
       "blocked": true,
-      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x1493dd8b5c0>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='kreistag.lkbh.net', port=443): Max retries exceeded with url: /sdnetrim/UGhVM0hpd2NXNFdFcExjZYTY354isriqBOxsqFHmSYwwZ6ofgTbRaaSUsh_aYIgo/Beschlussprotokoll_oeffentlich_Struktur-_und_Finanzausschuss_08.12.2026.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='kreistag.lkbh.net', port=443) at 0x203088ba450>, 'Connection to kreistag.lkbh.net timed out. (connect timeout=25)'))"
     },
     {
       "collection": "sites",
@@ -7422,6 +7434,18 @@
     },
     {
       "collection": "findings",
+      "index": 167,
+      "field": "sourceUrl",
+      "title": "EU-Effizienzrating vorgeschlagen: Prüfphase vor Inkrafttreten",
+      "url": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "status": 200,
+      "finalUrl": "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en",
+      "ok": true,
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "collection": "findings",
       "index": 69,
       "field": "sourceUrl",
       "title": "EU-Entwurf zu RZ-Oekostrom: strengere zeit- und zonengleiche Anrechnung offenbar abgeschwaecht",
@@ -7764,18 +7788,6 @@
       "url": "https://www.remchingen.de/",
       "status": 200,
       "finalUrl": "https://www.remchingen.de/",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "findings",
-      "index": 97,
-      "field": "sourceUrl",
-      "title": "Enzkreis-Block geprueft: keine neuen RZ-Flaechenfunde",
-      "url": "https://www.sternenfels.de/start.html",
-      "status": 200,
-      "finalUrl": "https://www.sternenfels.de/start.html",
       "ok": true,
       "blocked": false,
       "error": ""
@@ -18732,18 +18744,6 @@
       "url": "https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html",
       "status": 200,
       "finalUrl": "https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html",
-      "ok": true,
-      "blocked": false,
-      "error": ""
-    },
-    {
-      "collection": "pdfExtracts",
-      "index": 252,
-      "field": "sourceUrl",
-      "title": "Energieeffizienzreform: Bundesratsbeschluss 733/26 (Beschluss) vom 18.12.2026",
-      "url": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
-      "status": 200,
-      "finalUrl": "https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/733-26(B).pdf?__blob=publicationFile&v=1",
       "ok": true,
       "blocked": false,
       "error": ""
